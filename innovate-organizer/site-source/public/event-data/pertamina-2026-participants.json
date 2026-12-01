@@ -1,0 +1,2364 @@
+{
+  "updated": "2026-12-01",
+  "sourceSpreadsheetId": "1Y0U8gib8iCzQGJQQn-tBw0Ze-Tx56Pq3",
+  "sourceSheets": {
+    "rooms": "Rooming List",
+    "buses": "Bus List"
+  },
+  "rooms": [
+    {
+      "nama": "Nabila Dewi Puspitasari",
+      "kampus": "ITPB",
+      "kamar": "2101",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Najwa Putri Indira Kusuma",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2101",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Diva Nisa Nuruzulfah",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2101",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Witri Suharyatin",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2101",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Salsabila",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2102",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Nice Anisafitri",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2102",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Tantri Liuyi",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2102",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Nadia Rahma Azalea Putri",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "2102",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Awalia Salma Farikhah",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2103",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Annisa Hana Devi",
+      "kampus": "Universitas IVET",
+      "kamar": "2103",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Auliya Atika Mauliani",
+      "kampus": "ITPB",
+      "kamar": "2103",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Arini Sekar Taji",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "2103",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Zata Amanda Shafira",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "2104",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Anggiana Chantika Fitri",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2104",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Putri Delvi Silvia",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "2104",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Septi Aulia",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2104",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Elsya Putri Oktavianingsih",
+      "kampus": "Universitas Airlangga",
+      "kamar": "2105",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Marsya Nurul Aulia",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2105",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Raden Rara Sekar Gandes Gantari",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2105",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Syapira Ghiska Nanda",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2105",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Fadiyah Azzah Maisarah Yusuf",
+      "kampus": "Universitas Airlangga",
+      "kamar": "2106",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Ghaitsaa Azira",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2106",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Annisa Balqis Kusuma Putri",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2106",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Khaulah Ummaira Al Khansa",
+      "kampus": "Universitas Indonesia",
+      "kamar": "2106",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Nasywa Dava Fajrina",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "2107",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Aisya Najma Nadira",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2107",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Maya Puspita Sari",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2107",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Keysia Cinta Mutiara Simangunsong",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2107",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Putriani Pirma A Sagala",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2108",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Khaerunnisa Az-zahra",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2108",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Shofiyyatul Ghoniyyah",
+      "kampus": "Universitas Indonesia",
+      "kamar": "2108",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Malika Eliza Rahman",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2108",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Gabriella Ranya Cleodora",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "2109",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Rosava Artya Meidiya",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2109",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Devika Eka Ramadhani",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2109",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Alya Fitri Astari",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2109",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Najwa Salsa Bella",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2110",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Vica Lovina",
+      "kampus": "Universitas IVET",
+      "kamar": "2110",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Shabrina Aulia Denafa",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2110",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2110",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Lestin Amelia Rafiqoh",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "2111",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Aza Ma Rifatun Niswa",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "2111",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Chyndana Vilza Humaidyah",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2111",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Hasna Diva Salsabilla",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2111",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Azza Almira Lalitya",
+      "kampus": "Universitas Airlangga",
+      "kamar": "2112",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Dwi Yanti Adam Makno",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "2112",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Siti Khadijah Icha Olivia",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "2112",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Khoyyiroh Zatil Aqmar",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "2112",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Azmi Arifatus Salma",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2113",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Dwita Diyah Pratiwi",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2113",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Lala Diana Mita",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2113",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Jesenda Reigita Shalom Pasassang",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2113",
+      "wisma": "Wisma 2",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Aulia Eva Rosanda",
+      "kampus": "Universitas Airlangga",
+      "kamar": "3313",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Farah Gunawan",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "3313",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Imelda Kirana",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "3313",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Audrey Rania Putri",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "3311",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Adelia Anggarwati",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "3311",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Handara Kinasih Maheswara Poerwadi",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3311",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Yunita Fatma Ayunidya",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "3309",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Nurlaela",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "3309",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Arisma Shaskia Paramita",
+      "kampus": "Universitas Airlangga",
+      "kamar": "3309",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Rosya Nur Qomariyah",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "3307",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Belinda Vaniaprima",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3307",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Sheza Vanisha Kalila",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "3307",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Nelci Lenorci Fenanlabir",
+      "kampus": "Universitas Lelemuku Saumlaki",
+      "kamar": "3305",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Marcella Sisilia Sitepu",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "3305",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Qonita Hilyatul Firdausa",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "3305",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Putri Nia Agustin",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "3303",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Suci Mahrani",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "3303",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Rafeyfa Nathazwa Affida",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "3303",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Adzkya Laini Putri",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "3213",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Sarah Noviana C. Simatupang",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "3213",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Earlene Naifah Yumna Shakti",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "3213",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Nadia Azka Silmy Ahsani",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "3211",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Adinda Putri Azzahra",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "3211",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Nadia Azizatun Nafisah",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "3211",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Siti Nadzirah",
+      "kampus": "Universitas Pertamina",
+      "kamar": "3209",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Shahila Petricia",
+      "kampus": "Universitas Pertamina",
+      "kamar": "3209",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Ade Aulia Pramudhita",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "3209",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Raden Roro Almira Mulia Savitri",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "3207",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Tri Mei Apta Arjanti",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "3207",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Finastika Khoirunisa",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "3207",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Sabrina Nuraida Sasongko",
+      "kampus": "Universitas IVET",
+      "kamar": "3205",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Tiara Priskila Ester Lumi",
+      "kampus": "Universitas Indonesia",
+      "kamar": "3205",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Faradilla Dwi Aryani",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "3205",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Daffa Ailla Ardika",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3203",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Imelda Andriani Komala",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "3203",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Zahrani Dwi Aryanti",
+      "kampus": "Universitas Airlangga",
+      "kamar": "3203",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Alwiyah Mulachela",
+      "kampus": "Universitas Indonesia",
+      "kamar": "3201",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Ranthy Vitria Wijaksana",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "3201",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Nabila Ayu Az Zahra",
+      "kampus": "Universitas Airlangga",
+      "kamar": "3201",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Kayla Garnetha Natania",
+      "kampus": "Universitas Airlangga",
+      "kamar": "3111",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Fanisa Zahira Priyanka",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "3111",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Sharrin Nessia Maulida",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "3111",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Nayla Rizka Nurfadilla Parma",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "3109",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Syifa Nabila Dyanto",
+      "kampus": "ITPB",
+      "kamar": "3109",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Alicia Andiayani Anugerah Riswanto",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3109",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Alaicha Rahmadhania Putri Wibisono",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "3316",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Chesya Adelya",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "3316",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Aqila Bahiratul Hakimah",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "3316",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Faathimah Annaafiah",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "3312",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Ghina Naila Lestari",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "3312",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Aurelia Mecca Andjani",
+      "kampus": "Institut Teknologi Bandung",
+      "kamar": "3312",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Shafa Feby Ayuningtyas",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "3310",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Nur Junita",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "3310",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Habiba Rodhiana",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "3310",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Anggita Sukma Anggun Simbolon",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "3308",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Syifa Azzahra",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "3308",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Bunga Adelya Novianti",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "3308",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Rahma Rizqia",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "3306",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Safna Maulida",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "3306",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Daleya Fakhrun Nisa",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "3306",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Brikita Rahel Silaban",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3304",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Vallerin Maleachi Sumbayak",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "3304",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Mulan Reihat En Nejad",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "3304",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Syifa Rajiih",
+      "kampus": "Universitas Pertamina",
+      "kamar": "3302",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Zakiati Latifa",
+      "kampus": "Universitas Pertamina",
+      "kamar": "3302",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Yoja Anjarwatussolekah",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "3302",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Nafisha Prita Aurellya",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "3216",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Sinta Bella Wati",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "3216",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Nyi Panca Maulidya",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "3216",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Suci Maharani",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "3212",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Adeyla Okta Ramadhani",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "3212",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Febriana Nur Hidayah",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "3212",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Lusia Ira Widya",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "3210",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Vinon Apip Pranata",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "3210",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Betaria Martogi Siregar",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3210",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Nashriyyah Nur Imani",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "3208",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Belvana Khansa Ramadhani",
+      "kampus": "Universitas IVET",
+      "kamar": "3208",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Sadira Rafa Amalia",
+      "kampus": "Universitas Airlangga",
+      "kamar": "3208",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Tessa B.l. Manurung",
+      "kampus": "Universitas Pertamina",
+      "kamar": "3206",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Ayunisa Hafsari Ningsih",
+      "kampus": "Universitas Indonesia",
+      "kamar": "3206",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Nanda Adis Nurapriliani",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "3206",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Carissa Dea Lova Br. Purba",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "3204",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Chelsea Aulia Cahyono",
+      "kampus": "Universitas Airlangga",
+      "kamar": "3204",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Shapna Nindri Ganesti",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "3204",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Megan Madeeha",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3202",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Wa Safariana",
+      "kampus": "Universitas Pertamina",
+      "kamar": "3202",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Suci Ramadhani Siregar",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "3202",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Aniq Rahma Aisyina",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "3116",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Faiza Tika Aulia Arifin",
+      "kampus": "Universitas IVET",
+      "kamar": "3116",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Laudya Shela Pangaribuan",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "3116",
+      "wisma": "Wisma 3",
+      "jk": "P",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Marvien Lee",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2114",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Waiel Rahid",
+      "kampus": "Universitas Airlangga",
+      "kamar": "2114",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Hafizh Naufal Fahrizaldy",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2114",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Raydhan Faza",
+      "kampus": "ITPB",
+      "kamar": "2114",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Hardian Akhsan Irawan",
+      "kampus": "Universitas Indonesia",
+      "kamar": "2115",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Farhan Fariz Rizqullah",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "2115",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Muhammad Dzaky Al Ghazy",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "2115",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Fajri Islami Akbar",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "2115",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Igreya Hapukh Perdana Ginting",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "2116",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Cristian Michael Halim",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2116",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Keimal Syah Tawurutubun",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2116",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Teguh Iman Saputra",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2116",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Rio Apriyansyah",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2316",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Yoanes De Britto Anthony Aksama",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2316",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Muhammad Brian Maulana Adiarto",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2316",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Niko Panggabean",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2316",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Zulhafiz Al Bukhory",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2315",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Muhammad Bona Satya Pratama",
+      "kampus": "ITPB",
+      "kamar": "2315",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Aburizal Nuraulia Ikhsan",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2315",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Tisna Prima Ramadhan",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2315",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Arjuna Prawira Jaya Diningrat",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2201",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Muhamad Lukman Hakim",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2201",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Mukhammad Abdul Zunus",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2201",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Prasetya Angga Saputra",
+      "kampus": "Universitas IVET",
+      "kamar": "2201",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Markus Nababan",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2202",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Raden Naufal Al Fikri",
+      "kampus": "ITPB",
+      "kamar": "2202",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Taufiq Sadri",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2202",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Ramadhani Anwar",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "2202",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Ramzie Dwiki Firnanda",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "2207",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Arya Zidan Zidnafan",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2207",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Guido Owen Banaorudu Moho",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2207",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Mochamad Ramadhan Aditya Rachman",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2207",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Andika Alfiano",
+      "kampus": "Universitas Jambi",
+      "kamar": "2208",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Farrel Rayhan Sudiana",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2208",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Immanuel Rafael Doa Ginting",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2208",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Arif Febianto",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2208",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Boston Sagala",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2210",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Mahmud",
+      "kampus": "Universitas IVET",
+      "kamar": "2210",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Fabio Firmani",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2210",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Anggi Ilwansyah",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2210",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Mohammad Zanny",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2211",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Nadif Imam Febian",
+      "kampus": "Institut Teknologi Bandung",
+      "kamar": "2211",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Bryan Nathanael Saragih",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2211",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Muhammad Kafa Billah",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2211",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Aidil Tegar Ramadhani",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "2212",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Firsto Al Kautsar Jagad Kurniaji",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2212",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Hastantio Ridhwandi Adam",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2212",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Rafiudin Al Hamidy",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2212",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Diky Indra Permana",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "2213",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Danis Fakhrul Arifin",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2213",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Fauzi Fadhlurrohman",
+      "kampus": "Universitas Indonesia",
+      "kamar": "2213",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Salman Al Farisi",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2213",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2214",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Muhammad Qolbi Imansyah",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2214",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Muhammad Fathur Sabila",
+      "kampus": "Universitas Jambi",
+      "kamar": "2214",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Rafi Adi Prapta Taufik",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2214",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Faiz Rahmatullah",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "2215",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Fathu Royan Alkayisa",
+      "kampus": "Institut Teknologi Bandung",
+      "kamar": "2215",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Raihan Dwindra Kusuma",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2215",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Ridwan Yoga Saputra",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2215",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Ardi Maulana Ahmad",
+      "kampus": "Universitas Udayana",
+      "kamar": "2216",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Muhammad Febriansyah Rizqiamaluddin",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2216",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Satria Panjie Kelana",
+      "kampus": "ITPB",
+      "kamar": "2216",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Fajar Aditya Suharto",
+      "kampus": "Universitas Indonesia",
+      "kamar": "2216",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Nehan Ruwayfi Mika Rahil",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2209",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Muhammad Hafiz Rahman",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2209",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Andharu Daffa Aji",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "2209",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Juneo Caesar Azis Wibowo",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2209",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Mohammad Khanif Nur Khannan",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2301",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Ahmad Irsyaduddin Brillianto",
+      "kampus": "Universitas Indonesia",
+      "kamar": "2301",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Muhammad Syafrie Agung Handaya",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2301",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Michael Joe Feris Siahaan",
+      "kampus": "Institut Teknologi Bandung",
+      "kamar": "2301",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Fakhri Galih Syaefudin",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2302",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Iko Nugroho",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2302",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Nico Virya Ananta",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2302",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Jajik Pangestu",
+      "kampus": "Universitas Airlangga",
+      "kamar": "2302",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Tepidi Tibakoto",
+      "kampus": "Universitas IVET",
+      "kamar": "2303",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Mourlen Lm. Situmorang",
+      "kampus": "Universitas Udayana",
+      "kamar": "2303",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Fadly Nabil Liantama",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2303",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Febrion Caviezel Lumban Batu",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2303",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Raihan Al Farizi",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2304",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Rofil Ramdani",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2304",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Muhammad Dwi Rama",
+      "kampus": "Universitas PGRI Ronggolawe Tuban",
+      "kamar": "2304",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Muhamad Fibril Abhigail",
+      "kampus": "Universitas Singaperbangsa Karawang",
+      "kamar": "2304",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Sulthan Rafi Albasith",
+      "kampus": "ITPB",
+      "kamar": "2305",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Danial Ghazi Arsyad",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "2305",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Jonathan Cristofel Siburian",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2305",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Muhammad Salman Alfauzan Dudayev",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2305",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Ahdan Rozakun Nawafi",
+      "kampus": "ITPB",
+      "kamar": "2306",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Muhammad Ulinnuha",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2306",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Muhammad Adif Febrian",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2306",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Azril Fahmiardi",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2306",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Mochamad Adi Krisnawan",
+      "kampus": "Universitas Airlangga",
+      "kamar": "2307",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Mei Nor Hafizal",
+      "kampus": "Universitas Airlangga",
+      "kamar": "2307",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Zacky Brayen Alversyah",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2307",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2307",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Absalom Sergio Aquero Rombon",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2308",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Rizki Adnan Affandi",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2308",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Candra Fradika Yoani",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2308",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Bintang Simparico",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2308",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Abdan Habib Bait Mahbubi",
+      "kampus": "Universitas IVET",
+      "kamar": "2309",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Aqilla Sakhaa Ar Ridwan",
+      "kampus": "Institut Teknologi Sepuluh Nopember",
+      "kamar": "2309",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Muhammad Fatih Putra Nugraha",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2309",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Al Fharidz Fajar Ramadhansyah",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2309",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Hazel Tsaqif Arrizqy",
+      "kampus": "Politeknik Negeri Cilacap",
+      "kamar": "2310",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Mohammad Shan Athar Belmiro",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "2310",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Ardianto Simanjuntak",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "2310",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "M. Sulthon Syafiq Daniala Romli",
+      "kampus": "Universitas Diponegoro",
+      "kamar": "2312",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Resal Abdi Alhaqi",
+      "kampus": "Universitas Sultan Ageng Tirtayasa",
+      "kamar": "2312",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Akhdan Novrizal Tumanggor",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 8"
+    },
+    {
+      "nama": "Muhamad Febra Aqmal",
+      "kampus": "Universitas Gadjah Mada",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Benediktus Teti Nahak",
+      "kampus": "Universitas IVET",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Tubagus Daiva Ardila",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 6"
+    },
+    {
+      "nama": "Aldo Firma Saragih",
+      "kampus": "Universitas Negeri Yogyakarta",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 5"
+    },
+    {
+      "nama": "Rio Ferdinand Munthe",
+      "kampus": "Universitas Brawijaya",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 7"
+    },
+    {
+      "nama": "Muhammad Naufal",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Arris Ahmad Fadillah",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2203",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 9"
+    },
+    {
+      "nama": "Bimasakti Nayottama",
+      "kampus": "Institut Pertanian Bogor",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 1"
+    },
+    {
+      "nama": "Putra Safira Mahardika",
+      "kampus": "Universitas Sebelas Maret",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Raden Putro Prakoso Rahmat",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Nabil Faiz Pangestu",
+      "kampus": "Universitas Padjadjaran",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Fajar Dwi Saputra",
+      "kampus": "Universitas Sunan Bonang",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 4"
+    },
+    {
+      "nama": "Rafiq Wahid Alifudin",
+      "kampus": "Universitas Wiralodra",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 2"
+    },
+    {
+      "nama": "Zia Zahron",
+      "kampus": "Universitas Pertamina",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    },
+    {
+      "nama": "Nathanael Aditya Nugraha",
+      "kampus": "Institut Teknologi Sumatera",
+      "kamar": "2205",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": "Bus 3"
+    }
+  ],
+  "buses": [
+    {
+      "number": 1,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 29,
+      "foundation": 1,
+      "crew": 1,
+      "lo": "Nava"
+    },
+    {
+      "number": 2,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 29,
+      "foundation": 0,
+      "crew": 2,
+      "lo": "Faiza"
+    },
+    {
+      "number": 3,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 29,
+      "foundation": 1,
+      "crew": 1,
+      "lo": "Patir"
+    },
+    {
+      "number": 4,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 29,
+      "foundation": 1,
+      "crew": 1,
+      "lo": "Dicky"
+    },
+    {
+      "number": 5,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 29,
+      "foundation": 1,
+      "crew": 1,
+      "lo": "Fadhil"
+    },
+    {
+      "number": 6,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 30,
+      "foundation": 1,
+      "crew": 0,
+      "lo": null
+    },
+    {
+      "number": 7,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 29,
+      "foundation": 2,
+      "crew": 0,
+      "lo": null
+    },
+    {
+      "number": 8,
+      "operator": "Bigbird Bravo",
+      "capacity": 31,
+      "passengers": 31,
+      "participants": 29,
+      "foundation": 2,
+      "crew": 0,
+      "lo": null
+    },
+    {
+      "number": 9,
+      "operator": "Bus tambahan",
+      "capacity": 35,
+      "passengers": 35,
+      "participants": 34,
+      "foundation": 1,
+      "crew": 0,
+      "lo": null
+    }
+  ],
+  "fleetConfirmation": "8 Bigbird Bravo 31 kursi dan 1 bus tambahan non-Bigbird 35 kursi; dikonfirmasi pemilik 1 Desember 2026.",
+  "sourceModifiedAt": "2026-12-01T12:20:57.142Z",
+  "roomsSourceGid": "1616061057",
+  "busesSourceGid": "1072682762",
+  "sources": {
+    "booklet": "Materi - Booklet Capacity Building Beasiswa Pertamina2026 (1).pdf, halaman 15",
+    "rundown": "Rundown_ASB_3Des2026 (2).pdf, revisi 1 Desember 2026",
+    "facilities": "https://www.bluebirdgroup.com/product/charter-bus?lang=en"
+  },
+  "day2": [
+    {
+      "time": "04.45",
+      "title": "Kumpul di lobi Wisma UT",
+      "note": "Berbaris sesuai nomor bus. Terima boots dan ponco, lalu absensi sebelum naik."
+    },
+    {
+      "time": "05.00–06.30",
+      "title": "Perjalanan menuju KHDTK Parungpanjang",
+      "note": "Boots sudah dipakai. Dari titik turun bus, berjalan sekitar 10 menit bersama usher."
+    },
+    {
+      "time": "06.30–07.00",
+      "title": "Registrasi & pembagian alat tanam",
+      "note": "Scan QR, penitipan sepatu, lalu berkumpul bersama tim di tenda."
+    },
+    {
+      "time": "07.00–07.05",
+      "title": "Pembukaan oleh MC",
+      "note": "Tenda utama KHDTK."
+    },
+    {
+      "time": "07.05–07.20",
+      "title": "Sambutan Presiden Direktur Pertamina Foundation",
+      "note": "Agus Mashud S. Asngari."
+    },
+    {
+      "time": "07.20–07.35",
+      "title": "Sambutan Rektor Unusia",
+      "note": "Dr. Fariz Alnizar, M.Hum."
+    },
+    {
+      "time": "07.35–07.45",
+      "title": "Simbolis Aksi Sobat Bumi & dokumentasi",
+      "note": "Pimpinan Pertamina dan PF mengikuti konfirmasi panitia."
+    },
+    {
+      "time": "07.45–08.00",
+      "title": "Briefing keselamatan & teknis tanam",
+      "note": "Ikuti pengelola KHDTK, petani pendamping, dan ketua tim."
+    },
+    {
+      "time": "08.00–08.15",
+      "title": "Mobilisasi ke wilayah penanaman",
+      "note": "Berjalan satu baris sesuai zona A–C; ikuti usher dan pendamping."
+    },
+    {
+      "time": "08.15–09.45",
+      "title": "Penanaman bersama",
+      "note": "Menanam bersama petani pendamping. Jaga jarak aman dan ikuti arahan keselamatan."
+    },
+    {
+      "time": "09.45–10.00",
+      "title": "Kembali ke tenda",
+      "note": "Absensi ulang bersama ketua tim."
+    },
+    {
+      "time": "10.00–10.30",
+      "title": "Cuci tangan & kembali ke kursi",
+      "note": "Bilas boots, ambil sepatu, dan kumpulkan sampah per tim."
+    },
+    {
+      "time": "10.30–10.35",
+      "title": "Penutupan oleh MC",
+      "note": "Informasi perjalanan kembali dan dokumentasi."
+    },
+    {
+      "time": "10.35–11.00",
+      "title": "Mobilisasi ke bus",
+      "note": "Berjalan bersama usher ke bus; absensi sebelum berangkat."
+    },
+    {
+      "time": "11.00–12.30",
+      "title": "Perjalanan kembali ke Wisma UT",
+      "note": "Ikuti bus sesuai manifest."
+    },
+    {
+      "time": "12.30–14.10",
+      "title": "Istirahat, salat & makan",
+      "note": "Wisma UT, kamar masing-masing."
+    },
+    {
+      "time": "14.10–14.20",
+      "title": "Mobilisasi ke Convention Hall UTCC",
+      "note": "Kembali berkumpul untuk sesi sore."
+    },
+    {
+      "time": "14.20–14.25",
+      "title": "Pembukaan sesi sore oleh MC",
+      "note": "Convention Hall UTCC."
+    },
+    {
+      "time": "14.25–15.55",
+      "title": "Sosialisasi Desa Energi Berdikari",
+      "note": "Sesi hybrid di Convention Hall UTCC."
+    },
+    {
+      "time": "15.55–17.25",
+      "title": "Materi PFsains & PFmuda",
+      "note": "Convention Hall UTCC."
+    },
+    {
+      "time": "17.25–18.40",
+      "title": "Istirahat & salat",
+      "note": "Persiapan sharing session."
+    },
+    {
+      "time": "18.40–20.30",
+      "title": "Sharing session internal PF",
+      "note": "Restaurant · agenda internal dan alumni PF."
+    },
+    {
+      "time": "20.30–20.45",
+      "title": "Kembali ke Wisma",
+      "note": "Persiapan Inaugurasi 4 Desember; ikuti info keberangkatan dari panitia."
+    }
+  ]
+}

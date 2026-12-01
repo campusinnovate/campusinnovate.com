@@ -15,8 +15,8 @@ test('rundown includes all three days, the afternoon sessions and unconfirmed fi
  view.days[2].pick();view=c.renderVals();assert.equal(view.fixedDay,true);assert.equal(view.rundown[0].timeLabel,'06.00');assert.match(view.dayNote,/menunggu PF/);assert.equal(view.rundown[1].timeLabel,'06.30 – 08.55');assert.ok(view.rundown[1].pic.includes('08.25'));
 });
 test('guide excludes crew-only briefing and each portal gets the compact keyboard-accessible menu',()=>{
- const guide=readFileSync('public/ittinerary/index.html','utf8');assert.ok(!guide.includes('Briefing crew &amp; cek armada'));assert.ok(guide.includes('05.30'));assert.ok(guide.includes('kemeja putih')||guide.includes('Kemeja putih'));
+ const guide=readFileSync('public/ittinerary/index.html','utf8');assert.ok(!guide.includes('Briefing crew &amp; cek armada'));assert.ok(guide.includes('04.45'));assert.ok(guide.includes('05.00–06.30'));assert.ok(guide.includes('kemeja putih')||guide.includes('Kemeja putih'));
  for(const file of ['public/ittinerary/index.html',...['index','rundown','panitia','peserta','logistik','kontak'].map(n=>'public/tracker/'+n+'.html')]){
-  const html=readFileSync(file,'utf8');assert.ok(html.includes('class="portal-menu"'));assert.ok(html.includes('/event-ui/navigation.js'));assert.ok(html.indexOf('class="portal-topbar"')<html.indexOf('<section'));assert.ok(!/9 (?:big )?bus/.test(html));
+  const html=readFileSync(file,'utf8');assert.ok(html.includes('class="portal-menu"'));assert.ok(html.includes('/event-ui/navigation.js'));assert.ok(html.indexOf('class="portal-topbar"')<html.indexOf('<section'));if(file.startsWith('public/tracker/'))assert.ok(!/9 (?:big )?bus/.test(html));
  }
 });

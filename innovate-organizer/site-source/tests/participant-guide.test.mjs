@@ -9,10 +9,20 @@ test('both participant guide addresses serve a native document with working asse
  for(const [,path]of html.matchAll(/(?:src|href)="(\/(?:ittinerary\/assets|event-ui)\/[^"?]+)"/g))assert.ok(existsSync('public'+path),path);
  for(const [,id]of html.matchAll(/href="#([^"?]+)"/g))assert.ok(html.includes('id="'+id+'"'),id);
 });
-test('unreceived room names are not fabricated; search works after confirmed data is supplied',()=>{
- const c=logic();assert.equal(c.renderVals().rooms.length,0);assert.equal(c.renderVals().empty,true);
- c.setState({rooms:[{kamar:'101',nama:'Peserta Uji',kampus:'Kampus Uji',jk:'L',bus:'1'},{kamar:'202',nama:'Peserta Dua',kampus:'Contoh',jk:'P',bus:'2'}]});c.setState({q:'101'});assert.equal(c.renderVals().rooms.length,1);
- c.renderVals().setQ({target:{value:'  PESERTA UJI  '}});assert.equal(c.renderVals().rooms.length,1);c.setState({q:'tidak-ada'});assert.equal(c.renderVals().empty,true);
+test('confirmed participant lookup matches names, campus, rooms and buses without exposing phone numbers',()=>{
+ const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));
+ const c=logic();assert.equal(c.renderVals().rooms.length,267);assert.equal(c.renderVals().empty,false);
+ c.renderVals().setQ({target:{value:'  NABILA DEWI PUSPITASARI  '}});let found=c.renderVals().rooms;assert.equal(found.length,1);assert.equal(found[0].kamar,'2101');assert.equal(found[0].wisma,'Wisma 2');
+ c.setState({q:'Bus 9'});found=c.renderVals().rooms;assert.equal(found.length,34);assert.ok(found.every(r=>r.armada==='Bus tambahan · 35 kursi'));
+ c.setState({q:'2101'});assert.equal(c.renderVals().rooms.length,4);
+ c.setState({q:'tidak-ada'});assert.equal(c.renderVals().empty,true);
+ assert.equal(data.buses.length,9);assert.equal(data.buses.reduce((n,b)=>n+b.capacity,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.passengers,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.participants,0),267);
+ assert.ok(data.buses.every(b=>b.passengers<=b.capacity));assert.equal(data.buses[8].capacity,35);assert.equal(data.buses[8].operator,'Bus tambahan');
+ assert.equal(new Set(data.rooms.map(r=>r.nama.toLowerCase())).size,267);assert.equal(new Set(data.rooms.map(r=>r.kamar)).size,73);
+ assert.ok(data.rooms.every(r=>Object.keys(r).every(k=>['nama','kampus','kamar','wisma','jk','bus'].includes(k))));
+ assert.equal(data.day2[0].time,'04.45');assert.equal(data.day2[1].time,'05.00–06.30');assert.equal(data.day2.at(-1).time,'20.30–20.45');
+ assert.match(html,/Smart casual dan jas almamater kampus/);assert.match(html,/Casual nyaman/i);assert.match(html,/Kaos kegiatan, celana nyaman, sepatu tertutup/);
+ assert.doesNotMatch(html,/59 peserta|295<|05\.30|Kemeja berkerah|Kaos lengan panjang/);
 });
 test('five confirmed contacts follow the PDF bus assignments and the user-confirmed Patir alias',()=>{
  const expected=JSON.parse(readFileSync('public/event-data/pertamina-2026-lo.json','utf8'));const los=logic().renderVals().los;assert.equal(los.length,5);
