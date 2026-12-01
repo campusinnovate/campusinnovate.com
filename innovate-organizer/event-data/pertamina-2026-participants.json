@@ -3,7 +3,8 @@
   "sourceSpreadsheetId": "1Y0U8gib8iCzQGJQQn-tBw0Ze-Tx56Pq3",
   "sourceSheets": {
     "rooms": "Rooming List",
-    "buses": "Bus List"
+    "buses": "Bus List KHDTK",
+    "busesGrha": "Bus List Grha"
   },
   "rooms": [
     {
@@ -12,7 +13,8 @@
       "kamar": "2101",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Najwa Putri Indira Kusuma",
@@ -20,7 +22,8 @@
       "kamar": "2101",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Diva Nisa Nuruzulfah",
@@ -28,7 +31,8 @@
       "kamar": "2101",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Witri Suharyatin",
@@ -36,7 +40,8 @@
       "kamar": "2101",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Salsabila",
@@ -44,7 +49,8 @@
       "kamar": "2102",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Nice Anisafitri",
@@ -52,7 +58,8 @@
       "kamar": "2102",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Tantri Liuyi",
@@ -60,7 +67,8 @@
       "kamar": "2102",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Nadia Rahma Azalea Putri",
@@ -68,7 +76,8 @@
       "kamar": "2102",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Awalia Salma Farikhah",
@@ -76,7 +85,8 @@
       "kamar": "2103",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Annisa Hana Devi",
@@ -84,7 +94,8 @@
       "kamar": "2103",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Auliya Atika Mauliani",
@@ -92,7 +103,8 @@
       "kamar": "2103",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Arini Sekar Taji",
@@ -100,7 +112,8 @@
       "kamar": "2103",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Zata Amanda Shafira",
@@ -108,7 +121,8 @@
       "kamar": "2104",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Anggiana Chantika Fitri",
@@ -116,7 +130,8 @@
       "kamar": "2104",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Putri Delvi Silvia",
@@ -124,7 +139,8 @@
       "kamar": "2104",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Septi Aulia",
@@ -132,7 +148,8 @@
       "kamar": "2104",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Elsya Putri Oktavianingsih",
@@ -140,7 +157,8 @@
       "kamar": "2105",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Marsya Nurul Aulia",
@@ -148,7 +166,8 @@
       "kamar": "2105",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Raden Rara Sekar Gandes Gantari",
@@ -156,7 +175,8 @@
       "kamar": "2105",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Syapira Ghiska Nanda",
@@ -164,7 +184,8 @@
       "kamar": "2105",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Fadiyah Azzah Maisarah Yusuf",
@@ -172,7 +193,8 @@
       "kamar": "2106",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Ghaitsaa Azira",
@@ -180,7 +202,8 @@
       "kamar": "2106",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Annisa Balqis Kusuma Putri",
@@ -188,7 +211,8 @@
       "kamar": "2106",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Khaulah Ummaira Al Khansa",
@@ -196,7 +220,8 @@
       "kamar": "2106",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Nasywa Dava Fajrina",
@@ -204,7 +229,8 @@
       "kamar": "2107",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Aisya Najma Nadira",
@@ -212,7 +238,8 @@
       "kamar": "2107",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Maya Puspita Sari",
@@ -220,7 +247,8 @@
       "kamar": "2107",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Keysia Cinta Mutiara Simangunsong",
@@ -228,7 +256,8 @@
       "kamar": "2107",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Putriani Pirma A Sagala",
@@ -236,7 +265,8 @@
       "kamar": "2108",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Khaerunnisa Az-zahra",
@@ -244,7 +274,8 @@
       "kamar": "2108",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Shofiyyatul Ghoniyyah",
@@ -252,7 +283,8 @@
       "kamar": "2108",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Malika Eliza Rahman",
@@ -260,7 +292,8 @@
       "kamar": "2108",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Gabriella Ranya Cleodora",
@@ -268,7 +301,8 @@
       "kamar": "2109",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Rosava Artya Meidiya",
@@ -276,7 +310,8 @@
       "kamar": "2109",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Devika Eka Ramadhani",
@@ -284,7 +319,8 @@
       "kamar": "2109",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Alya Fitri Astari",
@@ -292,7 +328,8 @@
       "kamar": "2109",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Najwa Salsa Bella",
@@ -300,7 +337,8 @@
       "kamar": "2110",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Vica Lovina",
@@ -308,7 +346,8 @@
       "kamar": "2110",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Shabrina Aulia Denafa",
@@ -316,7 +355,8 @@
       "kamar": "2110",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
@@ -324,7 +364,8 @@
       "kamar": "2110",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Lestin Amelia Rafiqoh",
@@ -332,7 +373,8 @@
       "kamar": "2111",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Aza Ma Rifatun Niswa",
@@ -340,7 +382,8 @@
       "kamar": "2111",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Chyndana Vilza Humaidyah",
@@ -348,7 +391,8 @@
       "kamar": "2111",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Hasna Diva Salsabilla",
@@ -356,7 +400,8 @@
       "kamar": "2111",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Azza Almira Lalitya",
@@ -364,7 +409,8 @@
       "kamar": "2112",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Dwi Yanti Adam Makno",
@@ -372,7 +418,8 @@
       "kamar": "2112",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Siti Khadijah Icha Olivia",
@@ -380,7 +427,8 @@
       "kamar": "2112",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Khoyyiroh Zatil Aqmar",
@@ -388,7 +436,8 @@
       "kamar": "2112",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Azmi Arifatus Salma",
@@ -396,7 +445,8 @@
       "kamar": "2113",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Dwita Diyah Pratiwi",
@@ -404,7 +454,8 @@
       "kamar": "2113",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Lala Diana Mita",
@@ -412,7 +463,8 @@
       "kamar": "2113",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Jesenda Reigita Shalom Pasassang",
@@ -420,7 +472,8 @@
       "kamar": "2113",
       "wisma": "Wisma 2",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Aulia Eva Rosanda",
@@ -428,7 +481,8 @@
       "kamar": "3313",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Farah Gunawan",
@@ -436,7 +490,8 @@
       "kamar": "3313",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Imelda Kirana",
@@ -444,7 +499,8 @@
       "kamar": "3313",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Audrey Rania Putri",
@@ -452,7 +508,8 @@
       "kamar": "3311",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Adelia Anggarwati",
@@ -460,7 +517,8 @@
       "kamar": "3311",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Handara Kinasih Maheswara Poerwadi",
@@ -468,7 +526,8 @@
       "kamar": "3311",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Yunita Fatma Ayunidya",
@@ -476,7 +535,8 @@
       "kamar": "3309",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Nurlaela",
@@ -484,7 +544,8 @@
       "kamar": "3309",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Arisma Shaskia Paramita",
@@ -492,7 +553,8 @@
       "kamar": "3309",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Rosya Nur Qomariyah",
@@ -500,7 +562,8 @@
       "kamar": "3307",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Belinda Vaniaprima",
@@ -508,7 +571,8 @@
       "kamar": "3307",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Sheza Vanisha Kalila",
@@ -516,7 +580,8 @@
       "kamar": "3307",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Nelci Lenorci Fenanlabir",
@@ -524,7 +589,8 @@
       "kamar": "3305",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Marcella Sisilia Sitepu",
@@ -532,7 +598,8 @@
       "kamar": "3305",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Qonita Hilyatul Firdausa",
@@ -540,7 +607,8 @@
       "kamar": "3305",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Putri Nia Agustin",
@@ -548,7 +616,8 @@
       "kamar": "3303",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Suci Mahrani",
@@ -556,7 +625,8 @@
       "kamar": "3303",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Rafeyfa Nathazwa Affida",
@@ -564,7 +634,8 @@
       "kamar": "3303",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Adzkya Laini Putri",
@@ -572,7 +643,8 @@
       "kamar": "3213",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Sarah Noviana C. Simatupang",
@@ -580,7 +652,8 @@
       "kamar": "3213",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Earlene Naifah Yumna Shakti",
@@ -588,7 +661,8 @@
       "kamar": "3213",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Nadia Azka Silmy Ahsani",
@@ -596,7 +670,8 @@
       "kamar": "3211",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Adinda Putri Azzahra",
@@ -604,7 +679,8 @@
       "kamar": "3211",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Nadia Azizatun Nafisah",
@@ -612,7 +688,8 @@
       "kamar": "3211",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Siti Nadzirah",
@@ -620,7 +697,8 @@
       "kamar": "3209",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Shahila Petricia",
@@ -628,7 +706,8 @@
       "kamar": "3209",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Ade Aulia Pramudhita",
@@ -636,7 +715,8 @@
       "kamar": "3209",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Raden Roro Almira Mulia Savitri",
@@ -644,7 +724,8 @@
       "kamar": "3207",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Tri Mei Apta Arjanti",
@@ -652,7 +733,8 @@
       "kamar": "3207",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Finastika Khoirunisa",
@@ -660,7 +742,8 @@
       "kamar": "3207",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Sabrina Nuraida Sasongko",
@@ -668,7 +751,8 @@
       "kamar": "3205",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Tiara Priskila Ester Lumi",
@@ -676,7 +760,8 @@
       "kamar": "3205",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Faradilla Dwi Aryani",
@@ -684,7 +769,8 @@
       "kamar": "3205",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Daffa Ailla Ardika",
@@ -692,7 +778,8 @@
       "kamar": "3203",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Imelda Andriani Komala",
@@ -700,7 +787,8 @@
       "kamar": "3203",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Zahrani Dwi Aryanti",
@@ -708,7 +796,8 @@
       "kamar": "3203",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Alwiyah Mulachela",
@@ -716,7 +805,8 @@
       "kamar": "3201",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Ranthy Vitria Wijaksana",
@@ -724,7 +814,8 @@
       "kamar": "3201",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Nabila Ayu Az Zahra",
@@ -732,7 +823,8 @@
       "kamar": "3201",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Kayla Garnetha Natania",
@@ -740,7 +832,8 @@
       "kamar": "3111",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Fanisa Zahira Priyanka",
@@ -748,7 +841,8 @@
       "kamar": "3111",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Sharrin Nessia Maulida",
@@ -756,7 +850,8 @@
       "kamar": "3111",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Nayla Rizka Nurfadilla Parma",
@@ -764,7 +859,8 @@
       "kamar": "3109",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Syifa Nabila Dyanto",
@@ -772,7 +868,8 @@
       "kamar": "3109",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Alicia Andiayani Anugerah Riswanto",
@@ -780,7 +877,8 @@
       "kamar": "3109",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Alaicha Rahmadhania Putri Wibisono",
@@ -788,7 +886,8 @@
       "kamar": "3316",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Chesya Adelya",
@@ -796,7 +895,8 @@
       "kamar": "3316",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Aqila Bahiratul Hakimah",
@@ -804,7 +904,8 @@
       "kamar": "3316",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Faathimah Annaafiah",
@@ -812,7 +913,8 @@
       "kamar": "3312",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Ghina Naila Lestari",
@@ -820,7 +922,8 @@
       "kamar": "3312",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Aurelia Mecca Andjani",
@@ -828,7 +931,8 @@
       "kamar": "3312",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Shafa Feby Ayuningtyas",
@@ -836,7 +940,8 @@
       "kamar": "3310",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Nur Junita",
@@ -844,7 +949,8 @@
       "kamar": "3310",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Habiba Rodhiana",
@@ -852,7 +958,8 @@
       "kamar": "3310",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Anggita Sukma Anggun Simbolon",
@@ -860,7 +967,8 @@
       "kamar": "3308",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Syifa Azzahra",
@@ -868,7 +976,8 @@
       "kamar": "3308",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Bunga Adelya Novianti",
@@ -876,7 +985,8 @@
       "kamar": "3308",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Rahma Rizqia",
@@ -884,7 +994,8 @@
       "kamar": "3306",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Safna Maulida",
@@ -892,7 +1003,8 @@
       "kamar": "3306",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Daleya Fakhrun Nisa",
@@ -900,7 +1012,8 @@
       "kamar": "3306",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Brikita Rahel Silaban",
@@ -908,7 +1021,8 @@
       "kamar": "3304",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Vallerin Maleachi Sumbayak",
@@ -916,7 +1030,8 @@
       "kamar": "3304",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Mulan Reihat En Nejad",
@@ -924,7 +1039,8 @@
       "kamar": "3304",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Syifa Rajiih",
@@ -932,7 +1048,8 @@
       "kamar": "3302",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Zakiati Latifa",
@@ -940,7 +1057,8 @@
       "kamar": "3302",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Yoja Anjarwatussolekah",
@@ -948,7 +1066,8 @@
       "kamar": "3302",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Nafisha Prita Aurellya",
@@ -956,7 +1075,8 @@
       "kamar": "3216",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Sinta Bella Wati",
@@ -964,7 +1084,8 @@
       "kamar": "3216",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Nyi Panca Maulidya",
@@ -972,7 +1093,8 @@
       "kamar": "3216",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Suci Maharani",
@@ -980,7 +1102,8 @@
       "kamar": "3212",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Adeyla Okta Ramadhani",
@@ -988,7 +1111,8 @@
       "kamar": "3212",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Febriana Nur Hidayah",
@@ -996,7 +1120,8 @@
       "kamar": "3212",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Lusia Ira Widya",
@@ -1004,7 +1129,8 @@
       "kamar": "3210",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Vinon Apip Pranata",
@@ -1012,7 +1138,8 @@
       "kamar": "3210",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Betaria Martogi Siregar",
@@ -1020,7 +1147,8 @@
       "kamar": "3210",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Nashriyyah Nur Imani",
@@ -1028,7 +1156,8 @@
       "kamar": "3208",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Belvana Khansa Ramadhani",
@@ -1036,7 +1165,8 @@
       "kamar": "3208",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Sadira Rafa Amalia",
@@ -1044,7 +1174,8 @@
       "kamar": "3208",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Tessa B.l. Manurung",
@@ -1052,7 +1183,8 @@
       "kamar": "3206",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Ayunisa Hafsari Ningsih",
@@ -1060,7 +1192,8 @@
       "kamar": "3206",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Nanda Adis Nurapriliani",
@@ -1068,7 +1201,8 @@
       "kamar": "3206",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Carissa Dea Lova Br. Purba",
@@ -1076,7 +1210,8 @@
       "kamar": "3204",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Chelsea Aulia Cahyono",
@@ -1084,7 +1219,8 @@
       "kamar": "3204",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Shapna Nindri Ganesti",
@@ -1092,7 +1228,8 @@
       "kamar": "3204",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Megan Madeeha",
@@ -1100,7 +1237,8 @@
       "kamar": "3202",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Wa Safariana",
@@ -1108,7 +1246,8 @@
       "kamar": "3202",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Suci Ramadhani Siregar",
@@ -1116,7 +1255,8 @@
       "kamar": "3202",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Aniq Rahma Aisyina",
@@ -1124,7 +1264,8 @@
       "kamar": "3116",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Faiza Tika Aulia Arifin",
@@ -1132,7 +1273,8 @@
       "kamar": "3116",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Laudya Shela Pangaribuan",
@@ -1140,7 +1282,8 @@
       "kamar": "3116",
       "wisma": "Wisma 3",
       "jk": "P",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Marvien Lee",
@@ -1148,7 +1291,8 @@
       "kamar": "2114",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Waiel Rahid",
@@ -1156,7 +1300,8 @@
       "kamar": "2114",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Hafizh Naufal Fahrizaldy",
@@ -1164,7 +1309,8 @@
       "kamar": "2114",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Raydhan Faza",
@@ -1172,7 +1318,8 @@
       "kamar": "2114",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Hardian Akhsan Irawan",
@@ -1180,7 +1327,8 @@
       "kamar": "2115",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Farhan Fariz Rizqullah",
@@ -1188,7 +1336,8 @@
       "kamar": "2115",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Dzaky Al Ghazy",
@@ -1196,7 +1345,8 @@
       "kamar": "2115",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Fajri Islami Akbar",
@@ -1204,7 +1354,8 @@
       "kamar": "2115",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Igreya Hapukh Perdana Ginting",
@@ -1212,7 +1363,8 @@
       "kamar": "2116",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Cristian Michael Halim",
@@ -1220,7 +1372,8 @@
       "kamar": "2116",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Keimal Syah Tawurutubun",
@@ -1228,7 +1381,8 @@
       "kamar": "2116",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Teguh Iman Saputra",
@@ -1236,7 +1390,8 @@
       "kamar": "2116",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Rio Apriyansyah",
@@ -1244,7 +1399,8 @@
       "kamar": "2316",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Yoanes De Britto Anthony Aksama",
@@ -1252,7 +1408,8 @@
       "kamar": "2316",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Muhammad Brian Maulana Adiarto",
@@ -1260,7 +1417,8 @@
       "kamar": "2316",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Niko Panggabean",
@@ -1268,7 +1426,8 @@
       "kamar": "2316",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Zulhafiz Al Bukhory",
@@ -1276,7 +1435,8 @@
       "kamar": "2315",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Muhammad Bona Satya Pratama",
@@ -1284,7 +1444,8 @@
       "kamar": "2315",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Aburizal Nuraulia Ikhsan",
@@ -1292,7 +1453,8 @@
       "kamar": "2315",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Tisna Prima Ramadhan",
@@ -1300,7 +1462,8 @@
       "kamar": "2315",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Arjuna Prawira Jaya Diningrat",
@@ -1308,7 +1471,8 @@
       "kamar": "2201",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Muhamad Lukman Hakim",
@@ -1316,7 +1480,8 @@
       "kamar": "2201",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Mukhammad Abdul Zunus",
@@ -1324,7 +1489,8 @@
       "kamar": "2201",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Prasetya Angga Saputra",
@@ -1332,7 +1498,8 @@
       "kamar": "2201",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Markus Nababan",
@@ -1340,7 +1507,8 @@
       "kamar": "2202",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Raden Naufal Al Fikri",
@@ -1348,7 +1516,8 @@
       "kamar": "2202",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Taufiq Sadri",
@@ -1356,7 +1525,8 @@
       "kamar": "2202",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Ramadhani Anwar",
@@ -1364,7 +1534,8 @@
       "kamar": "2202",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Ramzie Dwiki Firnanda",
@@ -1372,7 +1543,8 @@
       "kamar": "2207",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Arya Zidan Zidnafan",
@@ -1380,7 +1552,8 @@
       "kamar": "2207",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Guido Owen Banaorudu Moho",
@@ -1388,7 +1561,8 @@
       "kamar": "2207",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Mochamad Ramadhan Aditya Rachman",
@@ -1396,7 +1570,8 @@
       "kamar": "2207",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Andika Alfiano",
@@ -1404,7 +1579,8 @@
       "kamar": "2208",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Farrel Rayhan Sudiana",
@@ -1412,7 +1588,8 @@
       "kamar": "2208",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Immanuel Rafael Doa Ginting",
@@ -1420,7 +1597,8 @@
       "kamar": "2208",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Arif Febianto",
@@ -1428,7 +1606,8 @@
       "kamar": "2208",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Boston Sagala",
@@ -1436,7 +1615,8 @@
       "kamar": "2210",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Mahmud",
@@ -1444,7 +1624,8 @@
       "kamar": "2210",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Fabio Firmani",
@@ -1452,7 +1633,8 @@
       "kamar": "2210",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Anggi Ilwansyah",
@@ -1460,7 +1642,8 @@
       "kamar": "2210",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Mohammad Zanny",
@@ -1468,7 +1651,8 @@
       "kamar": "2211",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Nadif Imam Febian",
@@ -1476,7 +1660,8 @@
       "kamar": "2211",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Bryan Nathanael Saragih",
@@ -1484,7 +1669,8 @@
       "kamar": "2211",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Kafa Billah",
@@ -1492,7 +1678,8 @@
       "kamar": "2211",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Aidil Tegar Ramadhani",
@@ -1500,7 +1687,8 @@
       "kamar": "2212",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Firsto Al Kautsar Jagad Kurniaji",
@@ -1508,7 +1696,8 @@
       "kamar": "2212",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Hastantio Ridhwandi Adam",
@@ -1516,7 +1705,8 @@
       "kamar": "2212",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Rafiudin Al Hamidy",
@@ -1524,7 +1714,8 @@
       "kamar": "2212",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Diky Indra Permana",
@@ -1532,7 +1723,8 @@
       "kamar": "2213",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Danis Fakhrul Arifin",
@@ -1540,7 +1732,8 @@
       "kamar": "2213",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Fauzi Fadhlurrohman",
@@ -1548,7 +1741,8 @@
       "kamar": "2213",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Salman Al Farisi",
@@ -1556,7 +1750,8 @@
       "kamar": "2213",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
@@ -1564,7 +1759,8 @@
       "kamar": "2214",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Qolbi Imansyah",
@@ -1572,7 +1768,8 @@
       "kamar": "2214",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Fathur Sabila",
@@ -1580,7 +1777,8 @@
       "kamar": "2214",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Rafi Adi Prapta Taufik",
@@ -1588,7 +1786,8 @@
       "kamar": "2214",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Faiz Rahmatullah",
@@ -1596,7 +1795,8 @@
       "kamar": "2215",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Fathu Royan Alkayisa",
@@ -1604,7 +1804,8 @@
       "kamar": "2215",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Raihan Dwindra Kusuma",
@@ -1612,7 +1813,8 @@
       "kamar": "2215",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Ridwan Yoga Saputra",
@@ -1620,7 +1822,8 @@
       "kamar": "2215",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Ardi Maulana Ahmad",
@@ -1628,7 +1831,8 @@
       "kamar": "2216",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Muhammad Febriansyah Rizqiamaluddin",
@@ -1636,7 +1840,8 @@
       "kamar": "2216",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Satria Panjie Kelana",
@@ -1644,7 +1849,8 @@
       "kamar": "2216",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Fajar Aditya Suharto",
@@ -1652,7 +1858,8 @@
       "kamar": "2216",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Nehan Ruwayfi Mika Rahil",
@@ -1660,7 +1867,8 @@
       "kamar": "2209",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Hafiz Rahman",
@@ -1668,7 +1876,8 @@
       "kamar": "2209",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Andharu Daffa Aji",
@@ -1676,7 +1885,8 @@
       "kamar": "2209",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Juneo Caesar Azis Wibowo",
@@ -1684,7 +1894,8 @@
       "kamar": "2209",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Mohammad Khanif Nur Khannan",
@@ -1692,7 +1903,8 @@
       "kamar": "2301",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Ahmad Irsyaduddin Brillianto",
@@ -1700,7 +1912,8 @@
       "kamar": "2301",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Muhammad Syafrie Agung Handaya",
@@ -1708,7 +1921,8 @@
       "kamar": "2301",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Michael Joe Feris Siahaan",
@@ -1716,7 +1930,8 @@
       "kamar": "2301",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Fakhri Galih Syaefudin",
@@ -1724,7 +1939,8 @@
       "kamar": "2302",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Iko Nugroho",
@@ -1732,7 +1948,8 @@
       "kamar": "2302",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Nico Virya Ananta",
@@ -1740,7 +1957,8 @@
       "kamar": "2302",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Jajik Pangestu",
@@ -1748,7 +1966,8 @@
       "kamar": "2302",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Tepidi Tibakoto",
@@ -1756,7 +1975,8 @@
       "kamar": "2303",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Mourlen Lm. Situmorang",
@@ -1764,7 +1984,8 @@
       "kamar": "2303",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Fadly Nabil Liantama",
@@ -1772,7 +1993,8 @@
       "kamar": "2303",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Febrion Caviezel Lumban Batu",
@@ -1780,7 +2002,8 @@
       "kamar": "2303",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Raihan Al Farizi",
@@ -1788,7 +2011,8 @@
       "kamar": "2304",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Rofil Ramdani",
@@ -1796,7 +2020,8 @@
       "kamar": "2304",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Muhammad Dwi Rama",
@@ -1804,7 +2029,8 @@
       "kamar": "2304",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Muhamad Fibril Abhigail",
@@ -1812,7 +2038,8 @@
       "kamar": "2304",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Sulthan Rafi Albasith",
@@ -1820,7 +2047,8 @@
       "kamar": "2305",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Danial Ghazi Arsyad",
@@ -1828,7 +2056,8 @@
       "kamar": "2305",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Jonathan Cristofel Siburian",
@@ -1836,7 +2065,8 @@
       "kamar": "2305",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Muhammad Salman Alfauzan Dudayev",
@@ -1844,7 +2074,8 @@
       "kamar": "2305",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Ahdan Rozakun Nawafi",
@@ -1852,7 +2083,8 @@
       "kamar": "2306",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Ulinnuha",
@@ -1860,7 +2092,8 @@
       "kamar": "2306",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Muhammad Adif Febrian",
@@ -1868,7 +2101,8 @@
       "kamar": "2306",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Azril Fahmiardi",
@@ -1876,7 +2110,8 @@
       "kamar": "2306",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Mochamad Adi Krisnawan",
@@ -1884,7 +2119,8 @@
       "kamar": "2307",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Mei Nor Hafizal",
@@ -1892,7 +2128,8 @@
       "kamar": "2307",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Zacky Brayen Alversyah",
@@ -1900,7 +2137,8 @@
       "kamar": "2307",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
@@ -1908,7 +2146,8 @@
       "kamar": "2307",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Absalom Sergio Aquero Rombon",
@@ -1916,7 +2155,8 @@
       "kamar": "2308",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Rizki Adnan Affandi",
@@ -1924,7 +2164,8 @@
       "kamar": "2308",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Candra Fradika Yoani",
@@ -1932,7 +2173,8 @@
       "kamar": "2308",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Bintang Simparico",
@@ -1940,7 +2182,8 @@
       "kamar": "2308",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Abdan Habib Bait Mahbubi",
@@ -1948,7 +2191,8 @@
       "kamar": "2309",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Aqilla Sakhaa Ar Ridwan",
@@ -1956,7 +2200,8 @@
       "kamar": "2309",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Muhammad Fatih Putra Nugraha",
@@ -1964,7 +2209,8 @@
       "kamar": "2309",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Al Fharidz Fajar Ramadhansyah",
@@ -1972,7 +2218,8 @@
       "kamar": "2309",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Hazel Tsaqif Arrizqy",
@@ -1980,7 +2227,8 @@
       "kamar": "2310",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Mohammad Shan Athar Belmiro",
@@ -1988,7 +2236,8 @@
       "kamar": "2310",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Ardianto Simanjuntak",
@@ -1996,7 +2245,8 @@
       "kamar": "2310",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "M. Sulthon Syafiq Daniala Romli",
@@ -2004,7 +2254,8 @@
       "kamar": "2312",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Resal Abdi Alhaqi",
@@ -2012,7 +2263,8 @@
       "kamar": "2312",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Akhdan Novrizal Tumanggor",
@@ -2020,7 +2272,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 8"
+      "bus": "Bus 8",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Muhamad Febra Aqmal",
@@ -2028,7 +2281,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Benediktus Teti Nahak",
@@ -2036,7 +2290,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Tubagus Daiva Ardila",
@@ -2044,7 +2299,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 6"
+      "bus": "Bus 6",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Aldo Firma Saragih",
@@ -2052,7 +2308,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 5"
+      "bus": "Bus 5",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Rio Ferdinand Munthe",
@@ -2060,7 +2317,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 7"
+      "bus": "Bus 7",
+      "busGrha": "Bus 4"
     },
     {
       "nama": "Muhammad Naufal",
@@ -2068,7 +2326,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Arris Ahmad Fadillah",
@@ -2076,7 +2335,8 @@
       "kamar": "2203",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 9"
+      "bus": "Bus 9",
+      "busGrha": "Bus 5"
     },
     {
       "nama": "Bimasakti Nayottama",
@@ -2084,7 +2344,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 1"
+      "bus": "Bus 1",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Putra Safira Mahardika",
@@ -2092,7 +2353,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Raden Putro Prakoso Rahmat",
@@ -2100,7 +2362,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 3"
     },
     {
       "nama": "Nabil Faiz Pangestu",
@@ -2108,7 +2371,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Fajar Dwi Saputra",
@@ -2116,7 +2380,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 4"
+      "bus": "Bus 4",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Rafiq Wahid Alifudin",
@@ -2124,7 +2389,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 2"
+      "bus": "Bus 2",
+      "busGrha": "Bus 1"
     },
     {
       "nama": "Zia Zahron",
@@ -2132,7 +2398,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     },
     {
       "nama": "Nathanael Aditya Nugraha",
@@ -2140,7 +2407,8 @@
       "kamar": "2205",
       "wisma": "Wisma 2",
       "jk": "L",
-      "bus": "Bus 3"
+      "bus": "Bus 3",
+      "busGrha": "Bus 2"
     }
   ],
   "buses": [
@@ -2236,7 +2504,7 @@
     }
   ],
   "fleetConfirmation": "8 Bigbird Bravo 31 kursi dan 1 bus tambahan non-Bigbird 35 kursi; dikonfirmasi pemilik 1 Desember 2026.",
-  "sourceModifiedAt": "2026-12-01T12:20:57.142Z",
+  "sourceModifiedAt": "2026-12-01T14:41:26.162Z",
   "roomsSourceGid": "1616061057",
   "busesSourceGid": "1072682762",
   "sources": {
@@ -2457,6 +2725,72 @@
       "title": "Venue Aksi Sobat Bumi",
       "width": 2400,
       "height": 1697
+    }
+  ],
+  "busesGrha": [
+    {
+      "number": 1,
+      "operator": "Bin Ilyas",
+      "capacity": 59,
+      "passengers": 59,
+      "participants": 54,
+      "foundation": 4,
+      "crew": 1,
+      "lo": "Nava"
+    },
+    {
+      "number": 2,
+      "operator": "Bin Ilyas",
+      "capacity": 59,
+      "passengers": 59,
+      "participants": 54,
+      "foundation": 4,
+      "crew": 1,
+      "lo": "Faiza"
+    },
+    {
+      "number": 3,
+      "operator": "Bin Ilyas",
+      "capacity": 59,
+      "passengers": 59,
+      "participants": 53,
+      "foundation": 5,
+      "crew": 1,
+      "lo": "Patir"
+    },
+    {
+      "number": 4,
+      "operator": "Bin Ilyas",
+      "capacity": 59,
+      "passengers": 59,
+      "participants": 53,
+      "foundation": 5,
+      "crew": 1,
+      "lo": "Dicky"
+    },
+    {
+      "number": 5,
+      "operator": "Bin Ilyas",
+      "capacity": 59,
+      "passengers": 59,
+      "participants": 53,
+      "foundation": 5,
+      "crew": 1,
+      "lo": "Fadhil"
+    }
+  ],
+  "transportDays": [
+    {
+      "date": "2026-12-03",
+      "destination": "KHDTK Parungpanjang",
+      "sourceSheet": "Bus List KHDTK",
+      "units": 9
+    },
+    {
+      "date": "2026-12-04",
+      "destination": "Grha Pertamina",
+      "sourceSheet": "Bus List Grha",
+      "units": 5
     }
   ]
 }

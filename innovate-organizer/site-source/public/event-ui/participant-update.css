@@ -76,3 +76,14 @@
 [data-event-page="guide"] .bin-ilyas-layout figcaption{font-size:13px;color:#536783;margin-top:10px}
 [data-event-page="guide"] .bin-ilyas-route{font-weight:600;color:#0b4ab8}
 @media(max-width:767px){[data-event-page="guide"] .bin-ilyas-layout{grid-template-columns:minmax(0,1fr);gap:14px}[data-event-page="guide"] .bin-ilyas-card h3{font-size:22px}[data-event-page="guide"] .bin-ilyas-card p{font-size:14px!important}}
+
+/* Separate named bus assignments for both event dates. */
+[data-event-page="guide"] .transport-day{border:1px solid #d8e2f4;border-radius:24px;padding:24px;margin-top:24px;background:linear-gradient(145deg,#f6f9ff,#e7effc)}
+[data-event-page="guide"] .transport-day-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:22px}
+[data-event-page="guide"] .transport-day-heading h3{font-size:23px;line-height:1.4;margin:12px 0 0}
+[data-event-page="guide"] .transport-day-heading>strong{color:#0b4ab8;font-size:17px;white-space:nowrap}
+[data-event-page="guide"] .roster-filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;align-items:end}
+[data-event-page="guide"] .roster-date{width:100%;min-height:48px;font-size:15px;padding:12px 38px 12px 14px;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%230a2d5c' stroke-width='2' d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center}
+[data-event-page="guide"] .participant-room{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;margin:12px 0;font-size:14px;color:#536783}
+[data-event-page="guide"] .participant-room strong{color:#0b4ab8;font-size:16px}
+@media(max-width:767px){[data-event-page="guide"] .transport-day{padding:12px;border-radius:18px;margin-top:18px}[data-event-page="guide"] .transport-day-heading{display:block;margin-bottom:16px}[data-event-page="guide"] .transport-day-heading h3{font-size:19px;margin:9px 0 6px}[data-event-page="guide"] .transport-day-heading>strong{font-size:14px}[data-event-page="guide"] .transport-day .bus-grid{gap:8px}[data-event-page="guide"] .transport-day .bus-card{padding:11px!important}[data-event-page="guide"] .transport-day .bus-card h3{font-size:14px}[data-event-page="guide"] .transport-day .bus-card p{font-size:12px!important}[data-event-page="guide"] .transport-day .fleet-card{padding:12px!important}[data-event-page="guide"] .roster-filters{grid-template-columns:minmax(0,1fr);gap:13px}[data-event-page="guide"] .roster-date{font-size:15px}[data-event-page="guide"] .participant-placement strong{font-size:24px}}
