@@ -2242,33 +2242,34 @@
   "sources": {
     "booklet": "Materi - Booklet Capacity Building Beasiswa Pertamina2026 (1).pdf, halaman 15",
     "rundown": "Rundown_ASB_3Des2026 (2).pdf, revisi 1 Desember 2026",
-    "facilities": "https://www.bluebirdgroup.com/product/charter-bus?lang=en"
+    "facilities": "https://www.bluebirdgroup.com/product/charter-bus?lang=en",
+    "day1": "Koordinasi_Teknis_PF_2026_1_Des_2026 (2).pdf, halaman 4"
   },
   "day2": [
     {
       "time": "04.45",
       "title": "Kumpul di lobi Wisma UT",
-      "note": "Berbaris sesuai nomor bus. Terima boots dan ponco, lalu absensi sebelum naik."
+      "note": "Lobi Wisma UT · sesuai nomor bus"
     },
     {
       "time": "05.00–06.30",
       "title": "Perjalanan menuju KHDTK Parungpanjang",
-      "note": "Boots sudah dipakai. Dari titik turun bus, berjalan sekitar 10 menit bersama usher."
+      "note": ""
     },
     {
       "time": "06.30–07.00",
       "title": "Registrasi & pembagian alat tanam",
-      "note": "Scan QR, penitipan sepatu, lalu berkumpul bersama tim di tenda."
+      "note": "Gerbang KHDTK"
     },
     {
       "time": "07.00–07.05",
-      "title": "Pembukaan oleh MC",
-      "note": "Tenda utama KHDTK."
+      "title": "Pembukaan oleh MC Satria",
+      "note": ""
     },
     {
       "time": "07.05–07.20",
       "title": "Sambutan Presiden Direktur Pertamina Foundation",
-      "note": "Agus Mashud S. Asngari."
+      "note": "Agus Mashud S. Asngari"
     },
     {
       "time": "07.20–07.35",
@@ -2278,87 +2279,184 @@
     {
       "time": "07.35–07.45",
       "title": "Simbolis Aksi Sobat Bumi & dokumentasi",
-      "note": "Pimpinan Pertamina dan PF mengikuti konfirmasi panitia."
+      "note": ""
     },
     {
       "time": "07.45–08.00",
       "title": "Briefing keselamatan & teknis tanam",
-      "note": "Ikuti pengelola KHDTK, petani pendamping, dan ketua tim."
+      "note": "Pengelola KHDTK & petani"
     },
     {
       "time": "08.00–08.15",
       "title": "Mobilisasi ke wilayah penanaman",
-      "note": "Berjalan satu baris sesuai zona A–C; ikuti usher dan pendamping."
+      "note": "Zona A–C"
     },
     {
       "time": "08.15–09.45",
       "title": "Penanaman bersama",
-      "note": "Menanam bersama petani pendamping. Jaga jarak aman dan ikuti arahan keselamatan."
+      "note": ""
     },
     {
       "time": "09.45–10.00",
       "title": "Kembali ke tenda",
-      "note": "Absensi ulang bersama ketua tim."
+      "note": ""
     },
     {
       "time": "10.00–10.30",
       "title": "Cuci tangan & kembali ke kursi",
-      "note": "Bilas boots, ambil sepatu, dan kumpulkan sampah per tim."
+      "note": ""
     },
     {
       "time": "10.30–10.35",
-      "title": "Penutupan oleh MC",
-      "note": "Informasi perjalanan kembali dan dokumentasi."
+      "title": "Penutupan oleh MC & foto bersama",
+      "note": ""
     },
     {
       "time": "10.35–11.00",
       "title": "Mobilisasi ke bus",
-      "note": "Berjalan bersama usher ke bus; absensi sebelum berangkat."
+      "note": ""
     },
     {
       "time": "11.00–12.30",
       "title": "Perjalanan kembali ke Wisma UT",
-      "note": "Ikuti bus sesuai manifest."
+      "note": ""
     },
     {
       "time": "12.30–14.10",
       "title": "Istirahat, salat & makan",
-      "note": "Wisma UT, kamar masing-masing."
+      "note": ""
     },
     {
       "time": "14.10–14.20",
       "title": "Mobilisasi ke Convention Hall UTCC",
-      "note": "Kembali berkumpul untuk sesi sore."
+      "note": "Wisma UT · UTCC"
     },
     {
       "time": "14.20–14.25",
       "title": "Pembukaan sesi sore oleh MC",
-      "note": "Convention Hall UTCC."
+      "note": ""
     },
     {
       "time": "14.25–15.55",
       "title": "Sosialisasi Desa Energi Berdikari",
-      "note": "Sesi hybrid di Convention Hall UTCC."
+      "note": "Convention Hall · hybrid"
     },
     {
       "time": "15.55–17.25",
       "title": "Materi PFsains & PFmuda",
-      "note": "Convention Hall UTCC."
+      "note": "Convention Hall"
     },
     {
       "time": "17.25–18.40",
       "title": "Istirahat & salat",
-      "note": "Persiapan sharing session."
+      "note": ""
     },
     {
       "time": "18.40–20.30",
       "title": "Sharing session internal PF",
-      "note": "Restaurant · agenda internal dan alumni PF."
+      "note": "Restaurant"
     },
     {
       "time": "20.30–20.45",
       "title": "Kembali ke Wisma",
-      "note": "Persiapan Inaugurasi 4 Desember; ikuti info keberangkatan dari panitia."
+      "note": ""
+    }
+  ],
+  "day1": [
+    {
+      "time": "08.00–09.00",
+      "title": "Registrasi dan briefing",
+      "note": "Lobi Convention Hall · scan QR & kit peserta"
+    },
+    {
+      "time": "09.00–09.10",
+      "title": "Pembukaan acara, Indonesia Raya",
+      "note": ""
+    },
+    {
+      "time": "09.10–09.25",
+      "title": "Sambutan Pertamina Foundation",
+      "note": "Agus Mashud S. Asngari"
+    },
+    {
+      "time": "09.25–09.45",
+      "title": "Keynote speech",
+      "note": "Arya Dwi Paramita"
+    },
+    {
+      "time": "09.45–09.55",
+      "title": "Seremonial dan dokumentasi",
+      "note": "Pemukulan gong & foto bersama"
+    },
+    {
+      "time": "09.55–10.30",
+      "title": "Coffee break",
+      "note": ""
+    },
+    {
+      "time": "10.30–12.00",
+      "title": "Materi PF dan Beasiswa Pertamina",
+      "note": ""
+    },
+    {
+      "time": "12.00–13.30",
+      "title": "Makan siang dan check-in penginapan",
+      "note": ""
+    },
+    {
+      "time": "13.30–15.00",
+      "title": "Materi Pertamina Business",
+      "note": ""
+    },
+    {
+      "time": "15.00–15.30",
+      "title": "Coffee break",
+      "note": ""
+    },
+    {
+      "time": "15.30–17.00",
+      "title": "Materi Self Development",
+      "note": ""
+    },
+    {
+      "time": "17.00–19.00",
+      "title": "Istirahat dan persiapan malam",
+      "note": ""
+    },
+    {
+      "time": "19.00–21.00",
+      "title": "Materi Capacity Building Sustainability",
+      "note": ""
+    }
+  ],
+  "venueMaps": [
+    {
+      "page": 14,
+      "file": "denah-utcc.webp",
+      "title": "Convention Hall UTCC",
+      "width": 1788,
+      "height": 1215
+    },
+    {
+      "page": 15,
+      "file": "peta-kawasan-ut.webp",
+      "title": "Kawasan UT · Pondok Cabe",
+      "width": 1500,
+      "height": 2278
+    },
+    {
+      "page": 17,
+      "file": "peta-kawasan-khdtk.webp",
+      "title": "Kawasan KHDTK Parungpanjang",
+      "width": 2400,
+      "height": 1697
+    },
+    {
+      "page": 18,
+      "file": "denah-venue-khdtk.webp",
+      "title": "Venue Aksi Sobat Bumi",
+      "width": 2400,
+      "height": 1697
     }
   ]
 }
