@@ -7,3 +7,7 @@ PJ diambil dari nama pertama dengan nomor HP tersedia dalam setiap blok wisma/ka
 Dua blok kamar di sumber terbaru dikoreksi agar data kamar dan PJ sejalan: Brikita/Vallerin/Mulan dari 3304 ke 3106; Syifa/Zakiati/Yoja dari 3302 ke 3108, Wisma 3. Enam pembaruan ini tidak mengubah bus, meja, atau kelompok.
 
 Semua penghuni satu kamar menampilkan kontak PJ yang sama, pada hasil pencarian inline maupun pop-up. Peserta tanpa menginap tidak menampilkan PJ. Desain halaman tetap. Percobaan portal/checklist sebelumnya tidak disertakan.
+
+## Penghuni kamar
+
+Pencarian inline dan pop-up juga menampilkan seluruh nama penghuni kamar yang sama, tepat di bawah PJ. Pencocokan memakai wisma dan kode kamar sekaligus. Daftar mencakup peserta yang dicari, tanpa menambahkan nomor pribadi penghuni lain. Peserta tanpa menginap tidak menampilkan daftar penghuni.

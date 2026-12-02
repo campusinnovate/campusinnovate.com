@@ -181,3 +181,12 @@
 .participant-room-pj>a b{font-weight:700}.participant-room-pj>a:focus-visible{outline:3px solid #0b4ab8;outline-offset:3px;border-radius:4px}
 .participant-room-pj .room-pj-missing{display:block;margin-top:7px;font-size:12px;color:#687891}
 @media(max-width:640px){.participant-room-pj{padding:10px 12px;margin:10px 0 12px}.participant-room-pj>strong{font-size:13px}.participant-room-pj>a{font-size:13px;min-height:40px}.participant-room-pj .room-pj-label{font-size:11px}}
+
+/* Names only: all residents assigned to this room and wisma. */
+.participant-roommates{margin:12px 0 14px;padding:0 2px;min-width:0}
+.participant-roommates h4{margin:0 0 8px;font-size:14px;line-height:1.5;font-weight:700;color:#123b74}
+.participant-roommates h4 span{font-size:12px;font-weight:500;color:#63728c}
+.participant-roommates ul{margin:0;padding:0 0 0 19px;display:grid;gap:6px}
+.participant-roommates li{padding-left:2px;font-size:14px;line-height:1.6;color:#405677;overflow-wrap:anywhere}
+.participant-roommates li::marker{color:#7391b5}
+@media(max-width:640px){.participant-roommates h4,.participant-roommates li{font-size:13px}.participant-roommates ul{gap:5px}}

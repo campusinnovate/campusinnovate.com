@@ -106,6 +106,16 @@ test('room PJ uses the first resident with a phone and stays identical for roomm
  c.setState({q:'Chiara'});assert.equal(c.renderVals().rooms[0].hasPj,false);
  assert.equal((html.match(/class="participant-room-pj"/g)||[]).length,2);
 });
+test('lookup includes all roommates without changing bus, table, or non-residential data',()=>{
+ const c=logic();c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];
+ assert.equal(r.roommateCount,4);assert.deepEqual(Array.from(r.roommates,m=>m.nama),['Nabila Dewi Puspitasari','Najwa Putri Indira Kusuma','Diva Nisa Nuruzulfah','Witri Suharyatin']);
+ assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.bus,'Bus 6');assert.equal(r.meja,27);
+ c.setState({q:'2115'});for(const resident of c.renderVals().rooms){assert.equal(resident.roommateCount,4);assert.equal(resident.pjName,'Farhan Fariz Rizqullah');}
+ c.setState({q:'Sulthon'});r=c.renderVals().rooms[0];assert.equal(r.roommateCount,2);assert.ok(r.roommates.some(m=>m.nama==='Resal Abdi Alhaqi'));
+ c.setState({q:'2203'});for(const resident of c.renderVals().rooms)assert.equal(resident.roommateCount,8);
+ c.setState({q:'Chiara'});r=c.renderVals().rooms[0];assert.equal(r.roommateCount,0);assert.equal(r.roommates.length,0);assert.equal(r.noRoom,true);
+ assert.equal((html.match(/class="participant-roommates"/g)||[]).length,2);
+});
 test('arrival dialog opens with focus, closes cleanly and keeps the inline lookup',()=>{
  let focused=0,opened=0,closed=0,prevented=false;const dialog={open:false,showModal(){this.open=true;opened++;},close(){this.open=false;closed++;}};const input={focus(){focused++;}};const memberDetails={open:true};
  const c=logic({requestAnimationFrame:fn=>fn(),document:{getElementById:id=>id==='participant-search-dialog'?dialog:id==='participant-modal-search'?input:null,querySelectorAll:()=>[memberDetails]}});
