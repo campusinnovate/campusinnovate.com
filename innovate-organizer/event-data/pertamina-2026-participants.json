@@ -5,7 +5,8 @@
     "rooms": "Rooming List",
     "buses": "Bus List KHDTK",
     "busesGrha": "Bus List Grha",
-    "roundTables": "Round Table List"
+    "roundTables": "Round Table List",
+    "groups": "Group List"
   },
   "rooms": [
     {
@@ -16,7 +17,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 27
+      "meja": 27,
+      "phone": "6285251863417",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Najwa Putri Indira Kusuma",
@@ -26,7 +31,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 21
+      "meja": 21,
+      "phone": "6281573170557",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Diva Nisa Nuruzulfah",
@@ -36,7 +45,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 46
+      "meja": 46,
+      "phone": "6281990853952",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Witri Suharyatin",
@@ -46,7 +59,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 47
+      "meja": 47,
+      "phone": "6287724814539",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Salsabila",
@@ -56,7 +73,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 8
+      "meja": 8,
+      "phone": "6282181552522",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Nice Anisafitri",
@@ -66,7 +87,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 28
+      "meja": 28,
+      "phone": "6282125360989",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Tantri Liuyi",
@@ -76,7 +101,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 44
+      "meja": 44,
+      "phone": "6285326944811",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Nadia Rahma Azalea Putri",
@@ -86,7 +115,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 17
+      "meja": 17,
+      "phone": "6285712140818",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Awalia Salma Farikhah",
@@ -96,7 +129,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 42
+      "meja": 42,
+      "phone": "6281227199757",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Annisa Hana Devi",
@@ -106,7 +143,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 14
+      "meja": 14,
+      "phone": "62895424130309",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Auliya Atika Mauliani",
@@ -116,7 +157,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 7
+      "meja": 7,
+      "phone": "628987524845",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Arini Sekar Taji",
@@ -126,7 +171,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 13
+      "meja": 13,
+      "phone": "6289677332700",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Zata Amanda Shafira",
@@ -136,7 +185,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 29
+      "meja": 29,
+      "phone": "6285273151665",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Anggiana Chantika Fitri",
@@ -146,7 +199,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 33
+      "meja": 33,
+      "phone": "6281318052274",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Putri Delvi Silvia",
@@ -156,7 +213,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 7
+      "meja": 7,
+      "phone": "62895621842871",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Septi Aulia",
@@ -166,7 +227,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 5
+      "meja": 5,
+      "phone": "6283856266975",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Elsya Putri Oktavianingsih",
@@ -176,7 +241,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 14
+      "meja": 14,
+      "phone": "6287759271069",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Marsya Nurul Aulia",
@@ -186,7 +255,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 9
+      "meja": 9,
+      "phone": "6281574667811",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Raden Rara Sekar Gandes Gantari",
@@ -196,7 +269,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 13
+      "meja": 13,
+      "phone": "6288221768004",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Syapira Ghiska Nanda",
@@ -206,7 +283,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 6
+      "meja": 6,
+      "phone": "6283897455805",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Fadiyah Azzah Maisarah Yusuf",
@@ -216,7 +297,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 34
+      "meja": 34,
+      "phone": "6287825462552",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Ghaitsaa Azira",
@@ -226,7 +311,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 40
+      "meja": 40,
+      "phone": "6281270388305",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Annisa Balqis Kusuma Putri",
@@ -236,7 +325,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 30
+      "meja": 30,
+      "phone": "6289655662404",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Khaulah Ummaira Al Khansa",
@@ -246,7 +339,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 34
+      "meja": 34,
+      "phone": null,
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Nasywa Dava Fajrina",
@@ -256,7 +353,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 9
+      "meja": 9,
+      "phone": "6282223591250",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Aisya Najma Nadira",
@@ -266,7 +367,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 49
+      "meja": 49,
+      "phone": "6281317798036",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Maya Puspita Sari",
@@ -276,7 +381,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 18
+      "meja": 18,
+      "phone": "6281563820487",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Keysia Cinta Mutiara Simangunsong",
@@ -286,7 +395,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 11
+      "meja": 11,
+      "phone": "6282160917169",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Putriani Pirma A Sagala",
@@ -296,7 +409,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 32
+      "meja": 32,
+      "phone": "6282335687611",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Khaerunnisa Az-zahra",
@@ -306,7 +423,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 14
+      "meja": 14,
+      "phone": "6287711756358",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Shofiyyatul Ghoniyyah",
@@ -316,7 +437,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 15
+      "meja": 15,
+      "phone": "628819673369",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Malika Eliza Rahman",
@@ -326,7 +451,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 42
+      "meja": 42,
+      "phone": "6285156153130",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Gabriella Ranya Cleodora",
@@ -336,7 +465,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 23
+      "meja": 23,
+      "phone": "6289618506198",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Rosava Artya Meidiya",
@@ -346,7 +479,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 48
+      "meja": 48,
+      "phone": "6285790827674",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Devika Eka Ramadhani",
@@ -356,7 +493,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 27
+      "meja": 27,
+      "phone": "6283861065073",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Alya Fitri Astari",
@@ -366,7 +507,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 37
+      "meja": 37,
+      "phone": "6287878404207",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Najwa Salsa Bella",
@@ -376,7 +521,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 38
+      "meja": 38,
+      "phone": "6285791361895",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Vica Lovina",
@@ -386,7 +535,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 35
+      "meja": 35,
+      "phone": "6285643128761",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Shabrina Aulia Denafa",
@@ -396,7 +549,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 4
+      "meja": 4,
+      "phone": "6285383720703",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
@@ -406,7 +563,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 29
+      "meja": 29,
+      "phone": "6281907381197",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Lestin Amelia Rafiqoh",
@@ -416,7 +577,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 3
+      "meja": 3,
+      "phone": "6287763399193",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Aza Ma Rifatun Niswa",
@@ -426,7 +591,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 27
+      "meja": 27,
+      "phone": "6285604470978",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Chyndana Vilza Humaidyah",
@@ -436,7 +605,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 50
+      "meja": 50,
+      "phone": "6281235452353",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Hasna Diva Salsabilla",
@@ -446,7 +619,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 26
+      "meja": 26,
+      "phone": "628984625712",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Azza Almira Lalitya",
@@ -456,7 +633,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 22
+      "meja": 22,
+      "phone": "6281772392924",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Dwi Yanti Adam Makno",
@@ -466,7 +647,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 13
+      "meja": 13,
+      "phone": "6283131332864",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Siti Khadijah Icha Olivia",
@@ -476,7 +661,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 28
+      "meja": 28,
+      "phone": "6281268579858",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Khoyyiroh Zatil Aqmar",
@@ -486,7 +675,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 2
+      "meja": 2,
+      "phone": "6282171959758",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Azmi Arifatus Salma",
@@ -496,7 +689,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 46
+      "meja": 46,
+      "phone": "6282143691240",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Dwita Diyah Pratiwi",
@@ -506,7 +703,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 47
+      "meja": 47,
+      "phone": "6281229703833",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Lala Diana Mita",
@@ -516,7 +717,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 26
+      "meja": 26,
+      "phone": "6285922338061",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Jesenda Reigita Shalom Pasassang",
@@ -526,7 +731,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 17
+      "meja": 17,
+      "phone": "6289666063687",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Aulia Eva Rosanda",
@@ -536,7 +745,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 41
+      "meja": 41,
+      "phone": "6282324514698",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Farah Gunawan",
@@ -546,7 +759,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 24
+      "meja": 24,
+      "phone": "6282287152942",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Imelda Kirana",
@@ -556,7 +773,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 13
+      "meja": 13,
+      "phone": "6285781677264",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Audrey Rania Putri",
@@ -566,7 +787,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 41
+      "meja": 41,
+      "phone": "6287781477877",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Adelia Anggarwati",
@@ -576,7 +801,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 1
+      "meja": 1,
+      "phone": "6289696164720",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Handara Kinasih Maheswara Poerwadi",
@@ -586,7 +815,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 35
+      "meja": 35,
+      "phone": "6282143779971",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Yunita Fatma Ayunidya",
@@ -596,7 +829,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 2
+      "meja": 2,
+      "phone": "6282119535966",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Nurlaela",
@@ -606,7 +843,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 50
+      "meja": 50,
+      "phone": "6289695222683",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Arisma Shaskia Paramita",
@@ -616,7 +857,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 31
+      "meja": 31,
+      "phone": "62895633184855",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Rosya Nur Qomariyah",
@@ -626,7 +871,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 12
+      "meja": 12,
+      "phone": "6281230474979",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Belinda Vaniaprima",
@@ -636,7 +885,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 37
+      "meja": 37,
+      "phone": "6285175104579",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Sheza Vanisha Kalila",
@@ -646,7 +899,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 18
+      "meja": 18,
+      "phone": "628116190801",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Nelci Lenorci Fenanlabir",
@@ -656,7 +913,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 10
+      "meja": 10,
+      "phone": "6285144397241",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Marcella Sisilia Sitepu",
@@ -666,7 +927,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 1
+      "meja": 1,
+      "phone": "6285262458113",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Qonita Hilyatul Firdausa",
@@ -676,7 +941,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 31
+      "meja": 31,
+      "phone": "6285643631110",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Putri Nia Agustin",
@@ -686,7 +955,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 31
+      "meja": 31,
+      "phone": "6285732972368",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Suci Mahrani",
@@ -696,7 +969,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 1
+      "meja": 1,
+      "phone": "6282283803204",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Rafeyfa Nathazwa Affida",
@@ -706,7 +983,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 25
+      "meja": 25,
+      "phone": "6285647368402",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Adzkya Laini Putri",
@@ -716,7 +997,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 8
+      "meja": 8,
+      "phone": "6283891762596",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Sarah Noviana C. Simatupang",
@@ -726,7 +1011,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 3",
-      "meja": 6
+      "meja": 6,
+      "phone": "6282370597368",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Earlene Naifah Yumna Shakti",
@@ -736,7 +1025,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 22
+      "meja": 22,
+      "phone": "6285647912161",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Nadia Azka Silmy Ahsani",
@@ -746,7 +1039,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 5
+      "meja": 5,
+      "phone": "6285135981246",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Adinda Putri Azzahra",
@@ -756,7 +1053,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 10
+      "meja": 10,
+      "phone": "62895124246",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Nadia Azizatun Nafisah",
@@ -766,7 +1067,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 10
+      "meja": 10,
+      "phone": "6282135293095",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Siti Nadzirah",
@@ -776,7 +1081,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 47
+      "meja": 47,
+      "phone": "6288271825478",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Shahila Petricia",
@@ -786,7 +1095,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 31
+      "meja": 31,
+      "phone": "6283809216809",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Ade Aulia Pramudhita",
@@ -796,7 +1109,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 18
+      "meja": 18,
+      "phone": "62895396131232",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Raden Roro Almira Mulia Savitri",
@@ -806,7 +1123,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 41
+      "meja": 41,
+      "phone": "62895325696546",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Tri Mei Apta Arjanti",
@@ -816,7 +1137,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 23
+      "meja": 23,
+      "phone": "6289639001936",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Finastika Khoirunisa",
@@ -826,7 +1151,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 12
+      "meja": 12,
+      "phone": "6281461232331",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Sabrina Nuraida Sasongko",
@@ -836,7 +1165,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 8
+      "meja": 8,
+      "phone": "6285803553871",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Tiara Priskila Ester Lumi",
@@ -846,7 +1179,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 49
+      "meja": 49,
+      "phone": "6281211319594",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Faradilla Dwi Aryani",
@@ -856,7 +1193,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 28
+      "meja": 28,
+      "phone": "6281546749587",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Daffa Ailla Ardika",
@@ -866,7 +1207,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 3
+      "meja": 3,
+      "phone": "6285755679707",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Imelda Andriani Komala",
@@ -876,7 +1221,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 16
+      "meja": 16,
+      "phone": "6283863317082",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Zahrani Dwi Aryanti",
@@ -886,7 +1235,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 36
+      "meja": 36,
+      "phone": "6285258450446",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Alwiyah Mulachela",
@@ -896,7 +1249,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 33
+      "meja": 33,
+      "phone": "6285921177905",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Ranthy Vitria Wijaksana",
@@ -906,7 +1263,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 39
+      "meja": 39,
+      "phone": "6281991982145",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Nabila Ayu Az Zahra",
@@ -916,7 +1277,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 18
+      "meja": 18,
+      "phone": "6289513766812",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Kayla Garnetha Natania",
@@ -926,7 +1291,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 30
+      "meja": 30,
+      "phone": "6285895554820",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Fanisa Zahira Priyanka",
@@ -936,7 +1305,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 47
+      "meja": 47,
+      "phone": "6287882076809",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Sharrin Nessia Maulida",
@@ -946,7 +1319,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 43
+      "meja": 43,
+      "phone": "6281224959594",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Nayla Rizka Nurfadilla Parma",
@@ -956,7 +1333,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 4",
-      "meja": 50
+      "meja": 50,
+      "phone": "628156040112",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Syifa Nabila Dyanto",
@@ -966,7 +1347,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 11
+      "meja": 11,
+      "phone": "6285722484424",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Alicia Andiayani Anugerah Riswanto",
@@ -976,7 +1361,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 48
+      "meja": 48,
+      "phone": "6281559665633",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Alaicha Rahmadhania Putri Wibisono",
@@ -986,7 +1375,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 21
+      "meja": 21,
+      "phone": "6288901899091",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Chesya Adelya",
@@ -996,7 +1389,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 44
+      "meja": 44,
+      "phone": "6285668777331",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Aqila Bahiratul Hakimah",
@@ -1006,7 +1403,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 40
+      "meja": 40,
+      "phone": "6285385077090",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Faathimah Annaafiah",
@@ -1016,7 +1417,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 35
+      "meja": 35,
+      "phone": "6281225373339",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Ghina Naila Lestari",
@@ -1026,7 +1431,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 2",
-      "meja": 26
+      "meja": 26,
+      "phone": "6283863904437",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Aurelia Mecca Andjani",
@@ -1036,7 +1445,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 5
+      "meja": 5,
+      "phone": "6281321595454",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Shafa Feby Ayuningtyas",
@@ -1046,7 +1459,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 29
+      "meja": 29,
+      "phone": "62895422191885",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Nur Junita",
@@ -1056,7 +1473,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 6
+      "meja": 6,
+      "phone": "62895339142586",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Habiba Rodhiana",
@@ -1066,7 +1487,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 32
+      "meja": 32,
+      "phone": "6281330345356",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Anggita Sukma Anggun Simbolon",
@@ -1076,7 +1501,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 2
+      "meja": 2,
+      "phone": "6285353956940",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Syifa Azzahra",
@@ -1086,7 +1515,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 11
+      "meja": 11,
+      "phone": "6285606467325",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Bunga Adelya Novianti",
@@ -1096,7 +1529,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 46
+      "meja": 46,
+      "phone": "6285726061285",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Rahma Rizqia",
@@ -1106,7 +1543,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 12
+      "meja": 12,
+      "phone": "6281289865437",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Safna Maulida",
@@ -1116,7 +1557,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 42
+      "meja": 42,
+      "phone": "6285852201830",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Daleya Fakhrun Nisa",
@@ -1126,7 +1571,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 36
+      "meja": 36,
+      "phone": "6283148110962",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Brikita Rahel Silaban",
@@ -1136,7 +1585,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 4",
-      "meja": 33
+      "meja": 33,
+      "phone": "6289668891166",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Vallerin Maleachi Sumbayak",
@@ -1146,7 +1599,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 4
+      "meja": 4,
+      "phone": "6282168860678",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Mulan Reihat En Nejad",
@@ -1156,7 +1613,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 37
+      "meja": 37,
+      "phone": "6281224765687",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Syifa Rajiih",
@@ -1166,7 +1627,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 46
+      "meja": 46,
+      "phone": "6288708291991",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Zakiati Latifa",
@@ -1176,7 +1641,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 43
+      "meja": 43,
+      "phone": "6282288423560",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Yoja Anjarwatussolekah",
@@ -1186,7 +1655,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 49
+      "meja": 49,
+      "phone": "6287818257415",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Nafisha Prita Aurellya",
@@ -1196,7 +1669,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 25
+      "meja": 25,
+      "phone": "6285869887489",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Sinta Bella Wati",
@@ -1206,7 +1683,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 4",
-      "meja": 14
+      "meja": 14,
+      "phone": "62881027802900",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Nyi Panca Maulidya",
@@ -1216,7 +1697,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 36
+      "meja": 36,
+      "phone": "6287855149372",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Suci Maharani",
@@ -1226,7 +1711,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 19
+      "meja": 19,
+      "phone": "6285216409321",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Adeyla Okta Ramadhani",
@@ -1236,7 +1725,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 7
+      "meja": 7,
+      "phone": "6281930740726",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Febriana Nur Hidayah",
@@ -1246,7 +1739,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 2",
-      "meja": 47
+      "meja": 47,
+      "phone": "6282324009451",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Lusia Ira Widya",
@@ -1256,7 +1753,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 43
+      "meja": 43,
+      "phone": "6281296780159",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Vinon Apip Pranata",
@@ -1266,7 +1767,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 19
+      "meja": 19,
+      "phone": "6281542876645",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Betaria Martogi Siregar",
@@ -1276,7 +1781,11 @@
       "jk": "P",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 21
+      "meja": 21,
+      "phone": "6282276901797",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Nashriyyah Nur Imani",
@@ -1286,7 +1795,11 @@
       "jk": "P",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 9
+      "meja": 9,
+      "phone": "62895363360578",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Belvana Khansa Ramadhani",
@@ -1296,7 +1809,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 25
+      "meja": 25,
+      "phone": "6285781794724",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Sadira Rafa Amalia",
@@ -1306,7 +1823,11 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 11
+      "meja": 11,
+      "phone": "6285817736250",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Tessa B.l. Manurung",
@@ -1316,7 +1837,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 26
+      "meja": 26,
+      "phone": "6281260287938",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Ayunisa Hafsari Ningsih",
@@ -1326,7 +1851,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 24
+      "meja": 24,
+      "phone": null,
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Nanda Adis Nurapriliani",
@@ -1336,7 +1865,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 15
+      "meja": 15,
+      "phone": "628998884919",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Carissa Dea Lova Br. Purba",
@@ -1346,7 +1879,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 33
+      "meja": 33,
+      "phone": "6283194764662",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Chelsea Aulia Cahyono",
@@ -1356,7 +1893,11 @@
       "jk": "P",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 38
+      "meja": 38,
+      "phone": "6287853236657",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Shapna Nindri Ganesti",
@@ -1366,7 +1907,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 3
+      "meja": 3,
+      "phone": "6281327465004",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Megan Madeeha",
@@ -1376,7 +1921,11 @@
       "jk": "P",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 39
+      "meja": 39,
+      "phone": "6287762406795",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Wa Safariana",
@@ -1386,7 +1935,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 4
+      "meja": 4,
+      "phone": "6281240633966",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Suci Ramadhani Siregar",
@@ -1396,7 +1949,11 @@
       "jk": "P",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 49
+      "meja": 49,
+      "phone": "6282181799616",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Aniq Rahma Aisyina",
@@ -1406,7 +1963,11 @@
       "jk": "P",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 28
+      "meja": 28,
+      "phone": "6283159773254",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Faiza Tika Aulia Arifin",
@@ -1416,7 +1977,11 @@
       "jk": "P",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 24
+      "meja": 24,
+      "phone": "6286927757952",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Laudya Shela Pangaribuan",
@@ -1426,7 +1991,11 @@
       "jk": "P",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 22
+      "meja": 22,
+      "phone": "6282375068902",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Marvien Lee",
@@ -1436,7 +2005,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 3",
-      "meja": 42
+      "meja": 42,
+      "phone": "6285156070331",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Waiel Rahid",
@@ -1446,7 +2019,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 40
+      "meja": 40,
+      "phone": "6281217606762",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Hafizh Naufal Fahrizaldy",
@@ -1456,7 +2033,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 29
+      "meja": 29,
+      "phone": "628111200396",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Raydhan Faza",
@@ -1466,7 +2047,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 50
+      "meja": 50,
+      "phone": "6282114968493",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Hardian Akhsan Irawan",
@@ -1476,7 +2061,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 45
+      "meja": 45,
+      "phone": null,
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Farhan Fariz Rizqullah",
@@ -1486,7 +2075,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 2",
-      "meja": 34
+      "meja": 34,
+      "phone": "6281285283520",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Muhammad Dzaky Al Ghazy",
@@ -1496,7 +2089,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 20
+      "meja": 20,
+      "phone": "6285643377858",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Fajri Islami Akbar",
@@ -1506,7 +2103,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 20
+      "meja": 20,
+      "phone": "6285645763329",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Igreya Hapukh Perdana Ginting",
@@ -1516,7 +2117,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 21
+      "meja": 21,
+      "phone": "6281882842250",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Cristian Michael Halim",
@@ -1526,7 +2131,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 1",
-      "meja": 12
+      "meja": 12,
+      "phone": "6285172442919",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Keimal Syah Tawurutubun",
@@ -1536,7 +2145,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 33
+      "meja": 33,
+      "phone": "6281246026705",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Teguh Iman Saputra",
@@ -1546,7 +2159,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 1
+      "meja": 1,
+      "phone": "6288220697248",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Rio Apriyansyah",
@@ -1556,7 +2173,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 44
+      "meja": 44,
+      "phone": "6285746782156",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Yoanes De Britto Anthony Aksama",
@@ -1566,7 +2187,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 39
+      "meja": 39,
+      "phone": "6282230801972",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Muhammad Brian Maulana Adiarto",
@@ -1576,7 +2201,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 32
+      "meja": 32,
+      "phone": "6281350358157",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Niko Panggabean",
@@ -1586,7 +2215,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 32
+      "meja": 32,
+      "phone": "6281266951291",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Zulhafiz Al Bukhory",
@@ -1596,7 +2229,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 25
+      "meja": 25,
+      "phone": "6281261412183",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Muhammad Bona Satya Pratama",
@@ -1606,7 +2243,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 39
+      "meja": 39,
+      "phone": "6287771734894",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Aburizal Nuraulia Ikhsan",
@@ -1616,7 +2257,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 27
+      "meja": 27,
+      "phone": "6281331416421",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Tisna Prima Ramadhan",
@@ -1626,7 +2271,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 44
+      "meja": 44,
+      "phone": "6282236618306",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Arjuna Prawira Jaya Diningrat",
@@ -1636,7 +2285,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 45
+      "meja": 45,
+      "phone": "6281336856878",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Muhamad Lukman Hakim",
@@ -1646,7 +2299,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 20
+      "meja": 20,
+      "phone": "6282257538123",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Mukhammad Abdul Zunus",
@@ -1656,7 +2313,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 40
+      "meja": 40,
+      "phone": "6281456179248",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Prasetya Angga Saputra",
@@ -1666,7 +2327,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 27
+      "meja": 27,
+      "phone": "6282137449975",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Markus Nababan",
@@ -1676,7 +2341,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 19
+      "meja": 19,
+      "phone": "6285262113719",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Raden Naufal Al Fikri",
@@ -1686,7 +2355,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 48
+      "meja": 48,
+      "phone": "6281289911212",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Taufiq Sadri",
@@ -1696,7 +2369,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 49
+      "meja": 49,
+      "phone": "6282285040563",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Ramadhani Anwar",
@@ -1706,7 +2383,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 22
+      "meja": 22,
+      "phone": "628977944570",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Ramzie Dwiki Firnanda",
@@ -1716,7 +2397,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 48
+      "meja": 48,
+      "phone": "6282331463994",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Arya Zidan Zidnafan",
@@ -1726,7 +2411,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 19
+      "meja": 19,
+      "phone": "6281911795031",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Guido Owen Banaorudu Moho",
@@ -1736,7 +2425,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 15
+      "meja": 15,
+      "phone": "6285272737108",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Mochamad Ramadhan Aditya Rachman",
@@ -1746,7 +2439,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 10
+      "meja": 10,
+      "phone": "6282197858606",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Andika Alfiano",
@@ -1756,7 +2453,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 7
+      "meja": 7,
+      "phone": "6289652056839",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Farrel Rayhan Sudiana",
@@ -1766,7 +2467,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 8
+      "meja": 8,
+      "phone": "6289631303864",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Immanuel Rafael Doa Ginting",
@@ -1776,7 +2481,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 17
+      "meja": 17,
+      "phone": "6289515460284",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Arif Febianto",
@@ -1786,7 +2495,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 24
+      "meja": 24,
+      "phone": "6281233673135",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Boston Sagala",
@@ -1796,7 +2509,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 22
+      "meja": 22,
+      "phone": "62895383197083",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Mahmud",
@@ -1806,7 +2523,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 37
+      "meja": 37,
+      "phone": "6289504140074",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Fabio Firmani",
@@ -1816,7 +2537,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 2
+      "meja": 2,
+      "phone": "6283148710579",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Anggi Ilwansyah",
@@ -1826,7 +2551,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 36
+      "meja": 36,
+      "phone": "6281364726447",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Mohammad Zanny",
@@ -1836,7 +2565,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 15
+      "meja": 15,
+      "phone": "6285607053127",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Nadif Imam Febian",
@@ -1846,7 +2579,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 11
+      "meja": 11,
+      "phone": "6282178744031",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Bryan Nathanael Saragih",
@@ -1856,7 +2593,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 17
+      "meja": 17,
+      "phone": "6281222466773",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Muhammad Kafa Billah",
@@ -1866,7 +2607,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 7
+      "meja": 7,
+      "phone": "6285604611905",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Aidil Tegar Ramadhani",
@@ -1876,7 +2621,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 17
+      "meja": 17,
+      "phone": "6285213136785",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Firsto Al Kautsar Jagad Kurniaji",
@@ -1886,7 +2635,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 16
+      "meja": 16,
+      "phone": "6281554232492",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Hastantio Ridhwandi Adam",
@@ -1896,7 +2649,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 37
+      "meja": 37,
+      "phone": "6282322789559",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Rafiudin Al Hamidy",
@@ -1906,7 +2663,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 44
+      "meja": 44,
+      "phone": "6285922531409",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Diky Indra Permana",
@@ -1916,7 +2677,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 15
+      "meja": 15,
+      "phone": "6281615508241",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Danis Fakhrul Arifin",
@@ -1926,7 +2691,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 38
+      "meja": 38,
+      "phone": "6288212114358",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Fauzi Fadhlurrohman",
@@ -1936,7 +2705,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 14
+      "meja": 14,
+      "phone": "62895402293457",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Salman Al Farisi",
@@ -1946,7 +2719,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 20
+      "meja": 20,
+      "phone": "6281212529624",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
@@ -1956,7 +2733,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 10
+      "meja": 10,
+      "phone": "6287787753885",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Muhammad Qolbi Imansyah",
@@ -1966,7 +2747,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 13
+      "meja": 13,
+      "phone": "6281230966779",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Muhammad Fathur Sabila",
@@ -1976,7 +2761,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 9
+      "meja": 9,
+      "phone": "6285658611179",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Rafi Adi Prapta Taufik",
@@ -1986,7 +2775,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 6
+      "meja": 6,
+      "phone": "628987777768",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Faiz Rahmatullah",
@@ -1996,7 +2789,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 2",
-      "meja": 30
+      "meja": 30,
+      "phone": "62895337052351",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Fathu Royan Alkayisa",
@@ -2006,7 +2803,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 17
+      "meja": 17,
+      "phone": "6285601536869",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Raihan Dwindra Kusuma",
@@ -2016,7 +2817,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 42
+      "meja": 42,
+      "phone": "6281331251238",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Ridwan Yoga Saputra",
@@ -2026,7 +2831,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 19
+      "meja": 19,
+      "phone": "6287888747727",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Ardi Maulana Ahmad",
@@ -2036,7 +2845,12 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 9
+      "meja": 9,
+      "phone": "6281236772098",
+      "asbGroups": [
+        13,
+        14
+      ]
     },
     {
       "nama": "Muhammad Febriansyah Rizqiamaluddin",
@@ -2046,7 +2860,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 7
+      "meja": 7,
+      "phone": "6281299805313",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Satria Panjie Kelana",
@@ -2056,7 +2874,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 20
+      "meja": 20,
+      "phone": "6285972794411",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Fajar Aditya Suharto",
@@ -2066,7 +2888,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 36
+      "meja": 36,
+      "phone": null,
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Nehan Ruwayfi Mika Rahil",
@@ -2076,7 +2902,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 6
+      "meja": 6,
+      "phone": "628811147670",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Muhammad Hafiz Rahman",
@@ -2086,7 +2916,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 4
+      "meja": 4,
+      "phone": "6282171922205",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Andharu Daffa Aji",
@@ -2096,7 +2930,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 38
+      "meja": 38,
+      "phone": "6285892562007",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Juneo Caesar Azis Wibowo",
@@ -2106,7 +2944,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 21
+      "meja": 21,
+      "phone": "6285176851306",
+      "asbGroups": [
+        19
+      ]
     },
     {
       "nama": "Mohammad Khanif Nur Khannan",
@@ -2116,7 +2958,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 50
+      "meja": 50,
+      "phone": "6287758437116",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Ahmad Irsyaduddin Brillianto",
@@ -2126,7 +2972,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 35
+      "meja": 35,
+      "phone": null,
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Muhammad Syafrie Agung Handaya",
@@ -2136,7 +2986,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 23
+      "meja": 23,
+      "phone": "6285601327533",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Michael Joe Feris Siahaan",
@@ -2146,7 +3000,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 16
+      "meja": 16,
+      "phone": "6281779808642",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Fakhri Galih Syaefudin",
@@ -2156,7 +3014,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 18
+      "meja": 18,
+      "phone": "6281916831608",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Iko Nugroho",
@@ -2166,7 +3028,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 2",
-      "meja": 2
+      "meja": 2,
+      "phone": "6287829770813",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Nico Virya Ananta",
@@ -2176,7 +3042,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 14
+      "meja": 14,
+      "phone": "6282210985228",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Jajik Pangestu",
@@ -2186,7 +3056,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 26
+      "meja": 26,
+      "phone": "6288985790137",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Tepidi Tibakoto",
@@ -2196,7 +3070,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 45
+      "meja": 45,
+      "phone": "6285211174928",
+      "asbGroups": [
+        8
+      ]
     },
     {
       "nama": "Mourlen Lm. Situmorang",
@@ -2206,7 +3084,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 8
+      "meja": 8,
+      "phone": "6282125477879",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Fadly Nabil Liantama",
@@ -2216,7 +3098,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 45
+      "meja": 45,
+      "phone": "6281215206793",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Febrion Caviezel Lumban Batu",
@@ -2226,7 +3112,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 4",
-      "meja": 3
+      "meja": 3,
+      "phone": "6281211363324",
+      "asbGroups": [
+        6
+      ]
     },
     {
       "nama": "Raihan Al Farizi",
@@ -2236,7 +3126,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 48
+      "meja": 48,
+      "phone": "6289696247660",
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Rofil Ramdani",
@@ -2246,7 +3140,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 46
+      "meja": 46,
+      "phone": "6289513433697",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Muhammad Dwi Rama",
@@ -2256,7 +3154,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 12
+      "meja": 12,
+      "phone": "62895411140005",
+      "asbGroups": [
+        11
+      ]
     },
     {
       "nama": "Muhamad Fibril Abhigail",
@@ -2266,7 +3168,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 31
+      "meja": 31,
+      "phone": "6289601774626",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Sulthan Rafi Albasith",
@@ -2276,7 +3182,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 4
+      "meja": 4,
+      "phone": "62895367325624",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Danial Ghazi Arsyad",
@@ -2286,7 +3196,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 41
+      "meja": 41,
+      "phone": "6282327387855",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Jonathan Cristofel Siburian",
@@ -2296,7 +3210,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 10
+      "meja": 10,
+      "phone": "6281398104848",
+      "asbGroups": [
+        15
+      ]
     },
     {
       "nama": "Muhammad Salman Alfauzan Dudayev",
@@ -2306,7 +3224,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 39
+      "meja": 39,
+      "phone": "6283176057011",
+      "asbGroups": [
+        20
+      ]
     },
     {
       "nama": "Ahdan Rozakun Nawafi",
@@ -2316,7 +3238,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 2",
-      "meja": 23
+      "meja": 23,
+      "phone": "6285150004783",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Muhammad Ulinnuha",
@@ -2326,7 +3252,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 34
+      "meja": 34,
+      "phone": "6285176754758",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Muhammad Adif Febrian",
@@ -2336,7 +3266,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 41
+      "meja": 41,
+      "phone": "6282181976251",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Azril Fahmiardi",
@@ -2346,7 +3280,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 25
+      "meja": 25,
+      "phone": "6281268090284",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Mochamad Adi Krisnawan",
@@ -2356,7 +3294,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 4",
-      "meja": 3
+      "meja": 3,
+      "phone": "628563298137",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Mei Nor Hafizal",
@@ -2366,7 +3308,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 35
+      "meja": 35,
+      "phone": "6282132693410",
+      "asbGroups": [
+        21
+      ]
     },
     {
       "nama": "Zacky Brayen Alversyah",
@@ -2376,7 +3322,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 2
+      "meja": 2,
+      "phone": "6285368369943",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
@@ -2386,7 +3336,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 16
+      "meja": 16,
+      "phone": "6282174079537",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Absalom Sergio Aquero Rombon",
@@ -2396,7 +3350,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 2",
-      "meja": 45
+      "meja": 45,
+      "phone": "6285216387435",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Rizki Adnan Affandi",
@@ -2406,7 +3364,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 28
+      "meja": 28,
+      "phone": "6285802527951",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Candra Fradika Yoani",
@@ -2416,7 +3378,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 3",
-      "meja": 43
+      "meja": 43,
+      "phone": "6289636108710",
+      "asbGroups": [
+        12
+      ]
     },
     {
       "nama": "Bintang Simparico",
@@ -2426,7 +3392,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 3
+      "meja": 3,
+      "phone": "62895605740055",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Abdan Habib Bait Mahbubi",
@@ -2436,7 +3406,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 34
+      "meja": 34,
+      "phone": "6285926315544",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Aqilla Sakhaa Ar Ridwan",
@@ -2446,7 +3420,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 43
+      "meja": 43,
+      "phone": "628811907802",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Muhammad Fatih Putra Nugraha",
@@ -2456,7 +3434,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 15
+      "meja": 15,
+      "phone": "6285253361416",
+      "asbGroups": [
+        18
+      ]
     },
     {
       "nama": "Al Fharidz Fajar Ramadhansyah",
@@ -2466,7 +3448,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 9
+      "meja": 9,
+      "phone": "6281378686999",
+      "asbGroups": [
+        7
+      ]
     },
     {
       "nama": "Hazel Tsaqif Arrizqy",
@@ -2476,7 +3462,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 16
+      "meja": 16,
+      "phone": "6285799483654",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Mohammad Shan Athar Belmiro",
@@ -2486,7 +3476,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 24
+      "meja": 24,
+      "phone": "6281324872520",
+      "asbGroups": [
+        4
+      ]
     },
     {
       "nama": "Ardianto Simanjuntak",
@@ -2496,7 +3490,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 30
+      "meja": 30,
+      "phone": "6289626902547",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "M. Sulthon Syafiq Daniala Romli",
@@ -2506,7 +3504,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 5
+      "meja": 5,
+      "phone": "6288805743363",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Resal Abdi Alhaqi",
@@ -2516,7 +3518,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 1
+      "meja": 1,
+      "phone": null,
+      "asbGroups": [
+        3
+      ]
     },
     {
       "nama": "Akhdan Novrizal Tumanggor",
@@ -2526,7 +3532,11 @@
       "jk": "L",
       "bus": "Bus 8",
       "busGrha": "Bus 5",
-      "meja": 29
+      "meja": 29,
+      "phone": "6282280786854",
+      "asbGroups": [
+        1
+      ]
     },
     {
       "nama": "Muhamad Febra Aqmal",
@@ -2536,7 +3546,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 12
+      "meja": 12,
+      "phone": "628886557192",
+      "asbGroups": [
+        17
+      ]
     },
     {
       "nama": "Benediktus Teti Nahak",
@@ -2546,7 +3560,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 11
+      "meja": 11,
+      "phone": "6281352468317",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Tubagus Daiva Ardila",
@@ -2556,7 +3574,11 @@
       "jk": "L",
       "bus": "Bus 6",
       "busGrha": "Bus 4",
-      "meja": 1
+      "meja": 1,
+      "phone": "6281276008670",
+      "asbGroups": [
+        10
+      ]
     },
     {
       "nama": "Aldo Firma Saragih",
@@ -2566,7 +3588,11 @@
       "jk": "L",
       "bus": "Bus 5",
       "busGrha": "Bus 3",
-      "meja": 13
+      "meja": 13,
+      "phone": "6281261383347",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Rio Ferdinand Munthe",
@@ -2576,7 +3602,11 @@
       "jk": "L",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 38
+      "meja": 38,
+      "phone": "6281275050698",
+      "asbGroups": [
+        5
+      ]
     },
     {
       "nama": "Muhammad Naufal",
@@ -2586,7 +3616,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 5
+      "meja": 5,
+      "phone": "6285274166401",
+      "asbGroups": [
+        22
+      ]
     },
     {
       "nama": "Arris Ahmad Fadillah",
@@ -2596,7 +3630,11 @@
       "jk": "L",
       "bus": "Bus 9",
       "busGrha": "Bus 5",
-      "meja": 5
+      "meja": 5,
+      "phone": "6283173902295",
+      "asbGroups": [
+        9
+      ]
     },
     {
       "nama": "Bimasakti Nayottama",
@@ -2606,7 +3644,11 @@
       "jk": "L",
       "bus": "Bus 1",
       "busGrha": "Bus 1",
-      "meja": 8
+      "meja": 8,
+      "phone": "6281385616188",
+      "asbGroups": [
+        14
+      ]
     },
     {
       "nama": "Putra Safira Mahardika",
@@ -2616,7 +3658,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 32
+      "meja": 32,
+      "phone": "6281993696257",
+      "asbGroups": [
+        2
+      ]
     },
     {
       "nama": "Raden Putro Prakoso Rahmat",
@@ -2626,7 +3672,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 3",
-      "meja": 16
+      "meja": 16,
+      "phone": "6285938663997",
+      "asbGroups": [
+        23
+      ]
     },
     {
       "nama": "Nabil Faiz Pangestu",
@@ -2636,7 +3686,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 40
+      "meja": 40,
+      "phone": "62895423019188",
+      "asbGroups": [
+        16
+      ]
     },
     {
       "nama": "Fajar Dwi Saputra",
@@ -2646,7 +3700,11 @@
       "jk": "L",
       "bus": "Bus 4",
       "busGrha": "Bus 2",
-      "meja": 6
+      "meja": 6,
+      "phone": "6282132531850",
+      "asbGroups": [
+        24
+      ]
     },
     {
       "nama": "Rafiq Wahid Alifudin",
@@ -2656,7 +3714,11 @@
       "jk": "L",
       "bus": "Bus 2",
       "busGrha": "Bus 1",
-      "meja": 30
+      "meja": 30,
+      "phone": "6283159730069",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Zia Zahron",
@@ -2666,7 +3728,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 23
+      "meja": 23,
+      "phone": "6288271037087",
+      "asbGroups": [
+        13
+      ]
     },
     {
       "nama": "Nathanael Aditya Nugraha",
@@ -2676,7 +3742,11 @@
       "jk": "L",
       "bus": "Bus 3",
       "busGrha": "Bus 2",
-      "meja": 4
+      "meja": 4,
+      "phone": "6288276255032",
+      "asbGroups": [
+        25
+      ]
     },
     {
       "nama": "Chiara Chantika Chairunisa",
@@ -2686,7 +3756,9 @@
       "jk": "P",
       "bus": "Bus 7",
       "busGrha": "Bus 4",
-      "meja": 19
+      "meja": 19,
+      "phone": null,
+      "asbGroups": []
     }
   ],
   "buses": [
@@ -3661,5 +4733,2724 @@
         }
       ]
     }
-  ]
+  ],
+  "asbGroups": [
+    {
+      "number": 1,
+      "name": "Tim 1",
+      "leader": {
+        "nama": "Brikita Rahel Silaban",
+        "phone": "6289668891166"
+      },
+      "members": [
+        {
+          "nama": "Brikita Rahel Silaban",
+          "kampus": "Universitas Brawijaya",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Abduh Syukur",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Aisya Najma Nadira",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Akhdan Novrizal Tumanggor",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Arif Febianto",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Hasna Diva Salsabilla",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "M. Sulthon Syafiq Daniala Romli",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Farhan Kamil",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nadif Imam Febian",
+          "kampus": "Institut Teknologi Bandung",
+          "peran": ""
+        },
+        {
+          "nama": "Nden Putri",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Neila Faaizah Asynur",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Nisa Tusaniyah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ramzie Dwiki Firnanda",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Rizki Adnan Affandi",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Sawaldi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Shapna Nindri Ganesti",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Shela Rahma Fitri",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Nurriska",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Try Regina Luwyn",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Vallerin Maleachi Sumbayak",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Tim 2",
+      "leader": {
+        "nama": "Zacky Brayen Alversyah",
+        "phone": "6285368369943"
+      },
+      "members": [
+        {
+          "nama": "Zacky Brayen Alversyah",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Abdussalam Thalut",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Adrenalin Syahrobby",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Dhandy Satrio Vasya Ritonga",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Elisabeth Nainggolan",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Inopa Riani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "M Afrizal Rahman",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Mohammad Zanny",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Qolbi Imansyah",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Nabila Nayla Zahra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nashriyyah Nur Imani",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Putra Safira Mahardika",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Raden Naufal Al Fikri",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Rosava Artya Meidiya",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Sharrin Nessia Maulida",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Amilatul Zahra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Thegar Setianegara",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Wawa Muawanah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Yoga Nanda Edgee Saputra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Tim 3",
+      "leader": {
+        "nama": "Faiz Rahmatullah",
+        "phone": "62895337000000"
+      },
+      "members": [
+        {
+          "nama": "Faiz Rahmatullah",
+          "kampus": "Universitas Brawijaya",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Chyntia Maharani",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Destia Zahra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Fikri Ramadhantara Enzeta",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "M. Awaludin Ramadan",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Mochamad Ramadhan Aditya Rachman",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Rizky",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Patia Maulani Aqilah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Raden Roro Almira Mulia Savitri",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Raihan Al Farizi",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Resal Abdi Alhaqi",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Rifqy Faiz Nadziful Qulub",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Riki Hadiwinata",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Safna Maulida",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Sarah Noviana C. Simatupang",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Shalwa Diva Revani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Sheza Vanisha Kalila",
+          "kampus": "Universitas Padjadjaran",
+          "peran": ""
+        },
+        {
+          "nama": "Silsia Febrianti",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Vica Lovina",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Waiel Rahid",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Tim 4",
+      "leader": {
+        "nama": "Mohammad Shan Athar Belmiro",
+        "phone": "6281324872520"
+      },
+      "members": [
+        {
+          "nama": "Mohammad Shan Athar Belmiro",
+          "kampus": "Universitas Brawijaya",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Ayunisa Hafsari Ningsih",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Azza Almira Lalitya",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Boston Sagala",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Chika Alritriyani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ema Elviana",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ghaitsaa Azira",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Hastantio Ridhwandi Adam",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Intan Aulia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Khaerul Akbar",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Khoyyiroh Zatil Aqmar",
+          "kampus": "Universitas Padjadjaran",
+          "peran": ""
+        },
+        {
+          "nama": "Markus Nababan",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Sahal Anwar Hadi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Rio Apriyansyah",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Rofil Ramdani",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Suci Mahrani",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Tessa B.l. Manurung",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Ulfiatuz Sholehah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Witri Suharyatin",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Yunita Fatma Ayunidya",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Tim 5",
+      "leader": {
+        "nama": "Nadia Rahma Azalea Putri",
+        "phone": "6285712140818"
+      },
+      "members": [
+        {
+          "nama": "Nadia Rahma Azalea Putri",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Annisa Hana Devi",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Arisma Shaskia Paramita",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Aulia Raisya Aprilia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Berliana Cahyani",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Cristian Michael Halim",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Dewi Bunga",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Diky Indra Permana",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "Dwi Afrilda",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Fahad Al Fauzan",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Fauzan Luthfillah Zayn",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Fauzi Fadhlurrohman",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Khaerunnisa Az-zahra",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Nadya Nauliza Lubis",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Rafeyfa Nathazwa Affida",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Rio Ferdinand Munthe",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Syahid Nopalian",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Teguh Iman Saputra",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Tri Ayu Lestari",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Wilda Fauza",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Tim 6",
+      "leader": {
+        "nama": "Sadira Rafa Amalia",
+        "phone": "6285817736250"
+      },
+      "members": [
+        {
+          "nama": "Sadira Rafa Amalia",
+          "kampus": "Universitas Airlangga",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Aburizal Nuraulia Ikhsan",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Andika Alfiano",
+          "kampus": "Universitas Jambi",
+          "peran": ""
+        },
+        {
+          "nama": "Febrion Caviezel Lumban Batu",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Firman Wijaya",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Handara Kinasih Maheswara Poerwadi",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Hartika Sari",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Imelda Kirana",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Immanuel Rafael Doa Ginting",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Lusia Ira Widya",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Febriansyah Rizqiamaluddin",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Mukhammad Abdul Zunus",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Nayla Zasta Amalia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ridho Hamid Al Bar",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Selly Adinda",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Shafa Feby Ayuningtyas",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Shinta Yunita Simbolon",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Syifa Nur Ramadhani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Zanetta Paramitha Dharmawan",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Zikry Ramadhan",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Tim 7",
+      "leader": {
+        "nama": "Laudya Shela Pangaribuan",
+        "phone": "6282375068902"
+      },
+      "members": [
+        {
+          "nama": "Laudya Shela Pangaribuan",
+          "kampus": "Universitas Diponegoro",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Adinda Putri Azzahra",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Ahmad Fadli",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Al Fharidz Fajar Ramadhansyah",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Aprianus Heriyanto",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Asep Sutisna",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Atallah Abbyyah Putera",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Azmi Arifatus Salma",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Daffa Ailla Ardika",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Danis Fakhrul Arifin",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Iko Nugroho",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Moh Ikhsan Firdaus",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Naila Suryani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Patimatujahra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Revalina Aulia Putri",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Sabrina Nuraida Sasongko",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Satria Panjie Kelana",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Shofiyyatul Ghoniyyah",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Sri Rahayu Jatiningsih",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Wa Safariana",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Tim 8",
+      "leader": {
+        "nama": "Lala Diana Mita",
+        "phone": "6285922338061"
+      },
+      "members": [
+        {
+          "nama": "Lala Diana Mita",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Adibah Lailatul Rahma",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ahmad Fajari",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Aura Destrianissa Ramadanti",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Aza Ma Rifatun Niswa",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Farian Syah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Finastika Khoirunisa",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Gabriella Ranya Cleodora",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Gionaldo Chandrawansah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Jessy Rolian Anggraini",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Farhan Chaniago",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Fathur Sabila",
+          "kampus": "Universitas Jambi",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Kafa Billah",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Mutiara Nurul Humairah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nehan Ruwayfi Mika Rahil",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Putriani Pirma A Sagala",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Rabiza Hadaiqo Gulba",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Rivaldy Ichwantiar Maftuchan",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Shofwatunnnida",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Tepidi Tibakoto",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Tim 9",
+      "leader": {
+        "nama": "Betaria Martogi Siregar",
+        "phone": "6282276901797"
+      },
+      "members": [
+        {
+          "nama": "Betaria Martogi Siregar",
+          "kampus": "Universitas Brawijaya",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Alia Zahra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Anggi Ilwansyah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Ardianto Simanjuntak",
+          "kampus": "Universitas Padjadjaran",
+          "peran": ""
+        },
+        {
+          "nama": "Arris Ahmad Fadillah",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Audina Sabila",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Belvana Khansa Ramadhani",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Danial Hamid",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Fabio Firmani",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Kayla Garnetha Natania",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Khaulah Ummaira Al Khansa",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Lola Amelia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Rifqi Maulana Saom",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Haikal Muttaqin",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Ulinnuha",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Rif’atu Darojah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Risky Fajar Cahya Tasura Simanungkalit",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Shabrina Aulia Denafa",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Tri Mei Apta Arjanti",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Zakiati Latifa",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Tim 10",
+      "leader": {
+        "nama": "Michael Joe Feris Siahaan",
+        "phone": "6281779808642"
+      },
+      "members": [
+        {
+          "nama": "Michael Joe Feris Siahaan",
+          "kampus": "Institut Teknologi Bandung",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Abdul Aziz",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ahdan Rozakun Nawafi",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Ahmad Galan Fikri",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Annisa Balqis Kusuma Putri",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Aulia Eva Rosanda",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Azril Fahmiardi",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Belinda Vaniaprima",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Imelda Pransiska",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Khansa Zhafirah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Larasati",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Najwa Novivah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nanda Agricioleovi",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Putri Delvi Silvia",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Qonita Hilyatul Firdausa",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Rangga Fadli",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Nadzirah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Taufiq Sadri",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Tiara Priskila Ester Lumi",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Tubagus Daiva Ardila",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Tim 11",
+      "leader": {
+        "nama": "Muhammad Bona Satya Pratama",
+        "phone": "6287771734894"
+      },
+      "members": [
+        {
+          "nama": "Muhammad Bona Satya Pratama",
+          "kampus": "ITPB",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Abin Maulana",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Adeyla Okta Ramadhani",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Andharu Daffa Aji",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "Arjuna Prawira Jaya Diningrat",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Awalia Salma Farikhah",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Bunga Adelya Novianti",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Fanisa Zahira Priyanka",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Khairil Adha",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Lulu Luthfiastuti",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "M. Witrul Mahdi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Dwi Rama",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Nadia Azizatun Nafisah",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Novianti Ramadhani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Raja Adelia Oktafia",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Regitha Nur Azizah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Rismayantina",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Suhaeni",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Yuda Ardiansyah",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Zulhafiz Al Bukhory",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Tim 12",
+      "leader": {
+        "nama": "Keimal Syah Tawurutubun",
+        "phone": "6281246026705"
+      },
+      "members": [
+        {
+          "nama": "Keimal Syah Tawurutubun",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Abdul Hamid",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Aniq Rahma Aisyina",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Apsarini Wilis Bhanurasmi",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Auliya Atika Mauliani",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Caca Nia Viora",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Candra Fradika Yoani",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Daleya Fakhrun Nisa",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Davina Andari Putri",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Hafizh Naufal Fahrizaldy",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Jajik Pangestu",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "M Ridwan Syarif",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Fibril Abhigail",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Nasywa Dava Fajrina",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Nia Hasbiani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Noor Hasanah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Putri Anistasya",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Santi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Septi Aulia",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Urai M. Harith Adhwa",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Tim 13",
+      "leader": {
+        "nama": "Salsabila",
+        "phone": "6282181552522"
+      },
+      "members": [
+        {
+          "nama": "Salsabila",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Abdul Latief",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Adzkya Laini Putri",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Ahmad Zulfikar Fauzi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Akbar Sodik",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Anisa Rahma Aulia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Fajar Aditya Suharto",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Fathinah Al-Mudzakkirah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Firsto Al Kautsar Jagad Kurniaji",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Indah Permatasari",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Malika Eliza Rahman",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Nanda Adis Nurapriliani",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Rafiq Wahid Alifudin",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Suci Ramadhani Siregar",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Sulthan Rafi Albasith",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Ulvia Albab",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Vinon Apip Pranata",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Yuliana Meranti Bofra",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Zia Zahron",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Ardi Maulana Ahmad",
+          "kampus": "Universitas Udayana",
+          "peran": "Volunteer"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Tim 14",
+      "leader": {
+        "nama": "Fathu Royan Alkayisa",
+        "phone": "6285601536869"
+      },
+      "members": [
+        {
+          "nama": "Fathu Royan Alkayisa",
+          "kampus": "Institut Teknologi Bandung",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Ahmad Hambali",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Albertus Adrian Wirya Prabowo",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Alicia Andiayani Anugerah Riswanto",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Bimasakti Nayottama",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Chesya Adelya",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Desi Yulianti",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Devi Oktaviani Putri",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Dinda Zuliantika",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Dwi Yanti Adam Makno",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "Hardian Akhsan Irawan",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Hurin’in",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Laila Farda",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Maya Puspita Sari",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Zuhdan Shidqii",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Rafi Adi Prapta Taufik",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Wan Yulia",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Ardi Maulana Ahmad",
+          "kampus": "Universitas Udayana",
+          "peran": "Volunteer"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "name": "Tim 15",
+      "leader": {
+        "nama": "Rafiudin Al Hamidy",
+        "phone": "6285922531409"
+      },
+      "members": [
+        {
+          "nama": "Rafiudin Al Hamidy",
+          "kampus": "Universitas Pertamina",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Ade Ayu Wandira",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ajeng Ayu Ramadanthi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Alwiyah Mulachela",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Aulia Rizqo",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Devika Eka Ramadhani",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Fadiyah Azzah Maisarah Yusuf",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Faiza Tika Aulia Arifin",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Jonathan Cristofel Siburian",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Lestin Amelia Rafiqoh",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "M. Ikhwan Apriansyah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Saef Mubhaul Abas",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Hafiz Rahman",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Zulkifli Maulana",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Puti Nur Sakinah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Raihan Dwindra Kusuma",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Rifqi Pratama Zuliansyah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Sherly Alfina Udiawati",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Tantri Liuyi",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Danial Ghazi Arsyad",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": "Volunteer"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "name": "Tim 16",
+      "leader": {
+        "nama": "Ghina Naila Lestari",
+        "phone": "6283863904437"
+      },
+      "members": [
+        {
+          "nama": "Ghina Naila Lestari",
+          "kampus": "Universitas Wiralodra",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Ahmad Robby Rachmansyah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Anggita Sukma Anggun Simbolon",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Aqila Bahiratul Hakimah",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Chyndana Vilza Humaidyah",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Ence Muhammad Infiaz Firzi Akbar",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Hadinda Safira",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Mega Kartika Putri",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Mohammad Khanif Nur Khannan",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Adif Febrian",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Nabil Faiz Pangestu",
+          "kampus": "Universitas Padjadjaran",
+          "peran": ""
+        },
+        {
+          "nama": "Nico Virya Ananta",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Octa Salsabila Putri",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Rulla Agnia Naura Aisyah",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Salman Al Farisi",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Shahila Petricia",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Sinta Bella Wati",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "Surya Saputra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Syifa Okta Aldila",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Ridwan Yoga Saputra",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": "Volunteer"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "name": "Tim 17",
+      "leader": {
+        "nama": "Mochamad Adi Krisnawan",
+        "phone": "628563298137"
+      },
+      "members": [
+        {
+          "nama": "Mochamad Adi Krisnawan",
+          "kampus": "Universitas Airlangga",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Absalom Sergio Aquero Rombon",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Ade Aulia Pramudhita",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Azwar Anas M.K",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Imelda Andriani Komala",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Intan Pebriyanti",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "M. Syahrul Rizal Madani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Febra Aqmal",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Syafrie Agung Handaya",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Nabila Dewi Puspitasari",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Nurlaela",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Raden Rara Sekar Gandes Gantari",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Renata Hazira Najwa",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Sahrul Irawansyah",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Salwa Havivah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Shalsabila Fatma Azhari",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Tisna Prima Ramadhan",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Tyara Kusuma Aristya",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Wini Maulantria Parazian",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Suci Maharani",
+          "kampus": "Universitas Padjadjaran",
+          "peran": "Volunteer"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "name": "Tim 18",
+      "leader": {
+        "nama": "Ahmad Irsyaduddin Brillianto",
+        "phone": null
+      },
+      "members": [
+        {
+          "nama": "Ahmad Irsyaduddin Brillianto",
+          "kampus": "Universitas Indonesia",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Abdan Habib Bait Mahbubi",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Aurelia Mecca Andjani",
+          "kampus": "Institut Teknologi Bandung",
+          "peran": ""
+        },
+        {
+          "nama": "Fajri Islami Akbar",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Faradilla Dwi Aryani",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Febriana Nur Hidayah",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Arjun Malik Yasir",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Khoerul",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Rafi Ramadhan",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Fatih Putra Nugraha",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Mulan Reihat En Nejad",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Najwa Salsa Bella",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Raihan Putra Akbar",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Ririn",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Rofatus Salma",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Shamsah Fathar",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Alfun Hasanah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Wa Ode Dewi Sartika",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Wan Falih Malikul Mulki",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Nayla Rizka Nurfadilla Parma",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": "MC"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "name": "Tim 19",
+      "leader": {
+        "nama": "Elsya Putri Oktavianingsih",
+        "phone": "6287759271069"
+      },
+      "members": [
+        {
+          "nama": "Elsya Putri Oktavianingsih",
+          "kampus": "Universitas Airlangga",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Awanda Naurah Daniswara",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Daven Trihasanaki Dersa",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Diva Nisa Nuruzulfah",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Farhan Fariz Rizqullah",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Gea Nisa Aulia",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Igreya Hapukh Perdana Ginting",
+          "kampus": "Universitas Padjadjaran",
+          "peran": ""
+        },
+        {
+          "nama": "Indra Kurniawan",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Jesenda Reigita Shalom Pasassang",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Juneo Caesar Azis Wibowo",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Ulil Amri Almausul",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Najwa Putri Indira Kusuma",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Rendi Kurniawan",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Rosya Nur Qomariyah",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "Syifa Khairunissa",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Wilda Naila Sita",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Windi Septiani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Windu Putra Inarwan",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Yoanes De Britto Anthony Aksama",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "name": "Tim 20",
+      "leader": {
+        "nama": "Aidil Tegar Ramadhani",
+        "phone": "6285213136785"
+      },
+      "members": [
+        {
+          "nama": "Aidil Tegar Ramadhani",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Ahmad Zaki Rahman Alhilmi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Alaicha Rahmadhania Putri Wibisono",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Arya Zidan Zidnafan",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Faathimah Annaafiah",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Florisina Nabila Putri",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Intan Febriyanti",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Laila Hanifah Hasibuan",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Brian Maulana Adiarto",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Salman Alfauzan Dudayev",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Nabil Ariq Handoko",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nyi Panca Maulidya",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Puan Maulani",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Rahma Rizqia",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Rahmat",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Khadijah Icha Olivia",
+          "kampus": "Universitas Padjadjaran",
+          "peran": ""
+        },
+        {
+          "nama": "Syapira Ghiska Nanda",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Syifa Rajiih",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Zikrama Zuhdany Nur",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Tim 21",
+      "leader": {
+        "nama": "Guido Owen Banaorudu Moho",
+        "phone": "6285272737108"
+      },
+      "members": [
+        {
+          "nama": "Guido Owen Banaorudu Moho",
+          "kampus": "Universitas Pertamina",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Ahmad Adli Kurnia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Alya Fitri Astari",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Dwingga Keyli",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Fadly Nabil Liantama",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Farah Gunawan",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Farrel Rayhan Sudiana",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Fauzan Putra Sanjaya",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Habiba Rodhiana",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Haidar Bawasie",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Megan Madeeha",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Mei Nor Hafizal",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Nafis Abdillah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nabila Balqis",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Shinta Nuraini",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Khairunisa",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Syifa Nabila Dyanto",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Yuda Pranata Sembiring",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Zata Amanda Shafira",
+          "kampus": "Universitas Padjadjaran",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "name": "Tim 22",
+      "leader": {
+        "nama": "Mourlen Lm. Situmorang",
+        "phone": "6282125477879"
+      },
+      "members": [
+        {
+          "nama": "Mourlen Lm. Situmorang",
+          "kampus": "Universitas Udayana",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Akbar Kasyi Al Fallah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Aldo Firma Saragih",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": ""
+        },
+        {
+          "nama": "Bryan Nathanael Saragih",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Chelsea Aulia Cahyono",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Denisa Kaila",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Erva Belangi Ananda",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Fakhri Galih Syaefudin",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Jessyca Stephany Halawa",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "M. Imam Nurullah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Marcella Sisilia Sitepu",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Maylatur Rachmah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Naufal",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Nafisha Prita Aurellya",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Putri Nia Agustin",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "Ranthy Vitria Wijaksana",
+          "kampus": "Institut Pertanian Bogor",
+          "peran": ""
+        },
+        {
+          "nama": "Riko",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Shabrina Dian Putri Yasmin",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Yasser Farid Lahmadi",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "name": "Tim 23",
+      "leader": {
+        "nama": "Muhammad Dzaky Al Ghazy",
+        "phone": "6285643377858"
+      },
+      "members": [
+        {
+          "nama": "Muhammad Dzaky Al Ghazy",
+          "kampus": "Universitas Negeri Yogyakarta",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Adelia Anggarwati",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Andre Wijaya",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Debby Shofilauni Zahra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Earlene Naifah Yumna Shakti",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Hazel Tsaqif Arrizqy",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Laila Muthia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Faridzqi Suryadi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhammad Helmi Alfarissi",
+          "kampus": "Universitas Indonesia",
+          "peran": ""
+        },
+        {
+          "nama": "Nazwa Nayla Putri",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nelci Lenorci Fenanlabir",
+          "kampus": "Universitas Lelemuku Saumlaki",
+          "peran": ""
+        },
+        {
+          "nama": "Nur Junita",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Nuraini",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Prasetya Angga Saputra",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Raden Putro Prakoso Rahmat",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Raihana Syarifah",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Ramadhani Anwar",
+          "kampus": "Universitas Brawijaya",
+          "peran": ""
+        },
+        {
+          "nama": "Ursula Titin Kusdiarti",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Zahrani Dwi Aryanti",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "name": "Tim 24",
+      "leader": {
+        "nama": "Anggiana Chantika Fitri",
+        "phone": "6281318052274"
+      },
+      "members": [
+        {
+          "nama": "Anggiana Chantika Fitri",
+          "kampus": "Universitas Singaperbangsa Karawang",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Adinda Prinasti Salman Anugrah Putri",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Benediktus Teti Nahak",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Bintang Simparico",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Carissa Dea Lova Br. Purba",
+          "kampus": "Universitas Diponegoro",
+          "peran": ""
+        },
+        {
+          "nama": "Dwita Diyah Pratiwi",
+          "kampus": "Politeknik Negeri Cilacap",
+          "peran": ""
+        },
+        {
+          "nama": "Elida Olivianty",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Fajar Dwi Saputra",
+          "kampus": "Universitas Sunan Bonang",
+          "peran": ""
+        },
+        {
+          "nama": "Kevin Agung Saputra Panjaitan",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Marvien Lee",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Aliyudin",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Lukman Hakim",
+          "kampus": "Universitas Gadjah Mada",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Ripaldi",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nadia Azka Silmy Ahsani",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Nice Anisafitri",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        },
+        {
+          "nama": "Risma Fitriyani",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Rizki Nurwahid",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Amelia",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Siti Rahma Nurasya",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "name": "Tim 25",
+      "leader": {
+        "nama": "Audrey Rania Putri",
+        "phone": "6287781477877"
+      },
+      "members": [
+        {
+          "nama": "Audrey Rania Putri",
+          "kampus": "Universitas Padjadjaran",
+          "peran": "Ketua Tim"
+        },
+        {
+          "nama": "Anisa Nurpadilah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Aqilla Sakhaa Ar Ridwan",
+          "kampus": "Institut Teknologi Sepuluh Nopember",
+          "peran": ""
+        },
+        {
+          "nama": "Arini Sekar Taji",
+          "kampus": "Universitas Sebelas Maret",
+          "peran": ""
+        },
+        {
+          "nama": "Claudina Alfathdilla Syahputri",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Kairul Tanjung",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Keysia Cinta Mutiara Simangunsong",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Mahmud",
+          "kampus": "Universitas IVET",
+          "peran": ""
+        },
+        {
+          "nama": "Marsya Nurul Aulia",
+          "kampus": "Universitas Sultan Ageng Tirtayasa",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Fikriansyah",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Muhamad Zaki Fadilah Nurrohman",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Mutiara Az Zahra",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Nabila Ayu Az Zahra",
+          "kampus": "Universitas Airlangga",
+          "peran": ""
+        },
+        {
+          "nama": "Nathanael Aditya Nugraha",
+          "kampus": "Institut Teknologi Sumatera",
+          "peran": ""
+        },
+        {
+          "nama": "Niko Panggabean",
+          "kampus": "Universitas Pertamina",
+          "peran": ""
+        },
+        {
+          "nama": "Raydhan Faza",
+          "kampus": "ITPB",
+          "peran": ""
+        },
+        {
+          "nama": "Shafina Oktavianti",
+          "kampus": "Tidak tercantum",
+          "peran": ""
+        },
+        {
+          "nama": "Syifa Azzahra",
+          "kampus": "Universitas PGRI Ronggolawe Tuban",
+          "peran": ""
+        },
+        {
+          "nama": "Yoja Anjarwatussolekah",
+          "kampus": "Universitas Wiralodra",
+          "peran": ""
+        }
+      ]
+    }
+  ],
+  "groupsSourceGid": "1563165160",
+  "groupsAndContactsSourceModifiedAt": "2026-12-02T05:48:09.086Z"
 }

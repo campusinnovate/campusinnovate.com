@@ -142,3 +142,33 @@
  [data-event-page="guide"] .roster-advanced-grid .roster-label{font-size:13px;min-height:36px}
  [data-event-page="guide"] .roster-advanced-grid .roster-date{font-size:13px;padding-left:9px;padding-right:27px;background-position:right 9px center}
 }
+
+/* ASB groups and contacts requested by the event owner. */
+[data-event-page="guide"] .participant-asb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:12px 0;font-size:14px;color:#536783}
+[data-event-page="guide"] .participant-asb a{font-weight:700;color:#0b4ab8;text-underline-offset:3px}
+[data-event-page="guide"] .participant-contact{display:flex;flex-direction:column;gap:5px;border-top:1px solid #dfe6f3;padding-top:12px;margin-top:12px;font-size:14px;color:#536783}
+[data-event-page="guide"] .participant-contact a{color:#08743a;font-weight:700;font-size:16px;min-height:44px;display:flex;align-items:center;overflow-wrap:anywhere;text-underline-offset:4px}
+[data-event-page="guide"] .lookup-directory-links{display:flex;flex-wrap:wrap;gap:0 24px}
+[data-event-page="guide"] #kelompok .coord-heading{margin-bottom:20px}
+[data-event-page="guide"] .asb-search-panel{padding:20px;margin-bottom:20px;border-color:#b8ccef}
+[data-event-page="guide"] .asb-search-panel .roster-status{margin-bottom:0}
+[data-event-page="guide"] .asb-group-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+[data-event-page="guide"] .asb-group-card{min-width:0;padding:0!important;overflow:hidden;scroll-margin-top:90px}
+[data-event-page="guide"] .asb-group-card summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:20px;font-size:20px;font-weight:700;color:#0a2d5c;background:linear-gradient(135deg,#eef5ff,#f9fbff)}
+[data-event-page="guide"] .asb-group-card summary::-webkit-details-marker{display:none}
+[data-event-page="guide"] .asb-member-count{margin-left:auto;font-size:14px;font-weight:400;color:#536783;white-space:nowrap}
+[data-event-page="guide"] .asb-group-card[open] .table-chevron{transform:rotate(225deg)}
+[data-event-page="guide"] .asb-group-body{padding:18px}
+[data-event-page="guide"] .asb-leader{background:linear-gradient(130deg,#eef8f4,#e7f2ff);border:1px solid #c7ded7;border-radius:14px;padding:16px}
+[data-event-page="guide"] .asb-leader h3{font-size:18px;margin:8px 0;color:#092c59}
+[data-event-page="guide"] .asb-role{display:inline-block;font-size:12px;color:#0b4ab8;background:#e2ecfd;border-radius:7px;padding:3px 7px;width:fit-content}
+[data-event-page="guide"] .asb-leader-phone{display:flex;flex-direction:column;gap:4px;padding:10px 0;min-height:44px;color:#08743a;text-underline-offset:4px}
+[data-event-page="guide"] .asb-leader-phone>span{font-size:14px}
+[data-event-page="guide"] .asb-leader-phone>strong{font-size:17px;overflow-wrap:anywhere}
+[data-event-page="guide"] .asb-group-body h4{font-size:15px;margin:22px 0 12px;color:#092c59}
+[data-event-page="guide"] .asb-members{list-style:none;margin:0;padding:0}
+[data-event-page="guide"] .asb-members li{display:flex;flex-direction:column;gap:4px;padding:12px 0;border-top:1px solid #e0e8f5}
+[data-event-page="guide"] .asb-members li>strong{font-size:15px;line-height:1.6;color:#263e5e;overflow-wrap:anywhere}
+[data-event-page="guide"] .asb-members small{font-size:13px;color:#536783;line-height:1.6}
+[data-event-page="guide"] .asb-missing{font-size:14px;color:#536783}
+@media(max-width:767px){[data-event-page="guide"] .asb-group-grid{grid-template-columns:minmax(0,1fr);gap:12px}[data-event-page="guide"] .asb-group-card summary{padding:16px;font-size:18px}[data-event-page="guide"] .asb-group-body{padding:14px}[data-event-page="guide"] .asb-member-count{font-size:13px}}
