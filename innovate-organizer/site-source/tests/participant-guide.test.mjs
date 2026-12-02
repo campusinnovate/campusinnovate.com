@@ -19,7 +19,7 @@ test('confirmed participant lookup matches names, campus, rooms and buses withou
  assert.equal(data.buses.length,9);assert.equal(data.buses.reduce((n,b)=>n+b.capacity,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.passengers,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.participants,0),267);
  assert.ok(data.buses.every(b=>b.passengers<=b.capacity));assert.equal(data.buses[8].capacity,35);assert.equal(data.buses[8].operator,'Bus tambahan');
  assert.equal(new Set(data.rooms.map(r=>r.nama.toLowerCase())).size,267);assert.equal(new Set(data.rooms.map(r=>r.kamar)).size,73);
- assert.ok(data.rooms.every(r=>Object.keys(r).every(k=>['nama','kampus','kamar','wisma','jk','bus','busGrha'].includes(k))));
+ assert.ok(data.rooms.every(r=>Object.keys(r).every(k=>['nama','kampus','kamar','wisma','jk','bus','busGrha','meja'].includes(k))));
  assert.equal(data.day2[0].time,'04.45');assert.equal(data.day2[1].time,'05.00–06.30');assert.equal(data.day2.at(-1).time,'20.30–20.45');
  assert.match(html,/Smart casual dan jas almamater kampus/);assert.match(html,/Casual nyaman/i);assert.match(html,/Kaos kegiatan, celana nyaman, sepatu tertutup/);
  assert.doesNotMatch(html,/59 peserta|295 awardee|05\.30|Kemeja berkerah|Kaos lengan panjang/);
@@ -41,4 +41,19 @@ test('both dated bus allocations stay visible and date filtering does not mix ma
  c.setState({q:'Bus 4',busDate:'2026-12-04'});v=c.renderVals();assert.equal(v.rooms.length,53);assert.ok(v.rooms.every(r=>r.busGrha==='Bus 4'));assert.ok(v.rooms.some(r=>r.nama==='Nabila Dewi Puspitasari'));
  c.setState({busDate:'2026-12-03'});v=c.renderVals();assert.equal(v.rooms.length,29);assert.ok(v.rooms.every(r=>r.bus==='Bus 4'));assert.ok(!v.rooms.some(r=>r.nama==='Nabila Dewi Puspitasari'));
  assert.match(html,/id="bus-3des"/);assert.match(html,/id="bus-4des"/);assert.match(html,/3 Des · KHDTK/);assert.match(html,/4 Des · Grha/);
+});
+
+test('round-table assignments cover every participant once and combine safely with lookup filters',()=>{
+ const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
+ assert.equal(data.sourceSheets.roundTables,'Round Table List');assert.equal(data.roundTables.length,50);
+ assert.equal(data.roundTables.reduce((n,t)=>n+t.participants,0),267);
+ const names=data.roundTables.flatMap(t=>t.names);assert.equal(names.length,new Set(names).size);
+ for(const t of data.roundTables){assert.equal(t.names.length,t.participants);assert.equal(t.participants,t.number<=17?6:5);for(const name of t.names)assert.equal(data.rooms.find(r=>r.nama===name).meja,t.number);assert.ok(html.includes('id="meja-'+t.number+'"'));}
+ assert.equal(c.renderVals().rooms.length,267);
+ c.renderVals().setTable({target:{value:'1'}});assert.equal(c.renderVals().rooms.length,6);assert.ok(c.renderVals().rooms.every(r=>r.meja===1));
+ c.setState({table:'27',q:'Nabila Dewi Puspitasari'});let v=c.renderVals();assert.equal(v.rooms.length,1);assert.equal(v.rooms[0].meja,27);assert.equal(v.rooms[0].bus,'Bus 6');assert.equal(v.rooms[0].busGrha,'Bus 4');
+ c.renderVals().setTable({target:{value:'1'}});assert.equal(c.renderVals().rooms.length,0);assert.equal(c.renderVals().empty,true);
+ c.setState({table:'all',q:'Bus 4',busDate:'2026-12-04'});assert.equal(c.renderVals().rooms.length,53);
+ c.setState({table:'50',q:''});assert.equal(c.renderVals().rooms.length,5);assert.ok(c.renderVals().rooms.every(r=>r.meja===50));
+ assert.match(html,/id="round-table"/);assert.match(html,/Round table<\/span><strong>Meja {{ r.meja }}/);
 });

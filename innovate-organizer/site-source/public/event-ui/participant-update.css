@@ -87,3 +87,25 @@
 [data-event-page="guide"] .participant-room{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;margin:12px 0;font-size:14px;color:#536783}
 [data-event-page="guide"] .participant-room strong{color:#0b4ab8;font-size:16px}
 @media(max-width:767px){[data-event-page="guide"] .transport-day{padding:12px;border-radius:18px;margin-top:18px}[data-event-page="guide"] .transport-day-heading{display:block;margin-bottom:16px}[data-event-page="guide"] .transport-day-heading h3{font-size:19px;margin:9px 0 6px}[data-event-page="guide"] .transport-day-heading>strong{font-size:14px}[data-event-page="guide"] .transport-day .bus-grid{gap:8px}[data-event-page="guide"] .transport-day .bus-card{padding:11px!important}[data-event-page="guide"] .transport-day .bus-card h3{font-size:14px}[data-event-page="guide"] .transport-day .bus-card p{font-size:12px!important}[data-event-page="guide"] .transport-day .fleet-card{padding:12px!important}[data-event-page="guide"] .roster-filters{grid-template-columns:minmax(0,1fr);gap:13px}[data-event-page="guide"] .roster-date{font-size:15px}[data-event-page="guide"] .participant-placement strong{font-size:24px}}
+
+/* Round tables: same participant lookup, with a separate full table directory. */
+[data-event-page="guide"] .roster-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+[data-event-page="guide"] .roster-filters{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}
+[data-event-page="guide"] .participant-table{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;margin:12px 0;background:linear-gradient(120deg,#e9f1ff,#edf8ff);border:1px solid #d3e3fb;border-radius:12px}
+[data-event-page="guide"] .participant-table span{font-size:14px;color:#536783}
+[data-event-page="guide"] .participant-table strong{font-size:22px;color:#0b4ab8;white-space:nowrap}
+[data-event-page="guide"] .round-table-link{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;color:#0b4ab8;margin-bottom:16px;text-underline-offset:4px}
+[data-event-page="guide"] .round-table-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+[data-event-page="guide"] .round-table-card{padding:0!important;min-width:0;overflow:hidden}
+[data-event-page="guide"] .round-table-card summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;padding:18px;font-size:16px;color:#0a2d5c}
+[data-event-page="guide"] .round-table-card summary::-webkit-details-marker{display:none}
+[data-event-page="guide"] .round-table-card summary strong{font-size:22px;margin-left:3px;color:#0b4ab8}
+[data-event-page="guide"] .round-table-count{margin-left:auto;font-size:14px;color:#536783;white-space:nowrap}
+[data-event-page="guide"] .table-chevron{width:8px;height:8px;flex:0 0 8px;border-right:2px solid #536783;border-bottom:2px solid #536783;transform:rotate(45deg);margin-left:2px}
+[data-event-page="guide"] .round-table-card[open] .table-chevron{transform:rotate(225deg)}
+[data-event-page="guide"] .round-table-card ul{list-style:none;margin:0;padding:0 18px 12px}
+[data-event-page="guide"] .round-table-card li{padding:10px 0;border-top:1px solid #e2e9f5;font-size:15px;line-height:1.6;overflow-wrap:anywhere;color:#263e5e}
+@media(max-width:900px){[data-event-page="guide"] .round-table-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){[data-event-page="guide"] .roster-stats{grid-template-columns:repeat(2,minmax(0,1fr))}[data-event-page="guide"] .roster-filters{grid-template-columns:minmax(0,1fr)}[data-event-page="guide"] .round-table-grid{grid-template-columns:minmax(0,1fr)}[data-event-page="guide"] .participant-table strong{font-size:22px}}
+
+[data-event-page="guide"] .participant-table strong .sc-interp,[data-event-page="guide"] .participant-placement strong .sc-interp{font:inherit;color:inherit;display:inline}
