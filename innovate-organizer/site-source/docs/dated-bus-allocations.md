@@ -1,3 +1,7 @@
+# Date-specific search correction
+
+The Bus 1 query previously merged 3 and 4 December, returning 66 distinct participants instead of the 30 in the nine-bus KHDTK manifest. Default to 3 December; show explicit date selectors in both inline and popup search. Preserve the selected date when typing or reopening the popup. Remove combined-date mode and match a bus number exactly. Sort bus-query results by the selected date seat number, matching the PDF and bus-card manifest instead of room-list order. No passenger, bus assignment, seat number, room, or staff reservation was changed. The nine PDF manifests match all 269 names and seat numbers in the live bus cards.
+
 ## Current allocation · 2 December 2026, owner instruction
 
 This supersedes the earlier individual placements below. The latest workbook (modified 2026-12-02T11:11:52.275Z) was downloaded read-only and its Group List names/order matched the existing 25 teams. Abdul Raziq was added to Tim 1, alongside his roommate Sulthon. There are 269 itinerary travellers; the Group List has 494 membership rows after this addition, including people outside these bus manifests. No additional group-directory-only person is implicitly assigned a bus.

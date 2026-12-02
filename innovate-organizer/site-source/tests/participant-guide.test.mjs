@@ -49,7 +49,7 @@ test('round-table presentation and filters are removed while participant lookup 
  c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];
  assert.equal(r.kamar,'2101');assert.equal(r.roommateCount,4);assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.bus,'Bus 7');assert.equal(r.groupContacts[0].number,17);
  c.setState({q:'Bus 4',busDate:'2026-12-04'});assert.equal(c.renderVals().rooms.length,54);
- assert.match(html,/Filter tanggal bus/);assert.match(html,/Lihat nomor kamar, bus, dan ketua kelompok/);
+ assert.match(html,/Tanggal pembagian bus/);assert.match(html,/Lihat nomor kamar, bus, dan ketua kelompok/);
 });
 
 test('non-residential Chiara remains room-free and Sulthon lookup tolerates punctuation',()=>{
@@ -114,7 +114,7 @@ test('arrival dialog opens with focus, closes cleanly and keeps the inline looku
  const c=logic({requestAnimationFrame:fn=>fn(),document:{getElementById:id=>id==='participant-search-dialog'?dialog:id==='participant-modal-search'?input:null,querySelectorAll:()=>[memberDetails]}});
  assert.equal(c.renderVals().modalHint,true);assert.equal(c.renderVals().modalResults,false);c.componentDidMount();assert.equal(dialog.open,true);assert.equal(opened,1);assert.equal(focused,1);
  c.renderVals().closeSearch();assert.equal(dialog.open,false);assert.equal(closed,1);c.renderVals().openSearch({preventDefault(){prevented=true;}});assert.equal(prevented,true);assert.equal(dialog.open,true);
- c.setState({busDate:'2026-12-03'});c.renderVals().setModalQ({target:{value:'Nabila'}});assert.equal(memberDetails.open,false);assert.equal(c.state.busDate,'all');assert.equal(c.renderVals().modalResults,true);assert.equal(c.renderVals().modalHint,false);c.renderVals().searchKeyDown({key:'Escape',preventDefault(){}});assert.equal(dialog.open,false);
+ c.setState({busDate:'2026-12-03'});c.renderVals().setModalQ({target:{value:'Nabila'}});assert.equal(memberDetails.open,false);assert.equal(c.state.busDate,'2026-12-03');assert.equal(c.renderVals().modalResults,true);assert.equal(c.renderVals().modalHint,false);c.renderVals().searchKeyDown({key:'Escape',preventDefault(){}});assert.equal(dialog.open,false);
  assert.equal((html.match(/id="participant-search"/g)||[]).length,1);assert.equal((html.match(/id="participant-modal-search"/g)||[]).length,1);assert.match(html,/<dialog id="participant-search-dialog"/);assert.match(html,/aria-labelledby="participant-modal-title"/);assert.match(html,/aria-label="Tutup pencarian"/);assert.ok(html.indexOf('id="kamar"')<html.indexOf('id="rundown"'));
 });
 
@@ -147,4 +147,16 @@ test('grouped seating covers every traveller once, keeps complete teams together
   for(const group of d.asbGroups){const travellers=d.rooms.filter(r=>r.asbGroups.includes(group.number));assert.equal(new Set(travellers.map(r=>r[key])).size,1,'Tim '+group.number);}
  }
  assert.equal((html.match(/class="bus-manifest"/g)||[]).length,14);assert.equal((html.match(/Kursi {{ r.busSeat }}/g)||[]).length,2);assert.equal((html.match(/Kursi {{ r.busGrhaSeat }}/g)||[]).length,2);
+});
+
+test('nine-bus searches default to 3 December and never merge the two dated manifests',()=>{
+ const d=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
+ assert.equal(c.renderVals().busDate,'2026-12-03');
+ for(const b of d.buses){c.renderVals().setModalQ({target:{value:'Bus '+b.number}});let rows=c.renderVals().rooms;assert.equal(rows.length,b.participants);assert.deepEqual(Array.from(rows,r=>[r.nama,r.busSeat]),d.rooms.filter(r=>r.bus==='Bus '+b.number).sort((a,b)=>a.busSeat-b.busSeat).map(r=>[r.nama,r.busSeat]));}
+ c.renderVals().setModalQ({target:{value:'Bus 1'}});assert.equal(c.renderVals().rooms.length,30);assert.equal(c.renderVals().rooms[0].nama,'Zacky Brayen Alversyah');assert.equal(c.renderVals().rooms[0].busSeat,2);
+ c.renderVals().setBusDate({target:{value:'2026-12-04'}});assert.equal(c.renderVals().rooms.length,55);
+ c.renderVals().setModalQ({target:{value:'bus1'}});assert.equal(c.renderVals().busDate,'2026-12-04');assert.equal(c.renderVals().rooms.length,55);
+ c.renderVals().setBusDate({target:{value:'all'}});assert.equal(c.renderVals().busDate,'2026-12-03');assert.equal(c.renderVals().rooms.length,30);
+ c.renderVals().setModalQ({target:{value:'Abdul Raziq'}});let r=c.renderVals().rooms[0];assert.equal(r.bus,'Bus 2');assert.equal(r.busSeat,14);assert.equal(r.busGrha,'Bus 1');assert.equal(r.busGrhaSeat,13);
+ assert.match(html,/id="participant-modal-bus-date"/);assert.doesNotMatch(html,/Kedua tanggal|class="roster-advanced"/);
 });
