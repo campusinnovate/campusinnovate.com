@@ -9,7 +9,7 @@ test('both participant guide addresses serve a native document with working asse
  for(const [,path]of html.matchAll(/(?:src|href)="(\/(?:ittinerary\/assets|event-ui)\/[^"?]+)"/g))assert.ok(existsSync('public'+path),path);
  for(const [,id]of html.matchAll(/href="#([^"?]+)"/g))assert.ok(html.includes('id="'+id+'"'),id);
 });
-test('confirmed participant lookup matches names, campus, rooms and buses with the owner-requested participant contacts',()=>{
+test('confirmed participant lookup matches names, campus, rooms and buses with direct group leader details',()=>{
  const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));
  const c=logic();assert.equal(c.renderVals().rooms.length,268);assert.equal(c.renderVals().empty,false);
  c.renderVals().setQ({target:{value:'  NABILA DEWI PUSPITASARI  '}});let found=c.renderVals().rooms;assert.equal(found.length,1);assert.equal(found[0].kamar,'2101');assert.equal(found[0].wisma,'Wisma 2');
@@ -19,7 +19,7 @@ test('confirmed participant lookup matches names, campus, rooms and buses with t
  assert.equal(data.buses.length,9);assert.equal(data.buses.reduce((n,b)=>n+b.capacity,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.passengers,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.participants,0),268);
  assert.ok(data.buses.every(b=>b.passengers<=b.capacity));assert.equal(data.buses[8].capacity,35);assert.equal(data.buses[8].operator,'Bus tambahan');
  assert.equal(new Set(data.rooms.map(r=>r.nama.toLowerCase())).size,268);assert.equal(new Set(data.rooms.filter(r=>r.kamar).map(r=>r.kamar)).size,73);
- assert.ok(data.rooms.every(r=>Object.keys(r).every(k=>['nama','kampus','kamar','wisma','jk','bus','busGrha','meja','phone','asbGroups'].includes(k))));
+ assert.ok(data.rooms.every(r=>Object.keys(r).every(k=>['nama','kampus','kamar','wisma','jk','bus','busGrha','meja','asbGroups'].includes(k))));
  assert.equal(data.day2[0].time,'04.45');assert.equal(data.day2[1].time,'05.00–06.30');assert.equal(data.day2.at(-1).time,'20.30–20.45');
  assert.match(html,/Smart casual dan jas almamater kampus/);assert.match(html,/Casual nyaman/i);assert.match(html,/Kaos kegiatan, celana nyaman, sepatu tertutup/);
  assert.doesNotMatch(html,/59 peserta|295 awardee|05\.30|Kemeja berkerah|Kaos lengan panjang/);
@@ -85,19 +85,18 @@ test('ASB groups preserve sheet membership, leader contacts and exact numeric fi
  c.setState({q:'Chiara',groupQ:''});v=c.renderVals();assert.equal(v.rooms[0].noGroup,true);assert.equal(v.rooms[0].meja,19);assert.equal(v.rooms[0].bus,'Bus 7');assert.equal(v.rooms[0].noRoom,true);
  const volunteer=d.asbGroups.filter(g=>g.members.some(m=>m.nama==='Ardi Maulana Ahmad'&&m.peran==='Volunteer'));assert.deepEqual(volunteer.map(g=>g.number),[13,14]);
 });
-test('rooming contacts are normalized and missing phone numbers never become WhatsApp links',()=>{
+test('only leader contacts remain and participant results include the leader without navigation',()=>{
  const d=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
- assert.equal(d.rooms.filter(r=>r.kamar&&r.phone).length,261);assert.equal(d.rooms.filter(r=>r.kamar&&!r.phone).length,6);assert.ok(d.rooms.filter(r=>r.phone).every(r=>/^628[0-9]{8,12}$/.test(r.phone)));
- c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];assert.equal(r.phone,'6285251863417');assert.equal(r.phoneHref,'https://wa.me/6285251863417');assert.equal(r.hasPhone,true);assert.equal(r.noPhone,false);assert.ok(r.hasGroup);assert.match(r.groupHref,/^#kelompok-\d+$/);
- c.setState({q:'Ahmad Irsyaduddin Brillianto'});r=c.renderVals().rooms[0];assert.equal(r.phone,null);assert.equal(r.noPhone,true);assert.equal(r.phoneHref,'');assert.equal(r.groupLabel,'Tim 18');
- assert.ok(d.asbGroups.flatMap(g=>g.members).every(m=>Object.keys(m).every(k=>['nama','kampus','peran'].includes(k))));
- assert.match(html,/id="kelompok"/);assert.match(html,/Kontak peserta/);assert.match(html,/Nomor ketua belum tersedia/);
+ assert.ok(d.rooms.every(r=>!Object.hasOwn(r,'phone')));assert.equal(d.asbGroups.filter(g=>g.leader.phone).length,24);assert.ok(d.asbGroups.flatMap(g=>g.members).every(m=>!Object.hasOwn(m,'phone')));
+ c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];assert.equal(r.groupContacts.length,1);let g=r.groupContacts[0];assert.equal(g.number,17);assert.equal(g.leader.nama,'Mochamad Adi Krisnawan');assert.equal(g.phoneHref,'https://wa.me/628563298137');assert.equal(g.members.length,20);assert.equal(Object.hasOwn(r,'phone'),false);
+ c.setState({q:'Ahmad Irsyaduddin Brillianto'});g=c.renderVals().rooms[0].groupContacts[0];assert.equal(g.number,18);assert.equal(g.noPhone,true);assert.equal(g.phoneHref,'');
+ assert.doesNotMatch(html,/Kontak peserta|participant-contact|\br\.phone|openGroup\(/);assert.match(html,/Kelompok Aksi Sobat Bumi/);assert.match(html,/Lihat detail kelompok/);
 });
-
-test('participant-to-leader action clears directory filters and opens the correct group',()=>{
- let prevented=false,scrolled=false;const card={open:false,scrollIntoView(){scrolled=true;}};
- const c=logic({requestAnimationFrame:fn=>fn(),document:{getElementById:id=>id==='kelompok-17'?card:null}});
- c.setState({q:'Nabila Dewi Puspitasari',groupQ:'Tim 1'});assert.equal(c.renderVals().groups.length,1);
- c.renderVals().rooms[0].openGroup({preventDefault(){prevented=true;}});
- assert.equal(prevented,true);assert.equal(c.state.groupQ,'');assert.equal(c.renderVals().groups.length,25);assert.equal(card.open,true);assert.equal(scrolled,true);
+test('arrival dialog opens with focus, closes cleanly and keeps the inline lookup',()=>{
+ let focused=0,opened=0,closed=0,prevented=false;const dialog={open:false,showModal(){this.open=true;opened++;},close(){this.open=false;closed++;}};const input={focus(){focused++;}};const memberDetails={open:true};
+ const c=logic({requestAnimationFrame:fn=>fn(),document:{getElementById:id=>id==='participant-search-dialog'?dialog:id==='participant-modal-search'?input:null,querySelectorAll:()=>[memberDetails]}});
+ assert.equal(c.renderVals().modalHint,true);assert.equal(c.renderVals().modalResults,false);c.componentDidMount();assert.equal(dialog.open,true);assert.equal(opened,1);assert.equal(focused,1);
+ c.renderVals().closeSearch();assert.equal(dialog.open,false);assert.equal(closed,1);c.renderVals().openSearch({preventDefault(){prevented=true;}});assert.equal(prevented,true);assert.equal(dialog.open,true);
+ c.setState({table:'1',busDate:'2026-12-03'});c.renderVals().setModalQ({target:{value:'Nabila'}});assert.equal(memberDetails.open,false);assert.equal(c.state.table,'all');assert.equal(c.state.busDate,'all');assert.equal(c.renderVals().modalResults,true);assert.equal(c.renderVals().modalHint,false);c.renderVals().searchKeyDown({key:'Escape',preventDefault(){}});assert.equal(dialog.open,false);
+ assert.equal((html.match(/id="participant-search"/g)||[]).length,1);assert.equal((html.match(/id="participant-modal-search"/g)||[]).length,1);assert.match(html,/<dialog id="participant-search-dialog"/);assert.match(html,/aria-labelledby="participant-modal-title"/);assert.match(html,/aria-label="Tutup pencarian"/);assert.ok(html.indexOf('id="kamar"')<html.indexOf('id="rundown"'));
 });

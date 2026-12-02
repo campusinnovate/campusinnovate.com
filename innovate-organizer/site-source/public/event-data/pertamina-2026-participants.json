@@ -18,7 +18,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 27,
-      "phone": "6285251863417",
       "asbGroups": [
         17
       ]
@@ -32,7 +31,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 21,
-      "phone": "6281573170557",
       "asbGroups": [
         19
       ]
@@ -46,7 +44,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 46,
-      "phone": "6281990853952",
       "asbGroups": [
         19
       ]
@@ -60,7 +57,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 47,
-      "phone": "6287724814539",
       "asbGroups": [
         4
       ]
@@ -74,7 +70,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 8,
-      "phone": "6282181552522",
       "asbGroups": [
         13
       ]
@@ -88,7 +83,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 28,
-      "phone": "6282125360989",
       "asbGroups": [
         24
       ]
@@ -102,7 +96,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 44,
-      "phone": "6285326944811",
       "asbGroups": [
         15
       ]
@@ -116,7 +109,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 17,
-      "phone": "6285712140818",
       "asbGroups": [
         5
       ]
@@ -130,7 +122,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 42,
-      "phone": "6281227199757",
       "asbGroups": [
         11
       ]
@@ -144,7 +135,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 14,
-      "phone": "62895424130309",
       "asbGroups": [
         5
       ]
@@ -158,7 +148,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 7,
-      "phone": "628987524845",
       "asbGroups": [
         12
       ]
@@ -172,7 +161,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 13,
-      "phone": "6289677332700",
       "asbGroups": [
         25
       ]
@@ -186,7 +174,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 29,
-      "phone": "6285273151665",
       "asbGroups": [
         21
       ]
@@ -200,7 +187,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 33,
-      "phone": "6281318052274",
       "asbGroups": [
         24
       ]
@@ -214,7 +200,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 7,
-      "phone": "62895621842871",
       "asbGroups": [
         10
       ]
@@ -228,7 +213,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 5,
-      "phone": "6283856266975",
       "asbGroups": [
         12
       ]
@@ -242,7 +226,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 14,
-      "phone": "6287759271069",
       "asbGroups": [
         19
       ]
@@ -256,7 +239,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 9,
-      "phone": "6281574667811",
       "asbGroups": [
         25
       ]
@@ -270,7 +252,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 13,
-      "phone": "6288221768004",
       "asbGroups": [
         17
       ]
@@ -284,7 +265,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 6,
-      "phone": "6283897455805",
       "asbGroups": [
         20
       ]
@@ -298,7 +278,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 34,
-      "phone": "6287825462552",
       "asbGroups": [
         15
       ]
@@ -312,7 +291,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 40,
-      "phone": "6281270388305",
       "asbGroups": [
         4
       ]
@@ -326,7 +304,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 30,
-      "phone": "6289655662404",
       "asbGroups": [
         10
       ]
@@ -340,7 +317,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 34,
-      "phone": null,
       "asbGroups": [
         9
       ]
@@ -354,7 +330,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 9,
-      "phone": "6282223591250",
       "asbGroups": [
         12
       ]
@@ -368,7 +343,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 49,
-      "phone": "6281317798036",
       "asbGroups": [
         1
       ]
@@ -382,7 +356,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 18,
-      "phone": "6281563820487",
       "asbGroups": [
         14
       ]
@@ -396,7 +369,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 11,
-      "phone": "6282160917169",
       "asbGroups": [
         25
       ]
@@ -410,7 +382,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 32,
-      "phone": "6282335687611",
       "asbGroups": [
         8
       ]
@@ -424,7 +395,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 14,
-      "phone": "6287711756358",
       "asbGroups": [
         5
       ]
@@ -438,7 +408,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 15,
-      "phone": "628819673369",
       "asbGroups": [
         7
       ]
@@ -452,7 +421,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 42,
-      "phone": "6285156153130",
       "asbGroups": [
         13
       ]
@@ -466,7 +434,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 23,
-      "phone": "6289618506198",
       "asbGroups": [
         8
       ]
@@ -480,7 +447,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 48,
-      "phone": "6285790827674",
       "asbGroups": [
         2
       ]
@@ -494,7 +460,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 27,
-      "phone": "6283861065073",
       "asbGroups": [
         15
       ]
@@ -508,7 +473,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 37,
-      "phone": "6287878404207",
       "asbGroups": [
         21
       ]
@@ -522,7 +486,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 38,
-      "phone": "6285791361895",
       "asbGroups": [
         18
       ]
@@ -536,7 +499,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 35,
-      "phone": "6285643128761",
       "asbGroups": [
         3
       ]
@@ -550,7 +512,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 4,
-      "phone": "6285383720703",
       "asbGroups": [
         9
       ]
@@ -564,7 +525,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 29,
-      "phone": "6281907381197",
       "asbGroups": [
         14
       ]
@@ -578,7 +538,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 3,
-      "phone": "6287763399193",
       "asbGroups": [
         15
       ]
@@ -592,7 +551,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 27,
-      "phone": "6285604470978",
       "asbGroups": [
         8
       ]
@@ -606,7 +564,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 50,
-      "phone": "6281235452353",
       "asbGroups": [
         16
       ]
@@ -620,7 +577,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 26,
-      "phone": "628984625712",
       "asbGroups": [
         1
       ]
@@ -634,7 +590,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 22,
-      "phone": "6281772392924",
       "asbGroups": [
         4
       ]
@@ -648,7 +603,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 13,
-      "phone": "6283131332864",
       "asbGroups": [
         14
       ]
@@ -662,7 +616,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 28,
-      "phone": "6281268579858",
       "asbGroups": [
         20
       ]
@@ -676,7 +629,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 2,
-      "phone": "6282171959758",
       "asbGroups": [
         4
       ]
@@ -690,7 +642,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 46,
-      "phone": "6282143691240",
       "asbGroups": [
         7
       ]
@@ -704,7 +655,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 47,
-      "phone": "6281229703833",
       "asbGroups": [
         24
       ]
@@ -718,7 +668,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 26,
-      "phone": "6285922338061",
       "asbGroups": [
         8
       ]
@@ -732,7 +681,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 17,
-      "phone": "6289666063687",
       "asbGroups": [
         19
       ]
@@ -746,7 +694,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 41,
-      "phone": "6282324514698",
       "asbGroups": [
         10
       ]
@@ -760,7 +707,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 24,
-      "phone": "6282287152942",
       "asbGroups": [
         21
       ]
@@ -774,7 +720,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 13,
-      "phone": "6285781677264",
       "asbGroups": [
         6
       ]
@@ -788,7 +733,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 41,
-      "phone": "6287781477877",
       "asbGroups": [
         25
       ]
@@ -802,7 +746,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 1,
-      "phone": "6289696164720",
       "asbGroups": [
         23
       ]
@@ -816,7 +759,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 35,
-      "phone": "6282143779971",
       "asbGroups": [
         6
       ]
@@ -830,7 +772,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 2,
-      "phone": "6282119535966",
       "asbGroups": [
         4
       ]
@@ -844,7 +785,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 50,
-      "phone": "6289695222683",
       "asbGroups": [
         17
       ]
@@ -858,7 +798,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 31,
-      "phone": "62895633184855",
       "asbGroups": [
         5
       ]
@@ -872,7 +811,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 12,
-      "phone": "6281230474979",
       "asbGroups": [
         19
       ]
@@ -886,7 +824,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 37,
-      "phone": "6285175104579",
       "asbGroups": [
         10
       ]
@@ -900,7 +837,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 18,
-      "phone": "628116190801",
       "asbGroups": [
         3
       ]
@@ -914,7 +850,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 10,
-      "phone": "6285144397241",
       "asbGroups": [
         23
       ]
@@ -928,7 +863,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 1,
-      "phone": "6285262458113",
       "asbGroups": [
         22
       ]
@@ -942,7 +876,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 31,
-      "phone": "6285643631110",
       "asbGroups": [
         10
       ]
@@ -956,7 +889,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 31,
-      "phone": "6285732972368",
       "asbGroups": [
         22
       ]
@@ -970,7 +902,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 1,
-      "phone": "6282283803204",
       "asbGroups": [
         4
       ]
@@ -984,7 +915,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 25,
-      "phone": "6285647368402",
       "asbGroups": [
         5
       ]
@@ -998,7 +928,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 8,
-      "phone": "6283891762596",
       "asbGroups": [
         13
       ]
@@ -1012,7 +941,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 3",
       "meja": 6,
-      "phone": "6282370597368",
       "asbGroups": [
         3
       ]
@@ -1026,7 +954,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 22,
-      "phone": "6285647912161",
       "asbGroups": [
         23
       ]
@@ -1040,7 +967,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 5,
-      "phone": "6285135981246",
       "asbGroups": [
         24
       ]
@@ -1054,7 +980,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 10,
-      "phone": "62895124246",
       "asbGroups": [
         7
       ]
@@ -1068,7 +993,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 10,
-      "phone": "6282135293095",
       "asbGroups": [
         11
       ]
@@ -1082,7 +1006,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 47,
-      "phone": "6288271825478",
       "asbGroups": [
         10
       ]
@@ -1096,7 +1019,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 31,
-      "phone": "6283809216809",
       "asbGroups": [
         16
       ]
@@ -1110,7 +1032,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 18,
-      "phone": "62895396131232",
       "asbGroups": [
         17
       ]
@@ -1124,7 +1045,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 41,
-      "phone": "62895325696546",
       "asbGroups": [
         3
       ]
@@ -1138,7 +1058,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 23,
-      "phone": "6289639001936",
       "asbGroups": [
         9
       ]
@@ -1152,7 +1071,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 12,
-      "phone": "6281461232331",
       "asbGroups": [
         8
       ]
@@ -1166,7 +1084,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 8,
-      "phone": "6285803553871",
       "asbGroups": [
         7
       ]
@@ -1180,7 +1097,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 49,
-      "phone": "6281211319594",
       "asbGroups": [
         10
       ]
@@ -1194,7 +1110,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 28,
-      "phone": "6281546749587",
       "asbGroups": [
         18
       ]
@@ -1208,7 +1123,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 3,
-      "phone": "6285755679707",
       "asbGroups": [
         7
       ]
@@ -1222,7 +1136,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 16,
-      "phone": "6283863317082",
       "asbGroups": [
         17
       ]
@@ -1236,7 +1149,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 36,
-      "phone": "6285258450446",
       "asbGroups": [
         23
       ]
@@ -1250,7 +1162,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 33,
-      "phone": "6285921177905",
       "asbGroups": [
         15
       ]
@@ -1264,7 +1175,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 39,
-      "phone": "6281991982145",
       "asbGroups": [
         22
       ]
@@ -1278,7 +1188,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 18,
-      "phone": "6289513766812",
       "asbGroups": [
         25
       ]
@@ -1292,7 +1201,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 30,
-      "phone": "6285895554820",
       "asbGroups": [
         9
       ]
@@ -1306,7 +1214,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 47,
-      "phone": "6287882076809",
       "asbGroups": [
         11
       ]
@@ -1320,7 +1227,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 43,
-      "phone": "6281224959594",
       "asbGroups": [
         2
       ]
@@ -1334,7 +1240,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 4",
       "meja": 50,
-      "phone": "628156040112",
       "asbGroups": [
         18
       ]
@@ -1348,7 +1253,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 11,
-      "phone": "6285722484424",
       "asbGroups": [
         21
       ]
@@ -1362,7 +1266,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 48,
-      "phone": "6281559665633",
       "asbGroups": [
         14
       ]
@@ -1376,7 +1279,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 21,
-      "phone": "6288901899091",
       "asbGroups": [
         20
       ]
@@ -1390,7 +1292,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 44,
-      "phone": "6285668777331",
       "asbGroups": [
         14
       ]
@@ -1404,7 +1305,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 40,
-      "phone": "6285385077090",
       "asbGroups": [
         16
       ]
@@ -1418,7 +1318,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 35,
-      "phone": "6281225373339",
       "asbGroups": [
         20
       ]
@@ -1432,7 +1331,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 2",
       "meja": 26,
-      "phone": "6283863904437",
       "asbGroups": [
         16
       ]
@@ -1446,7 +1344,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 5,
-      "phone": "6281321595454",
       "asbGroups": [
         18
       ]
@@ -1460,7 +1357,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 29,
-      "phone": "62895422191885",
       "asbGroups": [
         6
       ]
@@ -1474,7 +1370,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 6,
-      "phone": "62895339142586",
       "asbGroups": [
         23
       ]
@@ -1488,7 +1383,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 32,
-      "phone": "6281330345356",
       "asbGroups": [
         21
       ]
@@ -1502,7 +1396,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 2,
-      "phone": "6285353956940",
       "asbGroups": [
         16
       ]
@@ -1516,7 +1409,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 11,
-      "phone": "6285606467325",
       "asbGroups": [
         25
       ]
@@ -1530,7 +1422,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 46,
-      "phone": "6285726061285",
       "asbGroups": [
         11
       ]
@@ -1544,7 +1435,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 12,
-      "phone": "6281289865437",
       "asbGroups": [
         20
       ]
@@ -1558,7 +1448,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 42,
-      "phone": "6285852201830",
       "asbGroups": [
         3
       ]
@@ -1572,7 +1461,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 36,
-      "phone": "6283148110962",
       "asbGroups": [
         12
       ]
@@ -1586,7 +1474,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 4",
       "meja": 33,
-      "phone": "6289668891166",
       "asbGroups": [
         1
       ]
@@ -1600,7 +1487,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 4,
-      "phone": "6282168860678",
       "asbGroups": [
         1
       ]
@@ -1614,7 +1500,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 37,
-      "phone": "6281224765687",
       "asbGroups": [
         18
       ]
@@ -1628,7 +1513,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 46,
-      "phone": "6288708291991",
       "asbGroups": [
         20
       ]
@@ -1642,7 +1526,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 43,
-      "phone": "6282288423560",
       "asbGroups": [
         9
       ]
@@ -1656,7 +1539,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 49,
-      "phone": "6287818257415",
       "asbGroups": [
         25
       ]
@@ -1670,7 +1552,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 25,
-      "phone": "6285869887489",
       "asbGroups": [
         22
       ]
@@ -1684,7 +1565,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 4",
       "meja": 14,
-      "phone": "62881027802900",
       "asbGroups": [
         16
       ]
@@ -1698,7 +1578,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 36,
-      "phone": "6287855149372",
       "asbGroups": [
         20
       ]
@@ -1712,7 +1591,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 19,
-      "phone": "6285216409321",
       "asbGroups": [
         17
       ]
@@ -1726,7 +1604,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 7,
-      "phone": "6281930740726",
       "asbGroups": [
         11
       ]
@@ -1740,7 +1617,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 2",
       "meja": 47,
-      "phone": "6282324009451",
       "asbGroups": [
         18
       ]
@@ -1754,7 +1630,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 43,
-      "phone": "6281296780159",
       "asbGroups": [
         6
       ]
@@ -1768,7 +1643,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 19,
-      "phone": "6281542876645",
       "asbGroups": [
         13
       ]
@@ -1782,7 +1656,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 21,
-      "phone": "6282276901797",
       "asbGroups": [
         9
       ]
@@ -1796,7 +1669,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 9,
-      "phone": "62895363360578",
       "asbGroups": [
         2
       ]
@@ -1810,7 +1682,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 25,
-      "phone": "6285781794724",
       "asbGroups": [
         9
       ]
@@ -1824,7 +1695,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 11,
-      "phone": "6285817736250",
       "asbGroups": [
         6
       ]
@@ -1838,7 +1708,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 26,
-      "phone": "6281260287938",
       "asbGroups": [
         4
       ]
@@ -1852,7 +1721,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 24,
-      "phone": null,
       "asbGroups": [
         4
       ]
@@ -1866,7 +1734,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 15,
-      "phone": "628998884919",
       "asbGroups": [
         13
       ]
@@ -1880,7 +1747,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 33,
-      "phone": "6283194764662",
       "asbGroups": [
         24
       ]
@@ -1894,7 +1760,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 38,
-      "phone": "6287853236657",
       "asbGroups": [
         22
       ]
@@ -1908,7 +1773,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 3,
-      "phone": "6281327465004",
       "asbGroups": [
         1
       ]
@@ -1922,7 +1786,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 39,
-      "phone": "6287762406795",
       "asbGroups": [
         21
       ]
@@ -1936,7 +1799,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 4,
-      "phone": "6281240633966",
       "asbGroups": [
         7
       ]
@@ -1950,7 +1812,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 49,
-      "phone": "6282181799616",
       "asbGroups": [
         13
       ]
@@ -1964,7 +1825,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 28,
-      "phone": "6283159773254",
       "asbGroups": [
         12
       ]
@@ -1978,7 +1838,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 24,
-      "phone": "6286927757952",
       "asbGroups": [
         15
       ]
@@ -1992,7 +1851,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 22,
-      "phone": "6282375068902",
       "asbGroups": [
         7
       ]
@@ -2006,7 +1864,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 3",
       "meja": 42,
-      "phone": "6285156070331",
       "asbGroups": [
         24
       ]
@@ -2020,7 +1877,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 40,
-      "phone": "6281217606762",
       "asbGroups": [
         3
       ]
@@ -2034,7 +1890,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 29,
-      "phone": "628111200396",
       "asbGroups": [
         12
       ]
@@ -2048,7 +1903,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 50,
-      "phone": "6282114968493",
       "asbGroups": [
         25
       ]
@@ -2062,7 +1916,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 45,
-      "phone": null,
       "asbGroups": [
         14
       ]
@@ -2076,7 +1929,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 2",
       "meja": 34,
-      "phone": "6281285283520",
       "asbGroups": [
         19
       ]
@@ -2090,7 +1942,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 20,
-      "phone": "6285643377858",
       "asbGroups": [
         23
       ]
@@ -2104,7 +1955,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 20,
-      "phone": "6285645763329",
       "asbGroups": [
         18
       ]
@@ -2118,7 +1968,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 21,
-      "phone": "6281882842250",
       "asbGroups": [
         19
       ]
@@ -2132,7 +1981,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 1",
       "meja": 12,
-      "phone": "6285172442919",
       "asbGroups": [
         5
       ]
@@ -2146,7 +1994,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 33,
-      "phone": "6281246026705",
       "asbGroups": [
         12
       ]
@@ -2160,7 +2007,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 1,
-      "phone": "6288220697248",
       "asbGroups": [
         5
       ]
@@ -2174,7 +2020,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 44,
-      "phone": "6285746782156",
       "asbGroups": [
         4
       ]
@@ -2188,7 +2033,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 39,
-      "phone": "6282230801972",
       "asbGroups": [
         19
       ]
@@ -2202,7 +2046,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 32,
-      "phone": "6281350358157",
       "asbGroups": [
         20
       ]
@@ -2216,7 +2059,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 32,
-      "phone": "6281266951291",
       "asbGroups": [
         25
       ]
@@ -2230,7 +2072,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 25,
-      "phone": "6281261412183",
       "asbGroups": [
         11
       ]
@@ -2244,7 +2085,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 39,
-      "phone": "6287771734894",
       "asbGroups": [
         11
       ]
@@ -2258,7 +2098,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 27,
-      "phone": "6281331416421",
       "asbGroups": [
         6
       ]
@@ -2272,7 +2111,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 44,
-      "phone": "6282236618306",
       "asbGroups": [
         17
       ]
@@ -2286,7 +2124,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 45,
-      "phone": "6281336856878",
       "asbGroups": [
         11
       ]
@@ -2300,7 +2137,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 20,
-      "phone": "6282257538123",
       "asbGroups": [
         24
       ]
@@ -2314,7 +2150,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 40,
-      "phone": "6281456179248",
       "asbGroups": [
         6
       ]
@@ -2328,7 +2163,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 27,
-      "phone": "6282137449975",
       "asbGroups": [
         23
       ]
@@ -2342,7 +2176,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 19,
-      "phone": "6285262113719",
       "asbGroups": [
         4
       ]
@@ -2356,7 +2189,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 48,
-      "phone": "6281289911212",
       "asbGroups": [
         2
       ]
@@ -2370,7 +2202,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 49,
-      "phone": "6282285040563",
       "asbGroups": [
         10
       ]
@@ -2384,7 +2215,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 22,
-      "phone": "628977944570",
       "asbGroups": [
         23
       ]
@@ -2398,7 +2228,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 48,
-      "phone": "6282331463994",
       "asbGroups": [
         1
       ]
@@ -2412,7 +2241,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 19,
-      "phone": "6281911795031",
       "asbGroups": [
         20
       ]
@@ -2426,7 +2254,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 15,
-      "phone": "6285272737108",
       "asbGroups": [
         21
       ]
@@ -2440,7 +2267,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 10,
-      "phone": "6282197858606",
       "asbGroups": [
         3
       ]
@@ -2454,7 +2280,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 7,
-      "phone": "6289652056839",
       "asbGroups": [
         6
       ]
@@ -2468,7 +2293,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 8,
-      "phone": "6289631303864",
       "asbGroups": [
         21
       ]
@@ -2482,7 +2306,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 17,
-      "phone": "6289515460284",
       "asbGroups": [
         6
       ]
@@ -2496,7 +2319,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 24,
-      "phone": "6281233673135",
       "asbGroups": [
         1
       ]
@@ -2510,7 +2332,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 22,
-      "phone": "62895383197083",
       "asbGroups": [
         4
       ]
@@ -2524,7 +2345,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 37,
-      "phone": "6289504140074",
       "asbGroups": [
         25
       ]
@@ -2538,7 +2358,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 2,
-      "phone": "6283148710579",
       "asbGroups": [
         9
       ]
@@ -2552,7 +2371,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 36,
-      "phone": "6281364726447",
       "asbGroups": [
         9
       ]
@@ -2566,7 +2384,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 15,
-      "phone": "6285607053127",
       "asbGroups": [
         2
       ]
@@ -2580,7 +2397,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 11,
-      "phone": "6282178744031",
       "asbGroups": [
         1
       ]
@@ -2594,7 +2410,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 17,
-      "phone": "6281222466773",
       "asbGroups": [
         22
       ]
@@ -2608,7 +2423,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 7,
-      "phone": "6285604611905",
       "asbGroups": [
         8
       ]
@@ -2622,7 +2436,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 17,
-      "phone": "6285213136785",
       "asbGroups": [
         20
       ]
@@ -2636,7 +2449,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 16,
-      "phone": "6281554232492",
       "asbGroups": [
         13
       ]
@@ -2650,7 +2462,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 37,
-      "phone": "6282322789559",
       "asbGroups": [
         4
       ]
@@ -2664,7 +2475,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 44,
-      "phone": "6285922531409",
       "asbGroups": [
         15
       ]
@@ -2678,7 +2488,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 15,
-      "phone": "6281615508241",
       "asbGroups": [
         5
       ]
@@ -2692,7 +2501,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 38,
-      "phone": "6288212114358",
       "asbGroups": [
         7
       ]
@@ -2706,7 +2514,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 14,
-      "phone": "62895402293457",
       "asbGroups": [
         5
       ]
@@ -2720,7 +2527,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 20,
-      "phone": "6281212529624",
       "asbGroups": [
         16
       ]
@@ -2734,7 +2540,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 10,
-      "phone": "6287787753885",
       "asbGroups": [
         14
       ]
@@ -2748,7 +2553,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 13,
-      "phone": "6281230966779",
       "asbGroups": [
         2
       ]
@@ -2762,7 +2566,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 9,
-      "phone": "6285658611179",
       "asbGroups": [
         8
       ]
@@ -2776,7 +2579,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 6,
-      "phone": "628987777768",
       "asbGroups": [
         14
       ]
@@ -2790,7 +2592,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 2",
       "meja": 30,
-      "phone": "62895337052351",
       "asbGroups": [
         3
       ]
@@ -2804,7 +2605,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 17,
-      "phone": "6285601536869",
       "asbGroups": [
         14
       ]
@@ -2818,7 +2618,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 42,
-      "phone": "6281331251238",
       "asbGroups": [
         15
       ]
@@ -2832,7 +2631,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 19,
-      "phone": "6287888747727",
       "asbGroups": [
         16
       ]
@@ -2846,7 +2644,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 9,
-      "phone": "6281236772098",
       "asbGroups": [
         13,
         14
@@ -2861,7 +2658,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 7,
-      "phone": "6281299805313",
       "asbGroups": [
         6
       ]
@@ -2875,7 +2671,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 20,
-      "phone": "6285972794411",
       "asbGroups": [
         7
       ]
@@ -2889,7 +2684,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 36,
-      "phone": null,
       "asbGroups": [
         13
       ]
@@ -2903,7 +2697,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 6,
-      "phone": "628811147670",
       "asbGroups": [
         8
       ]
@@ -2917,7 +2710,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 4,
-      "phone": "6282171922205",
       "asbGroups": [
         15
       ]
@@ -2931,7 +2723,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 38,
-      "phone": "6285892562007",
       "asbGroups": [
         11
       ]
@@ -2945,7 +2736,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 21,
-      "phone": "6285176851306",
       "asbGroups": [
         19
       ]
@@ -2959,7 +2749,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 50,
-      "phone": "6287758437116",
       "asbGroups": [
         16
       ]
@@ -2973,7 +2762,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 35,
-      "phone": null,
       "asbGroups": [
         18
       ]
@@ -2987,7 +2775,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 23,
-      "phone": "6285601327533",
       "asbGroups": [
         17
       ]
@@ -3001,7 +2788,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 16,
-      "phone": "6281779808642",
       "asbGroups": [
         10
       ]
@@ -3015,7 +2801,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 18,
-      "phone": "6281916831608",
       "asbGroups": [
         22
       ]
@@ -3029,7 +2814,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 2",
       "meja": 2,
-      "phone": "6287829770813",
       "asbGroups": [
         7
       ]
@@ -3043,7 +2827,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 14,
-      "phone": "6282210985228",
       "asbGroups": [
         16
       ]
@@ -3057,7 +2840,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 26,
-      "phone": "6288985790137",
       "asbGroups": [
         12
       ]
@@ -3071,7 +2853,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 45,
-      "phone": "6285211174928",
       "asbGroups": [
         8
       ]
@@ -3085,7 +2866,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 8,
-      "phone": "6282125477879",
       "asbGroups": [
         22
       ]
@@ -3099,7 +2879,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 45,
-      "phone": "6281215206793",
       "asbGroups": [
         21
       ]
@@ -3113,7 +2892,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 4",
       "meja": 3,
-      "phone": "6281211363324",
       "asbGroups": [
         6
       ]
@@ -3127,7 +2905,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 48,
-      "phone": "6289696247660",
       "asbGroups": [
         3
       ]
@@ -3141,7 +2918,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 46,
-      "phone": "6289513433697",
       "asbGroups": [
         4
       ]
@@ -3155,7 +2931,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 12,
-      "phone": "62895411140005",
       "asbGroups": [
         11
       ]
@@ -3169,7 +2944,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 31,
-      "phone": "6289601774626",
       "asbGroups": [
         12
       ]
@@ -3183,7 +2957,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 4,
-      "phone": "62895367325624",
       "asbGroups": [
         13
       ]
@@ -3197,7 +2970,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 41,
-      "phone": "6282327387855",
       "asbGroups": [
         15
       ]
@@ -3211,7 +2983,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 10,
-      "phone": "6281398104848",
       "asbGroups": [
         15
       ]
@@ -3225,7 +2996,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 39,
-      "phone": "6283176057011",
       "asbGroups": [
         20
       ]
@@ -3239,7 +3009,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 2",
       "meja": 23,
-      "phone": "6285150004783",
       "asbGroups": [
         10
       ]
@@ -3253,7 +3022,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 34,
-      "phone": "6285176754758",
       "asbGroups": [
         9
       ]
@@ -3267,7 +3035,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 41,
-      "phone": "6282181976251",
       "asbGroups": [
         16
       ]
@@ -3281,7 +3048,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 25,
-      "phone": "6281268090284",
       "asbGroups": [
         10
       ]
@@ -3295,7 +3061,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 4",
       "meja": 3,
-      "phone": "628563298137",
       "asbGroups": [
         17
       ]
@@ -3309,7 +3074,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 35,
-      "phone": "6282132693410",
       "asbGroups": [
         21
       ]
@@ -3323,7 +3087,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 2,
-      "phone": "6285368369943",
       "asbGroups": [
         2
       ]
@@ -3337,7 +3100,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 16,
-      "phone": "6282174079537",
       "asbGroups": [
         2
       ]
@@ -3351,7 +3113,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 2",
       "meja": 45,
-      "phone": "6285216387435",
       "asbGroups": [
         17
       ]
@@ -3365,7 +3126,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 28,
-      "phone": "6285802527951",
       "asbGroups": [
         1
       ]
@@ -3379,7 +3139,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 3",
       "meja": 43,
-      "phone": "6289636108710",
       "asbGroups": [
         12
       ]
@@ -3393,7 +3152,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 3,
-      "phone": "62895605740055",
       "asbGroups": [
         24
       ]
@@ -3407,7 +3165,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 34,
-      "phone": "6285926315544",
       "asbGroups": [
         18
       ]
@@ -3421,7 +3178,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 43,
-      "phone": "628811907802",
       "asbGroups": [
         25
       ]
@@ -3435,7 +3191,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 15,
-      "phone": "6285253361416",
       "asbGroups": [
         18
       ]
@@ -3449,7 +3204,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 9,
-      "phone": "6281378686999",
       "asbGroups": [
         7
       ]
@@ -3463,7 +3217,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 16,
-      "phone": "6285799483654",
       "asbGroups": [
         23
       ]
@@ -3477,7 +3230,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 24,
-      "phone": "6281324872520",
       "asbGroups": [
         4
       ]
@@ -3491,7 +3243,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 30,
-      "phone": "6289626902547",
       "asbGroups": [
         9
       ]
@@ -3505,7 +3256,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 5,
-      "phone": "6288805743363",
       "asbGroups": [
         1
       ]
@@ -3519,7 +3269,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 1,
-      "phone": null,
       "asbGroups": [
         3
       ]
@@ -3533,7 +3282,6 @@
       "bus": "Bus 8",
       "busGrha": "Bus 5",
       "meja": 29,
-      "phone": "6282280786854",
       "asbGroups": [
         1
       ]
@@ -3547,7 +3295,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 12,
-      "phone": "628886557192",
       "asbGroups": [
         17
       ]
@@ -3561,7 +3308,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 11,
-      "phone": "6281352468317",
       "asbGroups": [
         24
       ]
@@ -3575,7 +3321,6 @@
       "bus": "Bus 6",
       "busGrha": "Bus 4",
       "meja": 1,
-      "phone": "6281276008670",
       "asbGroups": [
         10
       ]
@@ -3589,7 +3334,6 @@
       "bus": "Bus 5",
       "busGrha": "Bus 3",
       "meja": 13,
-      "phone": "6281261383347",
       "asbGroups": [
         22
       ]
@@ -3603,7 +3347,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 38,
-      "phone": "6281275050698",
       "asbGroups": [
         5
       ]
@@ -3617,7 +3360,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 5,
-      "phone": "6285274166401",
       "asbGroups": [
         22
       ]
@@ -3631,7 +3373,6 @@
       "bus": "Bus 9",
       "busGrha": "Bus 5",
       "meja": 5,
-      "phone": "6283173902295",
       "asbGroups": [
         9
       ]
@@ -3645,7 +3386,6 @@
       "bus": "Bus 1",
       "busGrha": "Bus 1",
       "meja": 8,
-      "phone": "6281385616188",
       "asbGroups": [
         14
       ]
@@ -3659,7 +3399,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 32,
-      "phone": "6281993696257",
       "asbGroups": [
         2
       ]
@@ -3673,7 +3412,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 3",
       "meja": 16,
-      "phone": "6285938663997",
       "asbGroups": [
         23
       ]
@@ -3687,7 +3425,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 40,
-      "phone": "62895423019188",
       "asbGroups": [
         16
       ]
@@ -3701,7 +3438,6 @@
       "bus": "Bus 4",
       "busGrha": "Bus 2",
       "meja": 6,
-      "phone": "6282132531850",
       "asbGroups": [
         24
       ]
@@ -3715,7 +3451,6 @@
       "bus": "Bus 2",
       "busGrha": "Bus 1",
       "meja": 30,
-      "phone": "6283159730069",
       "asbGroups": [
         13
       ]
@@ -3729,7 +3464,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 23,
-      "phone": "6288271037087",
       "asbGroups": [
         13
       ]
@@ -3743,7 +3477,6 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 4,
-      "phone": "6288276255032",
       "asbGroups": [
         25
       ]
@@ -3757,7 +3490,6 @@
       "bus": "Bus 7",
       "busGrha": "Bus 4",
       "meja": 19,
-      "phone": null,
       "asbGroups": []
     }
   ],
