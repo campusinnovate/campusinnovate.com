@@ -2677,6 +2677,16 @@
       "bus": "Bus 3",
       "busGrha": "Bus 2",
       "meja": 4
+    },
+    {
+      "nama": "Chiara Chantika Chairunisa",
+      "kampus": "Universitas Indonesia",
+      "kamar": null,
+      "wisma": null,
+      "jk": "P",
+      "bus": "Bus 7",
+      "busGrha": "Bus 4",
+      "meja": 19
     }
   ],
   "buses": [
@@ -2745,8 +2755,8 @@
       "operator": "Bigbird Bravo",
       "capacity": 31,
       "passengers": 31,
-      "participants": 29,
-      "foundation": 2,
+      "participants": 30,
+      "foundation": 1,
       "crew": 0,
       "lo": null
     },
@@ -3031,8 +3041,8 @@
       "operator": "Bin Ilyas",
       "capacity": 59,
       "passengers": 59,
-      "participants": 53,
-      "foundation": 5,
+      "participants": 54,
+      "foundation": 4,
       "crew": 1,
       "lo": "Dicky"
     },
@@ -3279,13 +3289,14 @@
     },
     {
       "number": 19,
-      "participants": 5,
+      "participants": 6,
       "names": [
         "Markus Nababan",
         "Vinon Apip Pranata",
         "Suci Maharani",
         "Arya Zidan Zidnafan",
-        "Ridwan Yoga Saputra"
+        "Ridwan Yoga Saputra",
+        "Chiara Chantika Chairunisa"
       ]
     },
     {
@@ -3630,5 +3641,25 @@
       ]
     }
   ],
-  "roundTablesSourceModifiedAt": "2026-12-01T16:28:35.176Z"
+  "roundTablesSourceModifiedAt": "2026-12-02T01:20:44.371Z",
+  "allocationOverrides": [
+    {
+      "nama": "Chiara Chantika Chairunisa",
+      "reason": "Owner instruction 2 December: non-residential participant; replace one PF slot on each bus without increasing occupancy.",
+      "bus": "Bus 7",
+      "busGrha": "Bus 4",
+      "releasedFoundationSlots": [
+        {
+          "date": "2026-12-03",
+          "bus": 7,
+          "slot": "Tim PF 7"
+        },
+        {
+          "date": "2026-12-04",
+          "bus": 4,
+          "slot": "Slot Tim PF 5"
+        }
+      ]
+    }
+  ]
 }

@@ -6,7 +6,9 @@ Complete editable source: [site-source/](site-source/README.md). Page HTML: [sit
 
 The site saves incoming briefs to a private D1 table before WhatsApp. Deploy the complete Sites source, not the static export alone. The root index.html/assets/robots.txt/sitemap.xml remain synchronized exports for compatibility. Preserve the Site identity, public audience, custom domain, existing lead storage/tracking and itinerary source. Run node scripts/prepare-site.mjs after edits, validate and build, then publish through Sites.
 
-Published version 47: added all 50 round-table assignments for 267 participants from the updated Round Table List worksheet. Name lookup displays the participant's table, room, and both bus dates together, with a table selector and a native expandable directory of all table members. Existing room and bus allocations are preserved. All 25 tests, production Worker build, and mobile browser checks pass. See site-source/docs/round-table-assignments.md.
+Published version 48: added non-residential Chiara Chantika Chairunisa at round table 19, Bus 7 on 3 December and Bus 4 on 4 December, using one owner-authorized PF slot per day. Bus capacities and all previous participant allocations remain unchanged. The site now has 268 participants, 267 staying overnight in 73 rooms. M. Sulthon Syafiq Daniala Romli is verified at table 5 and lookup accepts the name with or without the period. Guide documents disable caching to avoid stale roster views. All 26 tests, production Worker build, and 320px / 390px mobile browser checks pass. See site-source/docs/chiara-sulthon-update.md. Preserve the recorded allocationOverrides until included in the source workbook.
+
+Previous version 47: added all 50 round-table assignments for 267 participants from the updated Round Table List worksheet. Name lookup displays the participant's table, room, and both bus dates together, with a table selector and a native expandable directory of all table members. Existing room and bus allocations are preserved. All 25 tests, production Worker build, and mobile browser checks pass. See site-source/docs/round-table-assignments.md.
 
 Previous version 46: the itinerary now shows both dated bus allocations from the updated Bus List KHDTK and Bus List Grha worksheets: nine units on 3 December and five Bin Ilyas units on 4 December. All 267 participant room records include both bus assignments, and a date selector keeps bus-number searches separate. Counts reconcile to 283 / 295 total seats including PF and crew. Both aliases are synchronized. All 24 tests, production Worker build, and 320px / 390px mobile browser checks pass. See site-source/docs/dated-bus-allocations.md.
 
@@ -34,4 +36,4 @@ Per-event participant counts still require confirmed data. Static system photos 
 
 Google Ads action setup/status remains as documented in site-source/README.md; the real Kirim Brief conversion label is still pending account access. Twelve lead/tracking/form tests pass. Desktop UI and language checks completed; device emulation was restricted by browser organization policy; responsive CSS was inspected.
 
-Sites source commit: 2d40068e1e24ae612a4e138286f82ed72248926d.
+Sites source commit: 03ee8487b0f4e510306ac6dfef1535f84fd8a94b.
