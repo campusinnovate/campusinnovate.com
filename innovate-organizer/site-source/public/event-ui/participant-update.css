@@ -109,3 +109,36 @@
 @media(max-width:767px){[data-event-page="guide"] .roster-stats{grid-template-columns:repeat(2,minmax(0,1fr))}[data-event-page="guide"] .roster-filters{grid-template-columns:minmax(0,1fr)}[data-event-page="guide"] .round-table-grid{grid-template-columns:minmax(0,1fr)}[data-event-page="guide"] .participant-table strong{font-size:22px}}
 
 [data-event-page="guide"] .participant-table strong .sc-interp,[data-event-page="guide"] .participant-placement strong .sc-interp{font:inherit;color:inherit;display:inline}
+
+/* Participant search is the first task, directly after the compact event intro. */
+[data-event-page="guide"] #kamar{background:linear-gradient(130deg,#fff9e7,#fff1ba);border-top:3px solid #ffc21a;border-bottom:1px solid #e9d89d;padding-top:28px;padding-bottom:26px}
+[data-event-page="guide"] #kamar>.wrap>.coord-heading{margin-bottom:16px}
+[data-event-page="guide"] #kamar .lookup-eyebrow{color:#674800;background:#ffe89c;border-color:#e9c458;font-weight:700}
+[data-event-page="guide"] #kamar h2{color:#092c59;margin:10px 0 6px}
+[data-event-page="guide"] #kamar>.wrap>.coord-heading p{color:#425776;margin:0;font-size:16px}
+[data-event-page="guide"] #kamar .roster-panel{border:1px solid #d6bd61;box-shadow:0 10px 32px #7e66151a;background:#fff}
+[data-event-page="guide"] #kamar .roster-search{border:2px solid #d9a819;background:#fffdf5;min-height:54px;box-shadow:0 0 0 3px #fff5ce}
+[data-event-page="guide"] #kamar .roster-search:focus{outline:3px solid #0b4ab8;outline-offset:2px;background:#fff}
+[data-event-page="guide"] .roster-advanced{margin-top:14px}
+[data-event-page="guide"] .roster-advanced summary{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:600;color:#0b4ab8;cursor:pointer;list-style:none}
+[data-event-page="guide"] .roster-advanced summary::-webkit-details-marker{display:none}
+[data-event-page="guide"] .roster-advanced[open] .table-chevron{transform:rotate(225deg)}
+[data-event-page="guide"] .roster-advanced-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px 0}
+[data-event-page="guide"] #kamar .roster-results{max-height:420px}
+[data-event-page="guide"] #kamar .roster-stats{margin-top:20px;margin-bottom:12px;gap:10px}
+[data-event-page="guide"] #kamar .roster-stats .card{border-color:#eadba5;background:#fffaf0}
+[data-event-page="guide"] .portal-topbar .portal-search-link{color:#ffda68!important;font-weight:700}
+@media(max-width:767px){
+ [data-event-page="guide"] .event-hero{padding-bottom:18px!important}
+ [data-event-page="guide"] .event-hero-copy{padding-top:16px!important;gap:10px!important}
+ [data-event-page="guide"] .event-hero-copy h1{font-size:22px!important;line-height:1.18!important}
+ [data-event-page="guide"] .event-hero-copy>p{display:none}
+ [data-event-page="guide"] #kamar{padding-top:18px!important;padding-bottom:20px!important}
+ [data-event-page="guide"] #kamar>.wrap>.coord-heading{margin-bottom:12px}
+ [data-event-page="guide"] #kamar h2{font-size:24px!important;margin-top:8px}
+ [data-event-page="guide"] #kamar .roster-panel{padding:14px!important}
+ [data-event-page="guide"] #kamar .roster-label{margin-bottom:8px}
+ [data-event-page="guide"] .roster-advanced-grid{gap:10px}
+ [data-event-page="guide"] .roster-advanced-grid .roster-label{font-size:13px;min-height:36px}
+ [data-event-page="guide"] .roster-advanced-grid .roster-date{font-size:13px;padding-left:9px;padding-right:27px;background-position:right 9px center}
+}
