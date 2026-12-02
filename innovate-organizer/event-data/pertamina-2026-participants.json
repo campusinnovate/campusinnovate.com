@@ -1468,7 +1468,7 @@
     {
       "nama": "Brikita Rahel Silaban",
       "kampus": "Universitas Brawijaya",
-      "kamar": "3304",
+      "kamar": "3106",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
@@ -1481,7 +1481,7 @@
     {
       "nama": "Vallerin Maleachi Sumbayak",
       "kampus": "Institut Teknologi Sumatera",
-      "kamar": "3304",
+      "kamar": "3106",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 6",
@@ -1494,7 +1494,7 @@
     {
       "nama": "Mulan Reihat En Nejad",
       "kampus": "Universitas Diponegoro",
-      "kamar": "3304",
+      "kamar": "3106",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
@@ -1507,7 +1507,7 @@
     {
       "nama": "Syifa Rajiih",
       "kampus": "Universitas Pertamina",
-      "kamar": "3302",
+      "kamar": "3108",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
@@ -1520,7 +1520,7 @@
     {
       "nama": "Zakiati Latifa",
       "kampus": "Universitas Pertamina",
-      "kamar": "3302",
+      "kamar": "3108",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
@@ -1533,7 +1533,7 @@
     {
       "nama": "Yoja Anjarwatussolekah",
       "kampus": "Universitas Wiralodra",
-      "kamar": "3302",
+      "kamar": "3108",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
@@ -7184,5 +7184,377 @@
     }
   ],
   "groupsSourceGid": "1563165160",
-  "groupsAndContactsSourceModifiedAt": "2026-12-02T05:48:09.086Z"
+  "groupsAndContactsSourceModifiedAt": "2026-12-02T05:48:09.086Z",
+  "roomPjs": {
+    "Wisma 2-2101": {
+      "name": "Nabila Dewi Puspitasari",
+      "phone": "6285251863417",
+      "sourceRow": 8
+    },
+    "Wisma 2-2102": {
+      "name": "Salsabila",
+      "phone": "6282181552522",
+      "sourceRow": 12
+    },
+    "Wisma 2-2103": {
+      "name": "Awalia Salma Farikhah",
+      "phone": "6281227199757",
+      "sourceRow": 16
+    },
+    "Wisma 2-2104": {
+      "name": "Zata Amanda Shafira",
+      "phone": "6285273151665",
+      "sourceRow": 20
+    },
+    "Wisma 2-2105": {
+      "name": "Elsya Putri Oktavianingsih",
+      "phone": "6287759271069",
+      "sourceRow": 24
+    },
+    "Wisma 2-2106": {
+      "name": "Fadiyah Azzah Maisarah Yusuf",
+      "phone": "6287825462552",
+      "sourceRow": 28
+    },
+    "Wisma 2-2107": {
+      "name": "Nasywa Dava Fajrina",
+      "phone": "6282223591250",
+      "sourceRow": 32
+    },
+    "Wisma 2-2108": {
+      "name": "Putriani Pirma A Sagala",
+      "phone": "6282335687611",
+      "sourceRow": 36
+    },
+    "Wisma 2-2109": {
+      "name": "Gabriella Ranya Cleodora",
+      "phone": "6289618506198",
+      "sourceRow": 40
+    },
+    "Wisma 2-2110": {
+      "name": "Najwa Salsa Bella",
+      "phone": "6285791361895",
+      "sourceRow": 44
+    },
+    "Wisma 2-2111": {
+      "name": "Lestin Amelia Rafiqoh",
+      "phone": "6287763399193",
+      "sourceRow": 48
+    },
+    "Wisma 2-2112": {
+      "name": "Azza Almira Lalitya",
+      "phone": "6281772392924",
+      "sourceRow": 52
+    },
+    "Wisma 2-2113": {
+      "name": "Azmi Arifatus Salma",
+      "phone": "6282143691240",
+      "sourceRow": 56
+    },
+    "Wisma 3-3313": {
+      "name": "Aulia Eva Rosanda",
+      "phone": "6282324514698",
+      "sourceRow": 60
+    },
+    "Wisma 3-3311": {
+      "name": "Audrey Rania Putri",
+      "phone": "6287781477877",
+      "sourceRow": 63
+    },
+    "Wisma 3-3309": {
+      "name": "Yunita Fatma Ayunidya",
+      "phone": "6282119535966",
+      "sourceRow": 66
+    },
+    "Wisma 3-3307": {
+      "name": "Rosya Nur Qomariyah",
+      "phone": "6281230474979",
+      "sourceRow": 69
+    },
+    "Wisma 3-3305": {
+      "name": "Nelci Lenorci Fenanlabir",
+      "phone": "6285144397241",
+      "sourceRow": 72
+    },
+    "Wisma 3-3303": {
+      "name": "Putri Nia Agustin",
+      "phone": "6285732972368",
+      "sourceRow": 75
+    },
+    "Wisma 3-3213": {
+      "name": "Adzkya Laini Putri",
+      "phone": "6283891762596",
+      "sourceRow": 78
+    },
+    "Wisma 3-3211": {
+      "name": "Nadia Azka Silmy Ahsani",
+      "phone": "6285135981246",
+      "sourceRow": 81
+    },
+    "Wisma 3-3209": {
+      "name": "Siti Nadzirah",
+      "phone": "6288271825478",
+      "sourceRow": 84
+    },
+    "Wisma 3-3207": {
+      "name": "Raden Roro Almira Mulia Savitri",
+      "phone": "62895325696546",
+      "sourceRow": 87
+    },
+    "Wisma 3-3205": {
+      "name": "Sabrina Nuraida Sasongko",
+      "phone": "6285803553871",
+      "sourceRow": 90
+    },
+    "Wisma 3-3203": {
+      "name": "Daffa Ailla Ardika",
+      "phone": "6285755679707",
+      "sourceRow": 93
+    },
+    "Wisma 3-3201": {
+      "name": "Alwiyah Mulachela",
+      "phone": "6285921177905",
+      "sourceRow": 96
+    },
+    "Wisma 3-3111": {
+      "name": "Kayla Garnetha Natania",
+      "phone": "6285895554820",
+      "sourceRow": 99
+    },
+    "Wisma 3-3109": {
+      "name": "Nayla Rizka Nurfadilla Parma",
+      "phone": "628156040112",
+      "sourceRow": 102
+    },
+    "Wisma 3-3316": {
+      "name": "Alaicha Rahmadhania Putri Wibisono",
+      "phone": "6288901899091",
+      "sourceRow": 105
+    },
+    "Wisma 3-3312": {
+      "name": "Faathimah Annaafiah",
+      "phone": "6281225373339",
+      "sourceRow": 108
+    },
+    "Wisma 3-3310": {
+      "name": "Shafa Feby Ayuningtyas",
+      "phone": "62895422191885",
+      "sourceRow": 111
+    },
+    "Wisma 3-3308": {
+      "name": "Anggita Sukma Anggun Simbolon",
+      "phone": "6285353956940",
+      "sourceRow": 114
+    },
+    "Wisma 3-3306": {
+      "name": "Rahma Rizqia",
+      "phone": "6281289865437",
+      "sourceRow": 117
+    },
+    "Wisma 3-3106": {
+      "name": "Brikita Rahel Silaban",
+      "phone": "6289668891166",
+      "sourceRow": 120
+    },
+    "Wisma 3-3108": {
+      "name": "Syifa Rajiih",
+      "phone": "6288708291991",
+      "sourceRow": 123
+    },
+    "Wisma 3-3216": {
+      "name": "Nafisha Prita Aurellya",
+      "phone": "6285869887489",
+      "sourceRow": 126
+    },
+    "Wisma 3-3212": {
+      "name": "Suci Maharani",
+      "phone": "6285216409321",
+      "sourceRow": 129
+    },
+    "Wisma 3-3210": {
+      "name": "Lusia Ira Widya",
+      "phone": "6281296780159",
+      "sourceRow": 132
+    },
+    "Wisma 3-3208": {
+      "name": "Nashriyyah Nur Imani",
+      "phone": "62895363360578",
+      "sourceRow": 135
+    },
+    "Wisma 3-3206": {
+      "name": "Tessa B.l. Manurung",
+      "phone": "6281260287938",
+      "sourceRow": 138
+    },
+    "Wisma 3-3204": {
+      "name": "Carissa Dea Lova Br. Purba",
+      "phone": "6283194764662",
+      "sourceRow": 141
+    },
+    "Wisma 3-3202": {
+      "name": "Megan Madeeha",
+      "phone": "6287762406795",
+      "sourceRow": 144
+    },
+    "Wisma 3-3116": {
+      "name": "Aniq Rahma Aisyina",
+      "phone": "6283159773254",
+      "sourceRow": 147
+    },
+    "Wisma 2-2114": {
+      "name": "Marvien Lee",
+      "phone": "6285156070331",
+      "sourceRow": 150
+    },
+    "Wisma 2-2115": {
+      "name": "Farhan Fariz Rizqullah",
+      "phone": "6281285283520",
+      "sourceRow": 155
+    },
+    "Wisma 2-2116": {
+      "name": "Igreya Hapukh Perdana Ginting",
+      "phone": "6281882842250",
+      "sourceRow": 158
+    },
+    "Wisma 2-2316": {
+      "name": "Rio Apriyansyah",
+      "phone": "6285746782156",
+      "sourceRow": 162
+    },
+    "Wisma 2-2315": {
+      "name": "Zulhafiz Al Bukhory",
+      "phone": "6281261412183",
+      "sourceRow": 166
+    },
+    "Wisma 2-2201": {
+      "name": "Arjuna Prawira Jaya Diningrat",
+      "phone": "6281336856878",
+      "sourceRow": 170
+    },
+    "Wisma 2-2202": {
+      "name": "Markus Nababan",
+      "phone": "6285262113719",
+      "sourceRow": 174
+    },
+    "Wisma 2-2207": {
+      "name": "Ramzie Dwiki Firnanda",
+      "phone": "6282331463994",
+      "sourceRow": 178
+    },
+    "Wisma 2-2208": {
+      "name": "Andika Alfiano",
+      "phone": "6289652056839",
+      "sourceRow": 182
+    },
+    "Wisma 2-2210": {
+      "name": "Boston Sagala",
+      "phone": "62895383197083",
+      "sourceRow": 186
+    },
+    "Wisma 2-2211": {
+      "name": "Mohammad Zanny",
+      "phone": "6285607053127",
+      "sourceRow": 190
+    },
+    "Wisma 2-2212": {
+      "name": "Aidil Tegar Ramadhani",
+      "phone": "6285213136785",
+      "sourceRow": 194
+    },
+    "Wisma 2-2213": {
+      "name": "Diky Indra Permana",
+      "phone": "6281615508241",
+      "sourceRow": 198
+    },
+    "Wisma 2-2214": {
+      "name": "Muhammad Dewa Sampurna Putra Siliwangi",
+      "phone": "6287787753885",
+      "sourceRow": 202
+    },
+    "Wisma 2-2215": {
+      "name": "Faiz Rahmatullah",
+      "phone": "62895337052351",
+      "sourceRow": 206
+    },
+    "Wisma 2-2216": {
+      "name": "Ardi Maulana Ahmad",
+      "phone": "6281236772098",
+      "sourceRow": 210
+    },
+    "Wisma 2-2209": {
+      "name": "Nehan Ruwayfi Mika Rahil",
+      "phone": "628811147670",
+      "sourceRow": 214
+    },
+    "Wisma 2-2301": {
+      "name": "Mohammad Khanif Nur Khannan",
+      "phone": "6287758437116",
+      "sourceRow": 218
+    },
+    "Wisma 2-2302": {
+      "name": "Fakhri Galih Syaefudin",
+      "phone": "6281916831608",
+      "sourceRow": 222
+    },
+    "Wisma 2-2303": {
+      "name": "Tepidi Tibakoto",
+      "phone": "6285211174928",
+      "sourceRow": 226
+    },
+    "Wisma 2-2304": {
+      "name": "Raihan Al Farizi",
+      "phone": "6289696247660",
+      "sourceRow": 230
+    },
+    "Wisma 2-2305": {
+      "name": "Sulthan Rafi Albasith",
+      "phone": "62895367325624",
+      "sourceRow": 234
+    },
+    "Wisma 2-2306": {
+      "name": "Ahdan Rozakun Nawafi",
+      "phone": "6285150004783",
+      "sourceRow": 238
+    },
+    "Wisma 2-2307": {
+      "name": "Mochamad Adi Krisnawan",
+      "phone": "628563298137",
+      "sourceRow": 242
+    },
+    "Wisma 2-2308": {
+      "name": "Absalom Sergio Aquero Rombon",
+      "phone": "6285216387435",
+      "sourceRow": 246
+    },
+    "Wisma 2-2309": {
+      "name": "Abdan Habib Bait Mahbubi",
+      "phone": "6285926315544",
+      "sourceRow": 250
+    },
+    "Wisma 2-2310": {
+      "name": "Hazel Tsaqif Arrizqy",
+      "phone": "6285799483654",
+      "sourceRow": 254
+    },
+    "Wisma 2-2312": {
+      "name": "M. Sulthon Syafiq Daniala Romli",
+      "phone": "6288805743363",
+      "sourceRow": 257
+    },
+    "Wisma 2-2203": {
+      "name": "Akhdan Novrizal Tumanggor",
+      "phone": "6282280786854",
+      "sourceRow": 260
+    },
+    "Wisma 2-2205": {
+      "name": "Bimasakti Nayottama",
+      "phone": "6281385616188",
+      "sourceRow": 268
+    }
+  },
+  "roomPjsSource": {
+    "sheet": "Rooming List",
+    "rule": "Nama penghuni pertama dengan nomor HP tersedia dalam setiap blok wisma/kamar, mengikuti urutan baris sumber.",
+    "modifiedAt": "2026-12-02T07:31:52.956Z"
+  }
 }

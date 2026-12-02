@@ -1,0 +1,9 @@
+# PJ kamar
+
+Sumber: Rooming List pada workbook Plot Kamar & Bus Beasiswa Pertamina 2026, revisi 2 Desember 2026 pukul 14.31 WIB.
+
+PJ diambil dari nama pertama dengan nomor HP tersedia dalam setiap blok wisma/kamar. Jika baris pertama kosong, pilih penghuni berikutnya yang memiliki nomor; nama dan nomor wajib berasal dari baris yang sama. Ada 73 kamar peserta dengan kontak PJ lengkap. Kamar 2115 menggunakan Farhan Fariz Rizqullah, baris 155, karena nomor Hardian Akhsan Irawan pada baris pertama kosong.
+
+Dua blok kamar di sumber terbaru dikoreksi agar data kamar dan PJ sejalan: Brikita/Vallerin/Mulan dari 3304 ke 3106; Syifa/Zakiati/Yoja dari 3302 ke 3108, Wisma 3. Enam pembaruan ini tidak mengubah bus, meja, atau kelompok.
+
+Semua penghuni satu kamar menampilkan kontak PJ yang sama, pada hasil pencarian inline maupun pop-up. Peserta tanpa menginap tidak menampilkan PJ. Desain halaman tetap. Percobaan portal/checklist sebelumnya tidak disertakan.

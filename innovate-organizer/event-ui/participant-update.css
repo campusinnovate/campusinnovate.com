@@ -172,3 +172,12 @@
 [data-event-page="guide"] .asb-members small{font-size:13px;color:#536783;line-height:1.6}
 [data-event-page="guide"] .asb-missing{font-size:14px;color:#536783}
 @media(max-width:767px){[data-event-page="guide"] .asb-group-grid{grid-template-columns:minmax(0,1fr);gap:12px}[data-event-page="guide"] .asb-group-card summary{padding:16px;font-size:18px}[data-event-page="guide"] .asb-group-body{padding:14px}[data-event-page="guide"] .asb-member-count{font-size:13px}}
+
+/* Room contact: first resident in Rooming List, shared by all roommates. */
+.participant-room-pj{margin:12px 0 14px;padding:12px 14px;background:#f0f5ff;border:1px solid #d6e2f5;border-left:3px solid #ffc21a;border-radius:12px;line-height:1.5}
+.participant-room-pj .room-pj-label{display:block;font-size:12px;font-weight:600;color:#63728c;margin-bottom:4px}
+.participant-room-pj>strong{display:block;font-size:14px;font-weight:700;color:#123b74;overflow-wrap:anywhere}
+.participant-room-pj>a{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;min-height:40px;margin-top:4px;font-size:13px;text-decoration:none;color:#155a45}
+.participant-room-pj>a b{font-weight:700}.participant-room-pj>a:focus-visible{outline:3px solid #0b4ab8;outline-offset:3px;border-radius:4px}
+.participant-room-pj .room-pj-missing{display:block;margin-top:7px;font-size:12px;color:#687891}
+@media(max-width:640px){.participant-room-pj{padding:10px 12px;margin:10px 0 12px}.participant-room-pj>strong{font-size:13px}.participant-room-pj>a{font-size:13px;min-height:40px}.participant-room-pj .room-pj-label{font-size:11px}}

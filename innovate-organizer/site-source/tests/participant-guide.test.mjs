@@ -85,12 +85,26 @@ test('ASB groups preserve sheet membership, leader contacts and exact numeric fi
  c.setState({q:'Chiara',groupQ:''});v=c.renderVals();assert.equal(v.rooms[0].noGroup,true);assert.equal(v.rooms[0].meja,19);assert.equal(v.rooms[0].bus,'Bus 7');assert.equal(v.rooms[0].noRoom,true);
  const volunteer=d.asbGroups.filter(g=>g.members.some(m=>m.nama==='Ardi Maulana Ahmad'&&m.peran==='Volunteer'));assert.deepEqual(volunteer.map(g=>g.number),[13,14]);
 });
-test('only leader contacts remain and participant results include the leader without navigation',()=>{
+test('group contacts remain limited to leaders and results include them without navigation',()=>{
  const d=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
  assert.ok(d.rooms.every(r=>!Object.hasOwn(r,'phone')));assert.equal(d.asbGroups.filter(g=>g.leader.phone).length,24);assert.ok(d.asbGroups.flatMap(g=>g.members).every(m=>!Object.hasOwn(m,'phone')));
  c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];assert.equal(r.groupContacts.length,1);let g=r.groupContacts[0];assert.equal(g.number,17);assert.equal(g.leader.nama,'Mochamad Adi Krisnawan');assert.equal(g.phoneHref,'https://wa.me/628563298137');assert.equal(g.members.length,20);assert.equal(Object.hasOwn(r,'phone'),false);
  c.setState({q:'Ahmad Irsyaduddin Brillianto'});g=c.renderVals().rooms[0].groupContacts[0];assert.equal(g.number,18);assert.equal(g.noPhone,true);assert.equal(g.phoneHref,'');
  assert.doesNotMatch(html,/Kontak peserta|participant-contact|\br\.phone|openGroup\(/);assert.match(html,/Kelompok Aksi Sobat Bumi/);assert.match(html,/Lihat detail kelompok/);
+});
+test('room PJ uses the first resident with a phone and stays identical for roommates',()=>{
+ const d=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
+ assert.equal(Object.keys(d.roomPjs).length,73);assert.equal(Object.values(d.roomPjs).filter(p=>p.phone).length,73);
+ for(const [key,pj] of Object.entries(d.roomPjs)){
+  const residents=d.rooms.filter(r=>r.wisma+'-'+r.kamar===key);assert.ok(residents.length);assert.equal(pj.name,residents[key==='Wisma 2-2115'?1:0].nama);
+  assert.ok(Number.isInteger(pj.sourceRow));assert.ok(pj.phone===null||/^628\d{8,12}$/.test(pj.phone));
+ }
+ c.setState({q:'2101'});const rows=c.renderVals().rooms;assert.equal(rows.length,4);
+ for(const r of rows){assert.equal(r.hasPj,true);assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.pjPhoneDisplay,'085251863417');assert.equal(r.pjPhoneHref,'https://wa.me/6285251863417');}
+ c.setState({q:'2115'});for(const r of c.renderVals().rooms){assert.equal(r.pjName,'Farhan Fariz Rizqullah');assert.equal(r.hasPjPhone,true);assert.equal(r.noPjPhone,false);assert.equal(r.pjPhoneHref,'https://wa.me/6281285283520');}
+ c.setState({q:'Brikita Rahel Silaban'});assert.equal(c.renderVals().rooms[0].kamar,'3106');assert.equal(c.renderVals().rooms[0].pjName,'Brikita Rahel Silaban');
+ c.setState({q:'Chiara'});assert.equal(c.renderVals().rooms[0].hasPj,false);
+ assert.equal((html.match(/class="participant-room-pj"/g)||[]).length,2);
 });
 test('arrival dialog opens with focus, closes cleanly and keeps the inline lookup',()=>{
  let focused=0,opened=0,closed=0,prevented=false;const dialog={open:false,showModal(){this.open=true;opened++;},close(){this.open=false;closed++;}};const input={focus(){focused++;}};const memberDetails={open:true};
