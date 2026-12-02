@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "sourceSpreadsheetId": "1Y0U8gib8iCzQGJQQn-tBw0Ze-Tx56Pq3",
   "sourceSheets": {
     "rooms": "Rooming List",
@@ -1507,7 +1507,7 @@
     {
       "nama": "Syifa Rajiih",
       "kampus": "Universitas Pertamina",
-      "kamar": "3108",
+      "kamar": "3301",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
@@ -1520,7 +1520,7 @@
     {
       "nama": "Zakiati Latifa",
       "kampus": "Universitas Pertamina",
-      "kamar": "3108",
+      "kamar": "3301",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
@@ -1533,7 +1533,7 @@
     {
       "nama": "Yoja Anjarwatussolekah",
       "kampus": "Universitas Wiralodra",
-      "kamar": "3108",
+      "kamar": "3301",
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
@@ -3272,6 +3272,17 @@
       "asbGroups": [
         3
       ]
+    },
+    {
+      "nama": "Abdul Raziq",
+      "kampus": "",
+      "kamar": "2312",
+      "wisma": "Wisma 2",
+      "jk": "L",
+      "bus": null,
+      "busGrha": null,
+      "meja": null,
+      "asbGroups": []
     },
     {
       "nama": "Akhdan Novrizal Tumanggor",
@@ -7356,11 +7367,6 @@
       "phone": "6289668891166",
       "sourceRow": 120
     },
-    "Wisma 3-3108": {
-      "name": "Syifa Rajiih",
-      "phone": "6288708291991",
-      "sourceRow": 123
-    },
     "Wisma 3-3216": {
       "name": "Nafisha Prita Aurellya",
       "phone": "6285869887489",
@@ -7550,11 +7556,39 @@
       "name": "Bimasakti Nayottama",
       "phone": "6281385616188",
       "sourceRow": 268
+    },
+    "Wisma 3-3301": {
+      "name": "Syifa Rajiih",
+      "phone": "6288708291991",
+      "sourceRow": 123
     }
   },
   "roomPjsSource": {
     "sheet": "Rooming List",
     "rule": "Nama penghuni pertama dengan nomor HP tersedia dalam setiap blok wisma/kamar, mengikuti urutan baris sumber.",
     "modifiedAt": "2026-12-02T07:31:52.956Z"
-  }
+  },
+  "roomCorrections": [
+    {
+      "source": "Screenshot and user instructions, 2 December 2026",
+      "rooms": {
+        "3106": [
+          "Brikita Rahel Silaban",
+          "Vallerin Maleachi Sumbayak",
+          "Mulan Reihat En Nejad"
+        ],
+        "3301": [
+          "Syifa Rajiih",
+          "Zakiati Latifa",
+          "Yoja Anjarwatussolekah"
+        ],
+        "2312": [
+          "M. Sulthon Syafiq Daniala Romli",
+          "Resal Abdi Alhaqi",
+          "Abdul Raziq"
+        ]
+      },
+      "note": "Abdul Raziq added for room only; bus, campus, and ASB group not specified."
+    }
+  ]
 }

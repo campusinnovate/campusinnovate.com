@@ -6,7 +6,9 @@ Complete editable source: [site-source/](site-source/README.md). Page HTML: [sit
 
 The site saves incoming briefs to a private D1 table before WhatsApp. Deploy the complete Sites source, not the static export alone. The root index.html/assets/robots.txt/sitemap.xml remain synchronized exports for compatibility. Preserve the Site identity, public audience, custom domain, existing lead storage/tracking and itinerary source. Run node scripts/prepare-site.mjs after edits, validate and build, then publish through Sites.
 
-Published version 54: removed round-table cards, directory, totals, links, and filtering from the itinerary and arrival lookup. Room PJ contacts, roommates, dated buses, and ASB group information remain available. Verified with 11 participant-guide tests, production build, and live lookup. Sites source commit: a38df08c33bc0612276ac3fc07c59c8a221cbb6b.
+Published version 55: confirmed Brikita/Vallerin/Mulan in room 3106 and corrected Syifa/Zakiati/Yoja from 3108 to 3301, Wisma 3, using the user-provided screenshot. Added Abdul Raziq to room 2312, Wisma 2, with Sulthon and Resal. PJ keys and roommate lists are synchronized. Abdul has no inferred bus or ASB allocation. Round-table information stays removed. Verified with 12 participant-guide tests, production build, and live lookup. Sites source commit: efa55d781a0f77a5003cef7d66db3f15cf88845c.
+
+Previous version 54: removed round-table cards, directory, totals, links, and filtering from the itinerary and arrival lookup. Room PJ contacts, roommates, dated buses, and ASB group information remain available. Verified with 11 participant-guide tests, production build, and live lookup. Sites source commit: a38df08c33bc0612276ac3fc07c59c8a221cbb6b.
 
 Previous version 53: added the complete occupant list and headcount beneath each room PJ in inline and popup participant lookup. Residents are matched by room and wisma, and non-residential participants have no room list. Verified with 11 participant-guide tests, a production build, and live participant search. Sites source commit: 62b3ab305538d1760b686fe99b47f24e1f83ad11.
 

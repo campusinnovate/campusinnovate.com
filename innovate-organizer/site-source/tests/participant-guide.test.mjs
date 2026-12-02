@@ -11,14 +11,14 @@ test('both participant guide addresses serve a native document with working asse
 });
 test('confirmed participant lookup matches names, campus, rooms and buses with direct group leader details',()=>{
  const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));
- const c=logic();assert.equal(c.renderVals().rooms.length,268);assert.equal(c.renderVals().empty,false);
+ const c=logic();assert.equal(c.renderVals().rooms.length,269);assert.equal(c.renderVals().empty,false);
  c.renderVals().setQ({target:{value:'  NABILA DEWI PUSPITASARI  '}});let found=c.renderVals().rooms;assert.equal(found.length,1);assert.equal(found[0].kamar,'2101');assert.equal(found[0].wisma,'Wisma 2');
  c.setState({q:'Bus 9'});found=c.renderVals().rooms;assert.equal(found.length,34);assert.ok(found.every(r=>r.armada==='Bus tambahan · 35 kursi'));
  c.setState({q:'2101'});assert.equal(c.renderVals().rooms.length,4);
  c.setState({q:'tidak-ada'});assert.equal(c.renderVals().empty,true);
  assert.equal(data.buses.length,9);assert.equal(data.buses.reduce((n,b)=>n+b.capacity,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.passengers,0),283);assert.equal(data.buses.reduce((n,b)=>n+b.participants,0),268);
  assert.ok(data.buses.every(b=>b.passengers<=b.capacity));assert.equal(data.buses[8].capacity,35);assert.equal(data.buses[8].operator,'Bus tambahan');
- assert.equal(new Set(data.rooms.map(r=>r.nama.toLowerCase())).size,268);assert.equal(new Set(data.rooms.filter(r=>r.kamar).map(r=>r.kamar)).size,73);
+ assert.equal(new Set(data.rooms.map(r=>r.nama.toLowerCase())).size,269);assert.equal(new Set(data.rooms.filter(r=>r.kamar).map(r=>r.kamar)).size,73);
  assert.ok(data.rooms.every(r=>Object.keys(r).every(k=>['nama','kampus','kamar','wisma','jk','bus','busGrha','meja','asbGroups'].includes(k))));
  assert.equal(data.day2[0].time,'04.45');assert.equal(data.day2[1].time,'05.00–06.30');assert.equal(data.day2.at(-1).time,'20.30–20.45');
  assert.match(html,/Smart casual dan jas almamater kampus/);assert.match(html,/Casual nyaman/i);assert.match(html,/Kaos kegiatan, celana nyaman, sepatu tertutup/);
@@ -34,7 +34,7 @@ test('five confirmed contacts follow the PDF bus assignments and the user-confir
 test('both dated bus allocations stay visible and date filtering does not mix manifests',()=>{
  const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
  assert.equal(data.busesGrha.length,5);assert.equal(data.busesGrha.reduce((n,b)=>n+b.passengers,0),295);assert.equal(data.busesGrha.reduce((n,b)=>n+b.participants,0),268);assert.equal(data.busesGrha.reduce((n,b)=>n+b.foundation,0),22);assert.equal(data.busesGrha.reduce((n,b)=>n+b.crew,0),5);assert.ok(data.busesGrha.every(b=>b.capacity===59&&b.passengers<=b.capacity));
- assert.deepEqual(data.transportDays.map(d=>d.date),['2026-12-03','2026-12-04']);assert.ok(data.rooms.every(r=>/^Bus [1-9]$/.test(r.bus)&&/^Bus [1-5]$/.test(r.busGrha)));
+ assert.deepEqual(data.transportDays.map(d=>d.date),['2026-12-03','2026-12-04']);assert.ok(data.rooms.every(r=>r.nama==='Abdul Raziq' ? r.bus===null&&r.busGrha===null : /^Bus [1-9]$/.test(r.bus)&&/^Bus [1-5]$/.test(r.busGrha)));
  c.setState({q:'Nabila Dewi Puspitasari'});let v=c.renderVals();assert.equal(v.rooms[0].bus,'Bus 6');assert.equal(v.rooms[0].busGrha,'Bus 4');
  c.setState({q:'Bus 9'});v=c.renderVals();v.setBusDate({target:{value:'2026-12-04'}});assert.equal(c.renderVals().rooms.length,0);assert.equal(c.renderVals().empty,true);
  c.renderVals().setBusDate({target:{value:'2026-12-03'}});assert.equal(c.renderVals().rooms.length,34);
@@ -44,7 +44,7 @@ test('both dated bus allocations stay visible and date filtering does not mix ma
 });
 
 test('round-table presentation and filters are removed while participant lookup stays complete',()=>{
- const c=logic();assert.equal(c.renderVals().rooms.length,268);
+ const c=logic();assert.equal(c.renderVals().rooms.length,269);
  assert.doesNotMatch(html, /id="round-table"|id="round-table-filter"|class="participant-table"|href="#round-table"|Round table|round table|Pembagian meja|r\.meja|setTable/);
  c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];
  assert.equal(r.kamar,'2101');assert.equal(r.roommateCount,4);assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.bus,'Bus 6');assert.equal(r.groupContacts[0].number,17);
@@ -56,7 +56,7 @@ test('non-residential Chiara uses released PF slots and Sulthon lookup tolerates
  const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
  c.renderVals().setQ({target:{value:'Chiara Chantika Chairunisa'}});let rows=c.renderVals().rooms;assert.equal(rows.length,1);let r=rows[0];
  assert.equal(r.meja,19);assert.equal(r.kampus,'Universitas Indonesia');assert.equal(r.jk,'P');assert.equal(r.kamar,null);assert.equal(r.wisma,null);assert.equal(r.hasRoom,false);assert.equal(r.noRoom,true);assert.equal(r.bus,'Bus 7');assert.equal(r.busGrha,'Bus 4');
- assert.equal(data.rooms.filter(r=>r.kamar).length,267);assert.equal(data.rooms.filter(r=>!r.kamar).length,1);
+ assert.equal(data.rooms.filter(r=>r.kamar).length,268);assert.equal(data.rooms.filter(r=>!r.kamar).length,1);
  for(const [buses,key]of [[data.buses,'bus'],[data.busesGrha,'busGrha']]){
   assert.equal(buses.reduce((n,b)=>n+b.participants,0),268);
   for(const b of buses){assert.equal(b.participants,data.rooms.filter(r=>r[key]==='Bus '+b.number).length);assert.equal(b.passengers,b.participants+b.foundation+b.crew);assert.ok(b.passengers<=b.capacity);}
@@ -105,7 +105,7 @@ test('lookup includes all roommates without changing bus, table, or non-resident
  assert.equal(r.roommateCount,4);assert.deepEqual(Array.from(r.roommates,m=>m.nama),['Nabila Dewi Puspitasari','Najwa Putri Indira Kusuma','Diva Nisa Nuruzulfah','Witri Suharyatin']);
  assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.bus,'Bus 6');assert.equal(r.meja,27);
  c.setState({q:'2115'});for(const resident of c.renderVals().rooms){assert.equal(resident.roommateCount,4);assert.equal(resident.pjName,'Farhan Fariz Rizqullah');}
- c.setState({q:'Sulthon'});r=c.renderVals().rooms[0];assert.equal(r.roommateCount,2);assert.ok(r.roommates.some(m=>m.nama==='Resal Abdi Alhaqi'));
+ c.setState({q:'Sulthon'});r=c.renderVals().rooms[0];assert.equal(r.roommateCount,3);assert.ok(r.roommates.some(m=>m.nama==='Resal Abdi Alhaqi'));
  c.setState({q:'2203'});for(const resident of c.renderVals().rooms)assert.equal(resident.roommateCount,8);
  c.setState({q:'Chiara'});r=c.renderVals().rooms[0];assert.equal(r.roommateCount,0);assert.equal(r.roommates.length,0);assert.equal(r.noRoom,true);
  assert.equal((html.match(/class="participant-roommates"/g)||[]).length,2);
@@ -117,4 +117,15 @@ test('arrival dialog opens with focus, closes cleanly and keeps the inline looku
  c.renderVals().closeSearch();assert.equal(dialog.open,false);assert.equal(closed,1);c.renderVals().openSearch({preventDefault(){prevented=true;}});assert.equal(prevented,true);assert.equal(dialog.open,true);
  c.setState({busDate:'2026-12-03'});c.renderVals().setModalQ({target:{value:'Nabila'}});assert.equal(memberDetails.open,false);assert.equal(c.state.busDate,'all');assert.equal(c.renderVals().modalResults,true);assert.equal(c.renderVals().modalHint,false);c.renderVals().searchKeyDown({key:'Escape',preventDefault(){}});assert.equal(dialog.open,false);
  assert.equal((html.match(/id="participant-search"/g)||[]).length,1);assert.equal((html.match(/id="participant-modal-search"/g)||[]).length,1);assert.match(html,/<dialog id="participant-search-dialog"/);assert.match(html,/aria-labelledby="participant-modal-title"/);assert.match(html,/aria-label="Tutup pencarian"/);assert.ok(html.indexOf('id="kamar"')<html.indexOf('id="rundown"'));
+});
+
+test('confirmed screenshot rooms and new Abdul Raziq stay consistent across lookup and room PJ',()=>{
+ const d=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
+ const expected=[['3106','Brikita Rahel Silaban',['Brikita Rahel Silaban','Vallerin Maleachi Sumbayak','Mulan Reihat En Nejad']],['3301','Syifa Rajiih',['Syifa Rajiih','Zakiati Latifa','Yoja Anjarwatussolekah']],['2312','M. Sulthon Syafiq Daniala Romli',['M. Sulthon Syafiq Daniala Romli','Resal Abdi Alhaqi','Abdul Raziq']]];
+ for(const [room,pj,names] of expected){
+  for(const name of names){c.setState({q:name});const r=c.renderVals().rooms.find(r=>r.nama===name);assert.ok(r);assert.equal(r.kamar,room);assert.equal(r.wisma,room==='2312'?'Wisma 2':'Wisma 3');assert.equal(r.pjName,pj);assert.equal(r.roommateCount,3);assert.deepEqual(Array.from(r.roommates,m=>m.nama),names);const stored=d.rooms.find(r=>r.nama===name);assert.equal(stored.kamar,room);}
+ }
+ c.setState({q:'3108'});assert.equal(c.renderVals().rooms.length,0);assert.equal(d.roomPjs['Wisma 3-3108'],undefined);
+ c.setState({q:'Abdul Raziq'});const r=c.renderVals().rooms[0];assert.equal(r.hasBus,false);assert.equal(r.bus,null);assert.equal(r.busGrha,null);assert.equal(r.noGroup,true);assert.equal(r.hasPjPhone,true);
+ assert.equal(d.rooms.length,269);assert.equal(new Set(d.rooms.filter(r=>r.kamar).map(r=>r.wisma+'-'+r.kamar)).size,73);
 });
