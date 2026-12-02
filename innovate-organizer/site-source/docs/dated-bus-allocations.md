@@ -1,3 +1,33 @@
+## Current allocation · 2 December 2026, owner instruction
+
+This supersedes the earlier individual placements below. The latest workbook (modified 2026-12-02T11:11:52.275Z) was downloaded read-only and its Group List names/order matched the existing 25 teams. Abdul Raziq was added to Tim 1, alongside his roommate Sulthon. There are 269 itinerary travellers; the Group List has 494 membership rows after this addition, including people outside these bus manifests. No additional group-directory-only person is implicitly assigned a bus.
+
+All members of each ASB team who appear in the itinerary travel together in both dated manifests; no team is split. Tim 13 and 14 share a bus so Ardi Maulana Ahmad, listed in both teams in the source, occupies only one seat. Chiara remains ungrouped and non-residential, now Bus 4 on both dates.
+
+The existing 9 / 5 buses and operator capacities are preserved. Six crew slots on 3 December and five on 4 December are preserved. To include Abdul without exceeding capacity, the owner-authorized reduction of PF slots is applied: 8 PF seats on 3 December and 21 on 4 December. PF seats are redistributed into the remaining seats of the grouped buses. LO assignments stay attached to bus numbers. These are PF/crew seat reservations, not new named staff assignments.
+
+Seat allocation starts with reserved crew seats, then consecutive team blocks, then PF reservations. A seat number denotes this event allocation; the site does not claim the vehicle has a matching manufacturer seat sticker. Search results and expandable bus manifests use the same seat data. Room placements, PJs and phone privacy remain unchanged.
+
+| Date | Bus | Teams | Participants | PF | Crew | Capacity |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| 3 Dec | 1 | 2, 3, 6 | 30 | 0 | 1 | 31 |
+| 3 Dec | 2 | 1, 4 | 26 | 3 | 2 | 31 |
+| 3 Dec | 3 | 5, 7, 8 | 30 | 0 | 1 | 31 |
+| 3 Dec | 4 | 9, 10 | 25 | 5 | 1 | 31 |
+| 3 Dec | 5 | 11, 12, 22 | 30 | 0 | 1 | 31 |
+| 3 Dec | 6 | 13, 14, 19 | 31 | 0 | 0 | 31 |
+| 3 Dec | 7 | 17, 18, 23 | 31 | 0 | 0 | 31 |
+| 3 Dec | 8 | 20, 21, 24 | 31 | 0 | 0 | 31 |
+| 3 Dec | 9 | 15, 16, 25 | 35 | 0 | 0 | 35 |
+| 4 Dec | 1 | 1, 2, 3, 4, 5 | 55 | 3 | 1 | 59 |
+| 4 Dec | 2 | 6, 7, 8, 9, 10 | 55 | 3 | 1 | 59 |
+| 4 Dec | 3 | 11, 12, 13, 14, 15 | 53 | 5 | 1 | 59 |
+| 4 Dec | 4 | 16, 17, 18, 19, 20 | 54 | 4 | 1 | 59 |
+| 4 Dec | 5 | 21, 22, 23, 24, 25 | 52 | 6 | 1 | 59 |
+
+Validation: 13 participant-guide tests cover complete and unique traveller/seat coverage, every team on one bus, preserved room/PJ data, date-specific lookup, source/template consistency, and capacity reconciliation.
+
+## Historical allocation before regrouping
 # Separate participant bus allocations, 3 and 4 December
 
 The owner requested both lists in the itinerary: nine units on 3 December to KHDTK and five units on 4 December to Grha Pertamina. The updated Office workbook at Drive ID 1Y0U8gib8iCzQGJQQn-tBw0Ze-Tx56Pq3 (modified 2026-12-01T14:41:26.162Z) now has `Bus List KHDTK` and `Bus List Grha`. Those explicit destination tabs resolve the reference to five units; no 5 December event is added.

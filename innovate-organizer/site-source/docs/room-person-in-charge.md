@@ -18,4 +18,4 @@ Informasi meja, direktori round table, jumlah meja, tautan, dan filter meja diha
 
 ## Konfirmasi kamar 2 Desember 2026
 
-Gambar terbaru mengonfirmasi Brikita/Vallerin/Mulan di 3106 dan Syifa/Zakiati/Yoja di 3301, Wisma 3. Nomor 3108 sebelumnya diperbaiki ke 3301, termasuk kunci PJ. Abdul Raziq ditambahkan ke kamar 2312, Wisma 2, bersama M. Sulthon Syafiq Daniala Romli dan Resal Abdi Alhaqi. PJ kamar 2312 tetap Sulthon. Alokasi bus, kampus, dan kelompok Abdul belum diberikan; tidak diisi dengan perkiraan.
+Gambar terbaru mengonfirmasi Brikita/Vallerin/Mulan di 3106 dan Syifa/Zakiati/Yoja di 3301, Wisma 3. Nomor 3108 sebelumnya diperbaiki ke 3301, termasuk kunci PJ. Abdul Raziq ditambahkan ke kamar 2312, Wisma 2, bersama M. Sulthon Syafiq Daniala Romli dan Resal Abdi Alhaqi. PJ kamar 2312 tetap Sulthon. Pembaruan berikutnya atas instruksi pemilik menempatkan Abdul di Tim 1 dan menetapkan Bus 2 / kursi 14 (3 Desember) serta Bus 1 / kursi 13 (4 Desember), sesuai manifest per kelompok. Kampus Abdul belum diberikan.

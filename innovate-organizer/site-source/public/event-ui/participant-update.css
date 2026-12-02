@@ -190,3 +190,14 @@
 .participant-roommates li{padding-left:2px;font-size:14px;line-height:1.6;color:#405677;overflow-wrap:anywhere}
 .participant-roommates li::marker{color:#7391b5}
 @media(max-width:640px){.participant-roommates h4,.participant-roommates li{font-size:13px}.participant-roommates ul{gap:5px}}
+
+/* Bus seating remains grouped and available inline on small screens. */
+.bus-team-summary{font-size:14px!important;line-height:1.6!important;font-weight:600;color:#0b4ab8;overflow-wrap:anywhere}
+.bus-manifest{margin-top:12px;border-top:1px solid #dfe6f3;padding-top:10px;min-width:0}
+.bus-manifest>summary{cursor:pointer;font-size:14px;font-weight:600;color:#0b4ab8;padding:8px 0;min-height:24px}
+.bus-team-block{margin:12px 0 16px;min-width:0}.bus-team-block h4{margin:0;font-size:15px;line-height:1.5;color:#123b74}.bus-team-block>p{font-size:13px!important;margin:4px 0 8px!important;color:#63728c}
+.bus-team-block ol{list-style:none;margin:0;padding:0;display:grid;gap:7px}.bus-team-block li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.bus-seat-number{display:inline-flex;align-items:center;justify-content:center;min-height:26px;background:#edf3ff;border-radius:7px;color:#0b4ab8;font-weight:700;font-size:13px}.bus-staff-seats{border-top:1px solid #dfe6f3;padding-top:10px;font-size:13px!important;color:#63728c}
+.transport-day-heading p{font-size:14px;line-height:1.6;color:#536783;margin:6px 0 0}
+
+[data-event-page="guide"] .bus-grid{align-items:start}
