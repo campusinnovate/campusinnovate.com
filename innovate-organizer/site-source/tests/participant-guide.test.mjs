@@ -43,19 +43,13 @@ test('both dated bus allocations stay visible and date filtering does not mix ma
  assert.match(html,/id="bus-3des"/);assert.match(html,/id="bus-4des"/);assert.match(html,/3 Des · KHDTK/);assert.match(html,/4 Des · Grha/);
 });
 
-test('round-table assignments cover every participant once and combine safely with lookup filters',()=>{
- const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
- assert.equal(data.sourceSheets.roundTables,'Round Table List');assert.equal(data.roundTables.length,50);
- assert.equal(data.roundTables.reduce((n,t)=>n+t.participants,0),268);
- const names=data.roundTables.flatMap(t=>t.names);assert.equal(names.length,new Set(names).size);
- for(const t of data.roundTables){assert.equal(t.names.length,t.participants);assert.equal(t.participants,(t.number<=17||t.number===19)?6:5);for(const name of t.names)assert.equal(data.rooms.find(r=>r.nama===name).meja,t.number);assert.ok(html.includes('id="meja-'+t.number+'"'));}
- assert.equal(c.renderVals().rooms.length,268);
- c.renderVals().setTable({target:{value:'1'}});assert.equal(c.renderVals().rooms.length,6);assert.ok(c.renderVals().rooms.every(r=>r.meja===1));
- c.setState({table:'27',q:'Nabila Dewi Puspitasari'});let v=c.renderVals();assert.equal(v.rooms.length,1);assert.equal(v.rooms[0].meja,27);assert.equal(v.rooms[0].bus,'Bus 6');assert.equal(v.rooms[0].busGrha,'Bus 4');
- c.renderVals().setTable({target:{value:'1'}});assert.equal(c.renderVals().rooms.length,0);assert.equal(c.renderVals().empty,true);
- c.setState({table:'all',q:'Bus 4',busDate:'2026-12-04'});assert.equal(c.renderVals().rooms.length,54);
- c.setState({table:'50',q:''});assert.equal(c.renderVals().rooms.length,5);assert.ok(c.renderVals().rooms.every(r=>r.meja===50));
- assert.match(html,/id="round-table"/);assert.match(html,/Round table<\/span><strong>Meja {{ r.meja }}/);
+test('round-table presentation and filters are removed while participant lookup stays complete',()=>{
+ const c=logic();assert.equal(c.renderVals().rooms.length,268);
+ assert.doesNotMatch(html, /id="round-table"|id="round-table-filter"|class="participant-table"|href="#round-table"|Round table|round table|Pembagian meja|r\.meja|setTable/);
+ c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];
+ assert.equal(r.kamar,'2101');assert.equal(r.roommateCount,4);assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.bus,'Bus 6');assert.equal(r.groupContacts[0].number,17);
+ c.setState({q:'Bus 4',busDate:'2026-12-04'});assert.equal(c.renderVals().rooms.length,54);
+ assert.match(html,/Filter tanggal bus/);assert.match(html,/Lihat nomor kamar, bus, dan ketua kelompok/);
 });
 
 test('non-residential Chiara uses released PF slots and Sulthon lookup tolerates punctuation',()=>{
@@ -121,6 +115,6 @@ test('arrival dialog opens with focus, closes cleanly and keeps the inline looku
  const c=logic({requestAnimationFrame:fn=>fn(),document:{getElementById:id=>id==='participant-search-dialog'?dialog:id==='participant-modal-search'?input:null,querySelectorAll:()=>[memberDetails]}});
  assert.equal(c.renderVals().modalHint,true);assert.equal(c.renderVals().modalResults,false);c.componentDidMount();assert.equal(dialog.open,true);assert.equal(opened,1);assert.equal(focused,1);
  c.renderVals().closeSearch();assert.equal(dialog.open,false);assert.equal(closed,1);c.renderVals().openSearch({preventDefault(){prevented=true;}});assert.equal(prevented,true);assert.equal(dialog.open,true);
- c.setState({table:'1',busDate:'2026-12-03'});c.renderVals().setModalQ({target:{value:'Nabila'}});assert.equal(memberDetails.open,false);assert.equal(c.state.table,'all');assert.equal(c.state.busDate,'all');assert.equal(c.renderVals().modalResults,true);assert.equal(c.renderVals().modalHint,false);c.renderVals().searchKeyDown({key:'Escape',preventDefault(){}});assert.equal(dialog.open,false);
+ c.setState({busDate:'2026-12-03'});c.renderVals().setModalQ({target:{value:'Nabila'}});assert.equal(memberDetails.open,false);assert.equal(c.state.busDate,'all');assert.equal(c.renderVals().modalResults,true);assert.equal(c.renderVals().modalHint,false);c.renderVals().searchKeyDown({key:'Escape',preventDefault(){}});assert.equal(dialog.open,false);
  assert.equal((html.match(/id="participant-search"/g)||[]).length,1);assert.equal((html.match(/id="participant-modal-search"/g)||[]).length,1);assert.match(html,/<dialog id="participant-search-dialog"/);assert.match(html,/aria-labelledby="participant-modal-title"/);assert.match(html,/aria-label="Tutup pencarian"/);assert.ok(html.indexOf('id="kamar"')<html.indexOf('id="rundown"'));
 });

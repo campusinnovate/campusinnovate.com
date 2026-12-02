@@ -89,7 +89,7 @@
 @media(max-width:767px){[data-event-page="guide"] .transport-day{padding:12px;border-radius:18px;margin-top:18px}[data-event-page="guide"] .transport-day-heading{display:block;margin-bottom:16px}[data-event-page="guide"] .transport-day-heading h3{font-size:19px;margin:9px 0 6px}[data-event-page="guide"] .transport-day-heading>strong{font-size:14px}[data-event-page="guide"] .transport-day .bus-grid{gap:8px}[data-event-page="guide"] .transport-day .bus-card{padding:11px!important}[data-event-page="guide"] .transport-day .bus-card h3{font-size:14px}[data-event-page="guide"] .transport-day .bus-card p{font-size:12px!important}[data-event-page="guide"] .transport-day .fleet-card{padding:12px!important}[data-event-page="guide"] .roster-filters{grid-template-columns:minmax(0,1fr);gap:13px}[data-event-page="guide"] .roster-date{font-size:15px}[data-event-page="guide"] .participant-placement strong{font-size:24px}}
 
 /* Round tables: same participant lookup, with a separate full table directory. */
-[data-event-page="guide"] .roster-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+[data-event-page="guide"] .roster-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 [data-event-page="guide"] .roster-filters{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}
 [data-event-page="guide"] .participant-table{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;margin:12px 0;background:linear-gradient(120deg,#e9f1ff,#edf8ff);border:1px solid #d3e3fb;border-radius:12px}
 [data-event-page="guide"] .participant-table span{font-size:14px;color:#536783}
@@ -123,7 +123,7 @@
 [data-event-page="guide"] .roster-advanced summary{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;font-weight:600;color:#0b4ab8;cursor:pointer;list-style:none}
 [data-event-page="guide"] .roster-advanced summary::-webkit-details-marker{display:none}
 [data-event-page="guide"] .roster-advanced[open] .table-chevron{transform:rotate(225deg)}
-[data-event-page="guide"] .roster-advanced-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px 0}
+[data-event-page="guide"] .roster-advanced-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:12px 0}
 [data-event-page="guide"] #kamar .roster-results{max-height:420px}
 [data-event-page="guide"] #kamar .roster-stats{margin-top:20px;margin-bottom:12px;gap:10px}
 [data-event-page="guide"] #kamar .roster-stats .card{border-color:#eadba5;background:#fffaf0}

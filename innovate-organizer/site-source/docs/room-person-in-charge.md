@@ -11,3 +11,7 @@ Semua penghuni satu kamar menampilkan kontak PJ yang sama, pada hasil pencarian 
 ## Penghuni kamar
 
 Pencarian inline dan pop-up juga menampilkan seluruh nama penghuni kamar yang sama, tepat di bawah PJ. Pencocokan memakai wisma dan kode kamar sekaligus. Daftar mencakup peserta yang dicari, tanpa menambahkan nomor pribadi penghuni lain. Peserta tanpa menginap tidak menampilkan daftar penghuni.
+
+## Tampilan tanpa round table
+
+Informasi meja, direktori round table, jumlah meja, tautan, dan filter meja dihapus dari panduan serta hasil pencarian inline/pop-up. Kamar, PJ, daftar penghuni, bus, dan kelompok ASB tetap tersedia.
