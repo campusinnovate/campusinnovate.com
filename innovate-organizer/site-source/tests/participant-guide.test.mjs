@@ -11,7 +11,7 @@ test('both participant guide addresses serve a native document with working asse
 });
 test('confirmed participant lookup matches names, campus, rooms and buses with direct group leader details',()=>{
  const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));
- const c=logic();assert.equal(c.renderVals().rooms.length,269);assert.equal(c.renderVals().empty,false);
+ const c=logic();assert.equal(c.renderVals().rooms.length,494);assert.equal(c.renderVals().empty,false);
  c.renderVals().setQ({target:{value:'  NABILA DEWI PUSPITASARI  '}});let found=c.renderVals().rooms;assert.equal(found.length,1);assert.equal(found[0].kamar,'2101');assert.equal(found[0].wisma,'Wisma 2');
  c.setState({q:'Bus 9'});found=c.renderVals().rooms;assert.equal(found.length,35);assert.ok(found.every(r=>r.armada==='Bus tambahan · 35 kursi'));
  c.setState({q:'2101'});assert.equal(c.renderVals().rooms.length,4);
@@ -44,7 +44,7 @@ test('dated bus lookup matches grouped manifests and keeps day-specific filterin
 });
 
 test('round-table presentation and filters are removed while participant lookup stays complete',()=>{
- const c=logic();assert.equal(c.renderVals().rooms.length,269);
+ const c=logic();assert.equal(c.renderVals().rooms.length,494);
  assert.doesNotMatch(html, /id="round-table"|id="round-table-filter"|class="participant-table"|href="#round-table"|Round table|round table|Pembagian meja|r\.meja|setTable/);
  c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];
  assert.equal(r.kamar,'2101');assert.equal(r.roommateCount,4);assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.bus,'Bus 7');assert.equal(r.groupContacts[0].number,17);
@@ -159,4 +159,17 @@ test('nine-bus searches default to 3 December and never merge the two dated mani
  c.renderVals().setBusDate({target:{value:'all'}});assert.equal(c.renderVals().busDate,'2026-12-03');assert.equal(c.renderVals().rooms.length,30);
  c.renderVals().setModalQ({target:{value:'Abdul Raziq'}});let r=c.renderVals().rooms[0];assert.equal(r.bus,'Bus 2');assert.equal(r.busSeat,14);assert.equal(r.busGrha,'Bus 1');assert.equal(r.busGrhaSeat,13);
  assert.doesNotMatch(html,/id="participant-modal-bus-date"/);assert.match(html,/id="bus-date-filter"/);assert.doesNotMatch(html,/Kedua tanggal|class="roster-advanced"/);
+});
+
+test('name lookup covers the full ASB directory without inventing transport or accommodation',()=>{
+ const d=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();const normalize=v=>v.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+ const all=c.renderVals().rooms;const index=new Map(all.map(r=>[normalize(r.nama),r]));
+ assert.equal(all.length,494);assert.equal(index.size,494);assert.equal(all.filter(r=>r.groupOnly).length,225);
+ for(const group of d.asbGroups)for(const member of group.members){const r=index.get(normalize(member.nama));assert.ok(r,member.nama);assert.ok(r.groupContacts.some(g=>g.number===group.number));}
+ for(const r of all.filter(r=>r.groupOnly)){assert.equal(r.hasRoom,false);assert.equal(r.noRoom,false);assert.equal(r.hasBus,false);assert.equal(r.hasPj,false);assert.equal(r.roommates.length,0);assert.equal(Object.hasOwn(r,'phone'),false);assert.ok(r.hasGroup);}
+ c.renderVals().setModalQ({target:{value:'Abduh Syukur'}});let r=c.renderVals().rooms[0];assert.equal(c.renderVals().rooms.length,1);assert.equal(r.nama,'Abduh Syukur');assert.equal(r.groupOnly,true);assert.equal(r.groupContacts[0].number,1);assert.equal(r.groupContacts[0].leader.nama,'Brikita Rahel Silaban');assert.equal(r.groupContacts[0].phoneHref,'https://wa.me/6289668891166');
+ c.renderVals().setQ({target:{value:'Neila Faaizah Asynur'}});r=c.renderVals().rooms[0];assert.equal(r.kampus,'Universitas Pertamina');assert.equal(r.groupContacts[0].number,1);
+ c.renderVals().setModalQ({target:{value:'Ardi Maulana Ahmad'}});let found=c.renderVals().rooms;assert.equal(found.length,1);assert.deepEqual(Array.from(found[0].groupContacts,g=>g.number),[13,14]);
+ c.renderVals().setModalQ({target:{value:'Chiara Chantika Chairunisa'}});r=c.renderVals().rooms[0];assert.equal(r.noRoom,true);assert.equal(r.noGroup,true);assert.equal(r.hasBus,true);
+ assert.equal(d.rooms.length,269);assert.doesNotMatch(html,/id="participant-modal-bus-date"/);
 });

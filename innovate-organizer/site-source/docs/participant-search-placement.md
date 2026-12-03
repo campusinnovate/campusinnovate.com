@@ -1,3 +1,9 @@
+# Search coverage update
+
+The shared inline/arrival name search merges the 269 transport/room participants with the complete ASB Group List by exact case/punctuation-normalized name. It returns 494 distinct names, including 225 ASB-only additions. Duplicate memberships are combined into one person while preserving both group contacts. ASB-only records show their group, leader and leader WhatsApp; no room, bus, seat, PJ or non-residential status is inferred. The explicit non-residential Chiara entry keeps its existing status. No participant phone fields are added.
+
+Bus queries still filter the original dated assignments, preserve seat order, and contain the same 269 people as the published PDF. No date selector is added to the arrival popup.
+
 # Prominent participant search
 
 The participant lookup (#kamar) is now the first content section after the event intro and before the rundown in both itinerary aliases. Warm yellow shading, a gold input border, and a highlighted first navigation link distinguish it from the other sections.
