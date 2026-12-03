@@ -1,3 +1,9 @@
+# Owner additions to Grha manifest
+
+After the sheet import, the owner requested adding Abdul Raziq and Chiara Chantika Chairunisa to the five Grha buses for 4 December. They replace vacant Bus 4 rows/seats 54 and 55, respectively. Bus 4 now has 55 participants and four vacant seats, within its 59-seat capacity. All five buses total 269 participants, two named panitia, and 24 vacant seats. No other source passenger/order or 3 December allocation changes. Search and both route aliases match the manifest. The original read-only sheet fixture is retained with the two explicit owner overrides applied during tests. No changes were made to the spreadsheet itself.
+
+## Previous sheet import
+
 # Current Grha allocation · 3 December 2026
 
 The owner requested the latest Bus List Grha sheet as the exact source, superseding the historical ASB regrouping for 4 December only. Workbook modified 2026-12-03T16:32:29.645Z, downloaded read-only. Five buses have 59 source rows each: 267 participants, two named panitia (Tirta and Fadhil), and 26 Slot Kosong rows. No LO or team labels are shown in Grha bus cards. Names and row order, including vacant rows, match the sheet. Seat numbers denote row position within each bus.

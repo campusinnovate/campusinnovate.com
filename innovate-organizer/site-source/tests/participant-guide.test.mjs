@@ -33,12 +33,12 @@ test('five confirmed contacts follow the PDF bus assignments and the user-confir
 
 test('dated bus lookup matches grouped manifests and keeps day-specific filtering',()=>{
  const d=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
- assert.equal(d.busesGrha.length,5);assert.equal(d.busesGrha.reduce((n,b)=>n+b.passengers,0),269);assert.equal(d.busesGrha.reduce((n,b)=>n+b.participants,0),267);assert.equal(d.busesGrha.reduce((n,b)=>n+b.foundation,0),0);assert.equal(d.busesGrha.reduce((n,b)=>n+b.crew,0),2);
+ assert.equal(d.busesGrha.length,5);assert.equal(d.busesGrha.reduce((n,b)=>n+b.passengers,0),271);assert.equal(d.busesGrha.reduce((n,b)=>n+b.participants,0),269);assert.equal(d.busesGrha.reduce((n,b)=>n+b.foundation,0),0);assert.equal(d.busesGrha.reduce((n,b)=>n+b.crew,0),2);
  assert.deepEqual(d.transportDays.map(d=>d.date),['2026-12-03','2026-12-04']);assert.ok(d.rooms.every(r=>/^Bus [1-9]$/.test(r.bus)&&(r.busGrha===null||/^Bus [1-5]$/.test(r.busGrha))));
  c.setState({q:'Nabila Dewi Puspitasari'});let v=c.renderVals();assert.equal(v.rooms[0].bus,'Bus 7');assert.equal(v.rooms[0].busGrha,'Bus 4');
  c.setState({q:'Bus 9'});v=c.renderVals();v.setBusDate({target:{value:'2026-12-04'}});assert.equal(c.renderVals().rooms.length,0);
  c.renderVals().setBusDate({target:{value:'2026-12-03'}});assert.equal(c.renderVals().rooms.length,35);
- c.setState({q:'Bus 4',busDate:'2026-12-04'});v=c.renderVals();assert.equal(v.rooms.length,53);assert.ok(v.rooms.every(r=>r.busGrha==='Bus 4'));assert.ok(v.rooms.some(r=>r.nama==='Nabila Dewi Puspitasari'));
+ c.setState({q:'Bus 4',busDate:'2026-12-04'});v=c.renderVals();assert.equal(v.rooms.length,55);assert.ok(v.rooms.every(r=>r.busGrha==='Bus 4'));assert.ok(v.rooms.some(r=>r.nama==='Nabila Dewi Puspitasari'));
  c.setState({busDate:'2026-12-03'});v=c.renderVals();assert.equal(v.rooms.length,25);assert.ok(v.rooms.every(r=>r.bus==='Bus 4'));assert.ok(!v.rooms.some(r=>r.nama==='Nabila Dewi Puspitasari'));
  assert.match(html,/id="bus-3des"/);assert.match(html,/id="bus-4des"/);assert.match(html,/3 Des · KHDTK/);assert.match(html,/4 Des · Grha/);
 });
@@ -48,17 +48,17 @@ test('round-table presentation and filters are removed while participant lookup 
  assert.doesNotMatch(html, /id="round-table"|id="round-table-filter"|class="participant-table"|href="#round-table"|Round table|round table|Pembagian meja|r\.meja|setTable/);
  c.setState({q:'Nabila Dewi Puspitasari'});let r=c.renderVals().rooms[0];
  assert.equal(r.kamar,'2101');assert.equal(r.roommateCount,4);assert.equal(r.pjName,'Nabila Dewi Puspitasari');assert.equal(r.bus,'Bus 7');assert.equal(r.groupContacts[0].number,17);
- c.setState({q:'Bus 4',busDate:'2026-12-04'});assert.equal(c.renderVals().rooms.length,53);
+ c.setState({q:'Bus 4',busDate:'2026-12-04'});assert.equal(c.renderVals().rooms.length,55);
  assert.match(html,/Tanggal pembagian bus/);assert.match(html,/Lihat nomor kamar, bus, dan ketua kelompok/);
 });
 
 test('non-residential Chiara remains room-free and Sulthon lookup tolerates punctuation',()=>{
  const data=JSON.parse(readFileSync('public/event-data/pertamina-2026-participants.json','utf8'));const c=logic();
  c.renderVals().setQ({target:{value:'Chiara Chantika Chairunisa'}});let rows=c.renderVals().rooms;assert.equal(rows.length,1);let r=rows[0];
- assert.equal(r.meja,19);assert.equal(r.kampus,'Universitas Indonesia');assert.equal(r.jk,'P');assert.equal(r.kamar,null);assert.equal(r.wisma,null);assert.equal(r.hasRoom,false);assert.equal(r.noRoom,true);assert.equal(r.bus,'Bus 4');assert.equal(r.busGrha,null);
+ assert.equal(r.meja,19);assert.equal(r.kampus,'Universitas Indonesia');assert.equal(r.jk,'P');assert.equal(r.kamar,null);assert.equal(r.wisma,null);assert.equal(r.hasRoom,false);assert.equal(r.noRoom,true);assert.equal(r.bus,'Bus 4');assert.equal(r.busGrha,'Bus 4');
  assert.equal(data.rooms.filter(r=>r.kamar).length,268);assert.equal(data.rooms.filter(r=>!r.kamar).length,1);
  for(const [buses,key]of [[data.buses,'bus'],[data.busesGrha,'busGrha']]){
-  assert.equal(buses.reduce((n,b)=>n+b.participants,0),key==='bus'?269:267);
+  assert.equal(buses.reduce((n,b)=>n+b.participants,0),269);
   for(const b of buses){assert.equal(b.participants,data.rooms.filter(r=>r[key]==='Bus '+b.number).length);assert.equal(b.passengers,b.participants+b.foundation+b.crew);assert.ok(b.passengers<=b.capacity);}
  }
  for(const q of ['M. Sulthon Syafiq Daniala Romli','M Sulthon Syafiq Daniala Romli','sulthon']){c.setState({q});rows=c.renderVals().rooms;assert.equal(rows.length,1);assert.equal(rows[0].meja,5);assert.equal(rows[0].bus,'Bus 2');assert.equal(rows[0].busGrha,'Bus 4');}
@@ -125,7 +125,7 @@ test('confirmed screenshot rooms and new Abdul Raziq stay consistent across look
   for(const name of names){c.setState({q:name});const r=c.renderVals().rooms.find(r=>r.nama===name);assert.ok(r);assert.equal(r.kamar,room);assert.equal(r.wisma,room==='2312'?'Wisma 2':'Wisma 3');assert.equal(r.pjName,pj);assert.equal(r.roommateCount,3);assert.deepEqual(Array.from(r.roommates,m=>m.nama),names);const stored=d.rooms.find(r=>r.nama===name);assert.equal(stored.kamar,room);}
  }
  c.setState({q:'3108'});assert.equal(c.renderVals().rooms.length,0);assert.equal(d.roomPjs['Wisma 3-3108'],undefined);
- c.setState({q:'Abdul Raziq'});const r=c.renderVals().rooms[0];assert.equal(r.hasBus,true);assert.equal(r.bus,'Bus 2');assert.equal(r.busGrha,null);assert.equal(r.noGroup,false);assert.equal(r.groupContacts[0].number,1);assert.equal(r.hasPjPhone,true);
+ c.setState({q:'Abdul Raziq'});const r=c.renderVals().rooms[0];assert.equal(r.hasBus,true);assert.equal(r.bus,'Bus 2');assert.equal(r.busGrha,'Bus 4');assert.equal(r.noGroup,false);assert.equal(r.groupContacts[0].number,1);assert.equal(r.hasPjPhone,true);
  assert.equal(d.rooms.length,269);assert.equal(new Set(d.rooms.filter(r=>r.kamar).map(r=>r.wisma+'-'+r.kamar)).size,73);
 });
 
@@ -157,7 +157,7 @@ test('nine-bus searches default to 3 December and never merge the two dated mani
  c.renderVals().setBusDate({target:{value:'2026-12-04'}});assert.equal(c.renderVals().rooms.length,54);
  c.renderVals().setModalQ({target:{value:'bus1'}});assert.equal(c.renderVals().busDate,'2026-12-04');assert.equal(c.renderVals().rooms.length,54);
  c.renderVals().setBusDate({target:{value:'all'}});assert.equal(c.renderVals().busDate,'2026-12-03');assert.equal(c.renderVals().rooms.length,30);
- c.renderVals().setModalQ({target:{value:'Abdul Raziq'}});let r=c.renderVals().rooms[0];assert.equal(r.bus,'Bus 2');assert.equal(r.busSeat,14);assert.equal(r.busGrha,null);assert.equal(r.busGrhaSeat,null);
+ c.renderVals().setModalQ({target:{value:'Abdul Raziq'}});let r=c.renderVals().rooms[0];assert.equal(r.bus,'Bus 2');assert.equal(r.busSeat,14);assert.equal(r.busGrha,'Bus 4');assert.equal(r.busGrhaSeat,54);
  assert.doesNotMatch(html,/id="participant-modal-bus-date"/);assert.match(html,/id="bus-date-filter"/);assert.doesNotMatch(html,/Kedua tanggal|class="roster-advanced"/);
 });
 
@@ -182,7 +182,7 @@ test('Grha manifest follows every source row and lookup uses source names withou
  const actualNames=[...section.matchAll(/<li[^>]*><span class="bus-seat-number">(\d+)<\/span><span>(.*?)<\/span><\/li>/g)].map(m=>[Number(m[1]),m[2]]);
  const expected=[];
  for(const b of d.busesGrha){
-  const rows=source.filter(r=>r.bus===b.number);assert.equal(rows.length,59);
+  const rows=source.filter(r=>r.bus===b.number).map(r=>({...r}));assert.equal(rows.length,59);if(b.number===4){for(const [seat,nama] of [[54,'Abdul Raziq'],[55,'Chiara Chantika Chairunisa']]){assert.equal(rows[seat-1].category,'Slot');rows[seat-1]={...rows[seat-1],nama,category:'Peserta'};}}
   assert.deepEqual(b.manifest,rows.map((r,i)=>({seat:i+1,nama:r.nama,category:r.category,sourceRow:r.row})));
   expected.push(...b.manifest.map(m=>[m.seat,m.nama.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#x27;')]));
   assert.equal(b.passengers+b.vacant,b.capacity);assert.equal(b.foundation,0);
@@ -190,8 +190,8 @@ test('Grha manifest follows every source row and lookup uses source names withou
   c.setState({q:'Bus '+b.number,busDate:'2026-12-04'});
   assert.deepEqual(Array.from(c.renderVals().rooms,r=>[r.nama,r.busGrhaSeat]),b.manifest.filter(m=>m.category==='Peserta').map(m=>[m.nama,m.seat]));
  }
- assert.deepEqual(actualNames,expected);assert.equal(d.busesGrha.reduce((n,b)=>n+b.vacant,0),26);
- for(const name of ['Abdul Raziq','Chiara Chantika Chairunisa']){c.setState({q:name});const r=c.renderVals().rooms[0];assert.equal(r.hasBusGrha,false);assert.equal(r.hasBusKhdtk,true);}
+ assert.deepEqual(actualNames,expected);assert.equal(d.busesGrha.reduce((n,b)=>n+b.vacant,0),24);
+ for(const name of ['Abdul Raziq','Chiara Chantika Chairunisa']){c.setState({q:name});const r=c.renderVals().rooms[0];assert.equal(r.hasBusGrha,true);assert.equal(r.hasBusKhdtk,true);assert.equal(r.busGrha,'Bus 4');assert.equal(r.busGrhaSeat,name==='Abdul Raziq'?54:55);}
  c.setState({q:'Muhammad Naufal Khoiron',busDate:'2026-12-04'});let r=c.renderVals().rooms[0];assert.equal(c.renderVals().rooms.length,1);assert.equal(r.nama,'Muhammad Naufal Khoiron');assert.equal(r.busGrha,'Bus 1');assert.equal(r.busGrhaSeat,3);
  c.setState({busDate:'2026-12-03'});assert.equal(c.renderVals().rooms[0].nama,'Muhammad Naufal');
  assert.equal((html.match(/sc-if value="{{ r.hasBusGrha }}"/g)||[]).length,2);

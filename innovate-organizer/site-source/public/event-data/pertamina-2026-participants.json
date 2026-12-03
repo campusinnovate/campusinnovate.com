@@ -3782,13 +3782,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": null,
+      "busGrha": "Bus 4",
       "meja": null,
       "asbGroups": [
         1
       ],
       "busSeat": 14,
-      "busGrhaSeat": null
+      "busGrhaSeat": 54
     },
     {
       "nama": "Akhdan Novrizal Tumanggor",
@@ -4038,11 +4038,11 @@
       "wisma": null,
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": null,
+      "busGrha": "Bus 4",
       "meja": 19,
       "asbGroups": [],
       "busSeat": 26,
-      "busGrhaSeat": null
+      "busGrhaSeat": 55
     }
   ],
   "buses": [
@@ -6944,16 +6944,14 @@
       "number": 4,
       "operator": "Bin Ilyas",
       "capacity": 59,
-      "passengers": 53,
-      "participants": 53,
+      "passengers": 55,
+      "participants": 55,
       "foundation": 0,
       "crew": 0,
-      "vacant": 6,
+      "vacant": 4,
       "crewSeats": [],
       "foundationSeats": [],
       "vacantSeats": [
-        54,
-        55,
         56,
         57,
         58,
@@ -7280,14 +7278,14 @@
         },
         {
           "seat": 54,
-          "nama": "Slot Kosong",
-          "category": "Slot",
+          "nama": "Abdul Raziq",
+          "category": "Peserta",
           "sourceRow": 232
         },
         {
           "seat": 55,
-          "nama": "Slot Kosong",
-          "category": "Slot",
+          "nama": "Chiara Chantika Chairunisa",
+          "category": "Peserta",
           "sourceRow": 233
         },
         {
@@ -7706,7 +7704,7 @@
       "destination": "Grha Pertamina",
       "sourceSheet": "Bus List Grha",
       "units": 5,
-      "allocationMode": "Bus List Grha source row order, refreshed 3 December 2026"
+      "allocationMode": "Bus List Grha source row order with two owner-authorized additions in vacant Bus 4 seats"
     }
   ],
   "roundTables": [
@@ -8302,6 +8300,20 @@
     {
       "reason": "Owner-authorized full regrouping by ASB team, superseding individual bus placements including Chiara. Added Abdul to Tim 1 and both bus dates.",
       "date": "2026-12-02"
+    },
+    {
+      "nama": "Abdul Raziq",
+      "date": "2026-12-04",
+      "busGrha": "Bus 4",
+      "busGrhaSeat": 54,
+      "reason": "Owner requested adding both missing people to vacant seats in the five Grha buses after latest sheet import. Replaces Slot Kosong; all other source rows retained."
+    },
+    {
+      "nama": "Chiara Chantika Chairunisa",
+      "date": "2026-12-04",
+      "busGrha": "Bus 4",
+      "busGrhaSeat": 55,
+      "reason": "Owner requested adding both missing people to vacant seats in the five Grha buses after latest sheet import. Replaces Slot Kosong; all other source rows retained."
     }
   ],
   "asbGroups": [
@@ -11448,14 +11460,15 @@
   "grhaSource": {
     "sheet": "Bus List Grha",
     "workbookModifiedAt": "2026-12-03T16:32:29.645Z",
-    "allocationMode": "Exact source row order; Slot Kosong remains vacant",
-    "unlistedParticipants": [
-      "Abdul Raziq",
-      "Chiara Chantika Chairunisa"
-    ],
+    "allocationMode": "Exact source row order with owner-authorized additions in Bus 4 vacant seats 54 and 55",
+    "unlistedParticipants": [],
     "verifiedNameAlias": {
       "Muhammad Naufal": "Muhammad Naufal Khoiron"
     },
-    "aliasEvidence": "Same phone in KHDTK and Grha source sheets; phone not exported"
+    "aliasEvidence": "Same phone in KHDTK and Grha source sheets; phone not exported",
+    "ownerAddedParticipants": [
+      "Abdul Raziq",
+      "Chiara Chantika Chairunisa"
+    ]
   }
 }
