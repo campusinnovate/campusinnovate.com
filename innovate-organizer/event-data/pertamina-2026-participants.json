@@ -22,7 +22,7 @@
         17
       ],
       "busSeat": 7,
-      "busGrhaSeat": 20
+      "busGrhaSeat": 18
     },
     {
       "nama": "Najwa Putri Indira Kusuma",
@@ -31,13 +31,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 5",
       "meja": 21,
       "asbGroups": [
         19
       ],
       "busSeat": 29,
-      "busGrhaSeat": 41
+      "busGrhaSeat": 3
     },
     {
       "nama": "Diva Nisa Nuruzulfah",
@@ -46,13 +46,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 5",
       "meja": 46,
       "asbGroups": [
         19
       ],
       "busSeat": 24,
-      "busGrhaSeat": 36
+      "busGrhaSeat": 27
     },
     {
       "nama": "Witri Suharyatin",
@@ -67,7 +67,7 @@
         4
       ],
       "busSeat": 27,
-      "busGrhaSeat": 45
+      "busGrhaSeat": 29
     },
     {
       "nama": "Salsabila",
@@ -76,13 +76,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 8,
       "asbGroups": [
         13
       ],
       "busSeat": 1,
-      "busGrhaSeat": 22
+      "busGrhaSeat": 12
     },
     {
       "nama": "Nice Anisafitri",
@@ -97,7 +97,7 @@
         24
       ],
       "busSeat": 31,
-      "busGrhaSeat": 41
+      "busGrhaSeat": 18
     },
     {
       "nama": "Tantri Liuyi",
@@ -106,13 +106,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 44,
       "asbGroups": [
         15
       ],
       "busSeat": 10,
-      "busGrhaSeat": 53
+      "busGrhaSeat": 40
     },
     {
       "nama": "Nadia Rahma Azalea Putri",
@@ -121,13 +121,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 17,
       "asbGroups": [
         5
       ],
       "busSeat": 2,
-      "busGrhaSeat": 47
+      "busGrhaSeat": 2
     },
     {
       "nama": "Awalia Salma Farikhah",
@@ -136,13 +136,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 42,
       "asbGroups": [
         11
       ],
       "busSeat": 6,
-      "busGrhaSeat": 6
+      "busGrhaSeat": 22
     },
     {
       "nama": "Annisa Hana Devi",
@@ -151,13 +151,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 14,
       "asbGroups": [
         5
       ],
       "busSeat": 3,
-      "busGrhaSeat": 48
+      "busGrhaSeat": 13
     },
     {
       "nama": "Auliya Atika Mauliani",
@@ -166,13 +166,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 7,
       "asbGroups": [
         12
       ],
       "busSeat": 14,
-      "busGrhaSeat": 14
+      "busGrhaSeat": 39
     },
     {
       "nama": "Arini Sekar Taji",
@@ -181,13 +181,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 13,
       "asbGroups": [
         25
       ],
       "busSeat": 26,
-      "busGrhaSeat": 44
+      "busGrhaSeat": 45
     },
     {
       "nama": "Zata Amanda Shafira",
@@ -196,13 +196,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 29,
       "asbGroups": [
         21
       ],
       "busSeat": 21,
-      "busGrhaSeat": 11
+      "busGrhaSeat": 19
     },
     {
       "nama": "Anggiana Chantika Fitri",
@@ -211,13 +211,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 33,
       "asbGroups": [
         24
       ],
       "busSeat": 22,
-      "busGrhaSeat": 32
+      "busGrhaSeat": 44
     },
     {
       "nama": "Putri Delvi Silvia",
@@ -226,13 +226,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 7,
       "asbGroups": [
         10
       ],
       "busSeat": 20,
-      "busGrhaSeat": 51
+      "busGrhaSeat": 39
     },
     {
       "nama": "Septi Aulia",
@@ -241,13 +241,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 5,
       "asbGroups": [
         12
       ],
       "busSeat": 21,
-      "busGrhaSeat": 21
+      "busGrhaSeat": 28
     },
     {
       "nama": "Elsya Putri Oktavianingsih",
@@ -256,13 +256,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 14,
       "asbGroups": [
         19
       ],
       "busSeat": 23,
-      "busGrhaSeat": 35
+      "busGrhaSeat": 28
     },
     {
       "nama": "Marsya Nurul Aulia",
@@ -277,7 +277,7 @@
         25
       ],
       "busSeat": 29,
-      "busGrhaSeat": 47
+      "busGrhaSeat": 22
     },
     {
       "nama": "Raden Rara Sekar Gandes Gantari",
@@ -286,13 +286,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 13,
       "asbGroups": [
         17
       ],
       "busSeat": 9,
-      "busGrhaSeat": 22
+      "busGrhaSeat": 41
     },
     {
       "nama": "Syapira Ghiska Nanda",
@@ -307,7 +307,7 @@
         20
       ],
       "busSeat": 10,
-      "busGrhaSeat": 53
+      "busGrhaSeat": 38
     },
     {
       "nama": "Fadiyah Azzah Maisarah Yusuf",
@@ -316,13 +316,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 34,
       "asbGroups": [
         15
       ],
       "busSeat": 4,
-      "busGrhaSeat": 47
+      "busGrhaSeat": 31
     },
     {
       "nama": "Ghaitsaa Azira",
@@ -337,7 +337,7 @@
         4
       ],
       "busSeat": 19,
-      "busGrhaSeat": 37
+      "busGrhaSeat": 41
     },
     {
       "nama": "Annisa Balqis Kusuma Putri",
@@ -346,13 +346,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 30,
       "asbGroups": [
         10
       ],
       "busSeat": 16,
-      "busGrhaSeat": 47
+      "busGrhaSeat": 31
     },
     {
       "nama": "Khaulah Ummaira Al Khansa",
@@ -367,7 +367,7 @@
         9
       ],
       "busSeat": 9,
-      "busGrhaSeat": 40
+      "busGrhaSeat": 27
     },
     {
       "nama": "Nasywa Dava Fajrina",
@@ -376,13 +376,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 9,
       "asbGroups": [
         12
       ],
       "busSeat": 20,
-      "busGrhaSeat": 20
+      "busGrhaSeat": 29
     },
     {
       "nama": "Aisya Najma Nadira",
@@ -391,13 +391,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 49,
       "asbGroups": [
         1
       ],
       "busSeat": 4,
-      "busGrhaSeat": 3
+      "busGrhaSeat": 23
     },
     {
       "nama": "Maya Puspita Sari",
@@ -406,13 +406,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 18,
       "asbGroups": [
         14
       ],
       "busSeat": 19,
-      "busGrhaSeat": 40
+      "busGrhaSeat": 9
     },
     {
       "nama": "Keysia Cinta Mutiara Simangunsong",
@@ -427,7 +427,7 @@
         25
       ],
       "busSeat": 27,
-      "busGrhaSeat": 45
+      "busGrhaSeat": 7
     },
     {
       "nama": "Putriani Pirma A Sagala",
@@ -442,7 +442,7 @@
         8
       ],
       "busSeat": 30,
-      "busGrhaSeat": 31
+      "busGrhaSeat": 42
     },
     {
       "nama": "Khaerunnisa Az-zahra",
@@ -451,13 +451,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 14,
       "asbGroups": [
         5
       ],
       "busSeat": 8,
-      "busGrhaSeat": 53
+      "busGrhaSeat": 26
     },
     {
       "nama": "Shofiyyatul Ghoniyyah",
@@ -466,13 +466,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 15,
       "asbGroups": [
         7
       ],
       "busSeat": 21,
-      "busGrhaSeat": 22
+      "busGrhaSeat": 24
     },
     {
       "nama": "Malika Eliza Rahman",
@@ -481,13 +481,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 42,
       "asbGroups": [
         13
       ],
       "busSeat": 5,
-      "busGrhaSeat": 26
+      "busGrhaSeat": 40
     },
     {
       "nama": "Gabriella Ranya Cleodora",
@@ -496,13 +496,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 23,
       "asbGroups": [
         8
       ],
       "busSeat": 26,
-      "busGrhaSeat": 27
+      "busGrhaSeat": 4
     },
     {
       "nama": "Rosava Artya Meidiya",
@@ -511,13 +511,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 48,
       "asbGroups": [
         2
       ],
       "busSeat": 9,
-      "busGrhaSeat": 21
+      "busGrhaSeat": 36
     },
     {
       "nama": "Devika Eka Ramadhani",
@@ -532,7 +532,7 @@
         15
       ],
       "busSeat": 3,
-      "busGrhaSeat": 46
+      "busGrhaSeat": 40
     },
     {
       "nama": "Alya Fitri Astari",
@@ -541,13 +541,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 4",
       "meja": 37,
       "asbGroups": [
         21
       ],
       "busSeat": 13,
-      "busGrhaSeat": 3
+      "busGrhaSeat": 40
     },
     {
       "nama": "Najwa Salsa Bella",
@@ -571,7 +571,7 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 35,
       "asbGroups": [
         3
@@ -586,13 +586,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 4,
       "asbGroups": [
         9
       ],
       "busSeat": 11,
-      "busGrhaSeat": 42
+      "busGrhaSeat": 35
     },
     {
       "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
@@ -601,13 +601,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 29,
       "asbGroups": [
         14
       ],
       "busSeat": 18,
-      "busGrhaSeat": 39
+      "busGrhaSeat": 47
     },
     {
       "nama": "Lestin Amelia Rafiqoh",
@@ -622,7 +622,7 @@
         15
       ],
       "busSeat": 7,
-      "busGrhaSeat": 50
+      "busGrhaSeat": 25
     },
     {
       "nama": "Aza Ma Rifatun Niswa",
@@ -631,13 +631,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 27,
       "asbGroups": [
         8
       ],
       "busSeat": 24,
-      "busGrhaSeat": 25
+      "busGrhaSeat": 48
     },
     {
       "nama": "Chyndana Vilza Humaidyah",
@@ -646,13 +646,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 50,
       "asbGroups": [
         16
       ],
       "busSeat": 15,
-      "busGrhaSeat": 5
+      "busGrhaSeat": 16
     },
     {
       "nama": "Hasna Diva Salsabilla",
@@ -661,13 +661,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 26,
       "asbGroups": [
         1
       ],
       "busSeat": 7,
-      "busGrhaSeat": 6
+      "busGrhaSeat": 43
     },
     {
       "nama": "Azza Almira Lalitya",
@@ -676,13 +676,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 22,
       "asbGroups": [
         4
       ],
       "busSeat": 17,
-      "busGrhaSeat": 35
+      "busGrhaSeat": 44
     },
     {
       "nama": "Dwi Yanti Adam Makno",
@@ -691,13 +691,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 13,
       "asbGroups": [
         14
       ],
       "busSeat": 16,
-      "busGrhaSeat": 37
+      "busGrhaSeat": 29
     },
     {
       "nama": "Siti Khadijah Icha Olivia",
@@ -712,7 +712,7 @@
         20
       ],
       "busSeat": 9,
-      "busGrhaSeat": 52
+      "busGrhaSeat": 6
     },
     {
       "nama": "Khoyyiroh Zatil Aqmar",
@@ -721,13 +721,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 2,
       "asbGroups": [
         4
       ],
       "busSeat": 21,
-      "busGrhaSeat": 39
+      "busGrhaSeat": 13
     },
     {
       "nama": "Azmi Arifatus Salma",
@@ -736,13 +736,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 46,
       "asbGroups": [
         7
       ],
       "busSeat": 15,
-      "busGrhaSeat": 16
+      "busGrhaSeat": 48
     },
     {
       "nama": "Dwita Diyah Pratiwi",
@@ -751,13 +751,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 47,
       "asbGroups": [
         24
       ],
       "busSeat": 26,
-      "busGrhaSeat": 36
+      "busGrhaSeat": 50
     },
     {
       "nama": "Lala Diana Mita",
@@ -766,13 +766,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 26,
       "asbGroups": [
         8
       ],
       "busSeat": 23,
-      "busGrhaSeat": 24
+      "busGrhaSeat": 8
     },
     {
       "nama": "Jesenda Reigita Shalom Pasassang",
@@ -781,13 +781,13 @@
       "wisma": "Wisma 2",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 5",
       "meja": 17,
       "asbGroups": [
         19
       ],
       "busSeat": 27,
-      "busGrhaSeat": 39
+      "busGrhaSeat": 50
     },
     {
       "nama": "Aulia Eva Rosanda",
@@ -796,13 +796,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 41,
       "asbGroups": [
         10
       ],
       "busSeat": 17,
-      "busGrhaSeat": 48
+      "busGrhaSeat": 19
     },
     {
       "nama": "Farah Gunawan",
@@ -817,7 +817,7 @@
         21
       ],
       "busSeat": 15,
-      "busGrhaSeat": 5
+      "busGrhaSeat": 40
     },
     {
       "nama": "Imelda Kirana",
@@ -826,13 +826,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 13,
       "asbGroups": [
         6
       ],
       "busSeat": 26,
-      "busGrhaSeat": 7
+      "busGrhaSeat": 24
     },
     {
       "nama": "Audrey Rania Putri",
@@ -841,13 +841,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 41,
       "asbGroups": [
         25
       ],
       "busSeat": 24,
-      "busGrhaSeat": 42
+      "busGrhaSeat": 34
     },
     {
       "nama": "Adelia Anggarwati",
@@ -862,7 +862,7 @@
         23
       ],
       "busSeat": 23,
-      "busGrhaSeat": 23
+      "busGrhaSeat": 49
     },
     {
       "nama": "Handara Kinasih Maheswara Poerwadi",
@@ -871,13 +871,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 35,
       "asbGroups": [
         6
       ],
       "busSeat": 25,
-      "busGrhaSeat": 6
+      "busGrhaSeat": 12
     },
     {
       "nama": "Yunita Fatma Ayunidya",
@@ -886,13 +886,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 2,
       "asbGroups": [
         4
       ],
       "busSeat": 28,
-      "busGrhaSeat": 46
+      "busGrhaSeat": 36
     },
     {
       "nama": "Nurlaela",
@@ -901,13 +901,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 5",
       "meja": 50,
       "asbGroups": [
         17
       ],
       "busSeat": 8,
-      "busGrhaSeat": 21
+      "busGrhaSeat": 17
     },
     {
       "nama": "Arisma Shaskia Paramita",
@@ -916,13 +916,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 31,
       "asbGroups": [
         5
       ],
       "busSeat": 4,
-      "busGrhaSeat": 49
+      "busGrhaSeat": 34
     },
     {
       "nama": "Rosya Nur Qomariyah",
@@ -931,13 +931,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 1",
       "meja": 12,
       "asbGroups": [
         19
       ],
       "busSeat": 30,
-      "busGrhaSeat": 42
+      "busGrhaSeat": 14
     },
     {
       "nama": "Belinda Vaniaprima",
@@ -946,13 +946,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 37,
       "asbGroups": [
         10
       ],
       "busSeat": 19,
-      "busGrhaSeat": 50
+      "busGrhaSeat": 11
     },
     {
       "nama": "Sheza Vanisha Kalila",
@@ -961,13 +961,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 18,
       "asbGroups": [
         3
       ],
       "busSeat": 18,
-      "busGrhaSeat": 30
+      "busGrhaSeat": 8
     },
     {
       "nama": "Nelci Lenorci Fenanlabir",
@@ -976,13 +976,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 10,
       "asbGroups": [
         23
       ],
       "busSeat": 26,
-      "busGrhaSeat": 26
+      "busGrhaSeat": 1
     },
     {
       "nama": "Marcella Sisilia Sitepu",
@@ -991,13 +991,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 1,
       "asbGroups": [
         22
       ],
       "busSeat": 27,
-      "busGrhaSeat": 17
+      "busGrhaSeat": 32
     },
     {
       "nama": "Qonita Hilyatul Firdausa",
@@ -1006,13 +1006,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 31,
       "asbGroups": [
         10
       ],
       "busSeat": 21,
-      "busGrhaSeat": 52
+      "busGrhaSeat": 3
     },
     {
       "nama": "Putri Nia Agustin",
@@ -1021,13 +1021,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 31,
       "asbGroups": [
         22
       ],
       "busSeat": 30,
-      "busGrhaSeat": 20
+      "busGrhaSeat": 30
     },
     {
       "nama": "Suci Mahrani",
@@ -1036,13 +1036,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 1,
       "asbGroups": [
         4
       ],
       "busSeat": 25,
-      "busGrhaSeat": 43
+      "busGrhaSeat": 46
     },
     {
       "nama": "Rafeyfa Nathazwa Affida",
@@ -1051,13 +1051,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 25,
       "asbGroups": [
         5
       ],
       "busSeat": 9,
-      "busGrhaSeat": 54
+      "busGrhaSeat": 14
     },
     {
       "nama": "Adzkya Laini Putri",
@@ -1066,13 +1066,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 8,
       "asbGroups": [
         13
       ],
       "busSeat": 2,
-      "busGrhaSeat": 23
+      "busGrhaSeat": 26
     },
     {
       "nama": "Sarah Noviana C. Simatupang",
@@ -1081,13 +1081,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 6,
       "asbGroups": [
         3
       ],
       "busSeat": 17,
-      "busGrhaSeat": 29
+      "busGrhaSeat": 42
     },
     {
       "nama": "Earlene Naifah Yumna Shakti",
@@ -1102,7 +1102,7 @@
         23
       ],
       "busSeat": 24,
-      "busGrhaSeat": 24
+      "busGrhaSeat": 41
     },
     {
       "nama": "Nadia Azka Silmy Ahsani",
@@ -1111,13 +1111,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 5,
       "asbGroups": [
         24
       ],
       "busSeat": 30,
-      "busGrhaSeat": 40
+      "busGrhaSeat": 27
     },
     {
       "nama": "Adinda Putri Azzahra",
@@ -1126,13 +1126,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 10,
       "asbGroups": [
         7
       ],
       "busSeat": 13,
-      "busGrhaSeat": 14
+      "busGrhaSeat": 21
     },
     {
       "nama": "Nadia Azizatun Nafisah",
@@ -1147,7 +1147,7 @@
         11
       ],
       "busSeat": 10,
-      "busGrhaSeat": 10
+      "busGrhaSeat": 21
     },
     {
       "nama": "Siti Nadzirah",
@@ -1156,13 +1156,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 47,
       "asbGroups": [
         10
       ],
       "busSeat": 22,
-      "busGrhaSeat": 53
+      "busGrhaSeat": 35
     },
     {
       "nama": "Shahila Petricia",
@@ -1177,7 +1177,7 @@
         16
       ],
       "busSeat": 21,
-      "busGrhaSeat": 11
+      "busGrhaSeat": 1
     },
     {
       "nama": "Ade Aulia Pramudhita",
@@ -1192,7 +1192,7 @@
         17
       ],
       "busSeat": 3,
-      "busGrhaSeat": 16
+      "busGrhaSeat": 5
     },
     {
       "nama": "Raden Roro Almira Mulia Savitri",
@@ -1201,13 +1201,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 41,
       "asbGroups": [
         3
       ],
       "busSeat": 13,
-      "busGrhaSeat": 25
+      "busGrhaSeat": 17
     },
     {
       "nama": "Tri Mei Apta Arjanti",
@@ -1216,13 +1216,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 23,
       "asbGroups": [
         9
       ],
       "busSeat": 12,
-      "busGrhaSeat": 43
+      "busGrhaSeat": 42
     },
     {
       "nama": "Finastika Khoirunisa",
@@ -1237,7 +1237,7 @@
         8
       ],
       "busSeat": 25,
-      "busGrhaSeat": 26
+      "busGrhaSeat": 48
     },
     {
       "nama": "Sabrina Nuraida Sasongko",
@@ -1246,13 +1246,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 8,
       "asbGroups": [
         7
       ],
       "busSeat": 19,
-      "busGrhaSeat": 20
+      "busGrhaSeat": 45
     },
     {
       "nama": "Tiara Priskila Ester Lumi",
@@ -1261,13 +1261,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 49,
       "asbGroups": [
         10
       ],
       "busSeat": 24,
-      "busGrhaSeat": 55
+      "busGrhaSeat": 28
     },
     {
       "nama": "Faradilla Dwi Aryani",
@@ -1282,7 +1282,7 @@
         18
       ],
       "busSeat": 16,
-      "busGrhaSeat": 29
+      "busGrhaSeat": 4
     },
     {
       "nama": "Daffa Ailla Ardika",
@@ -1291,13 +1291,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 3,
       "asbGroups": [
         7
       ],
       "busSeat": 16,
-      "busGrhaSeat": 17
+      "busGrhaSeat": 20
     },
     {
       "nama": "Imelda Andriani Komala",
@@ -1306,13 +1306,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 16,
       "asbGroups": [
         17
       ],
       "busSeat": 4,
-      "busGrhaSeat": 17
+      "busGrhaSeat": 21
     },
     {
       "nama": "Zahrani Dwi Aryanti",
@@ -1321,13 +1321,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 4",
       "meja": 36,
       "asbGroups": [
         23
       ],
       "busSeat": 31,
-      "busGrhaSeat": 31
+      "busGrhaSeat": 43
     },
     {
       "nama": "Alwiyah Mulachela",
@@ -1336,13 +1336,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 33,
       "asbGroups": [
         15
       ],
       "busSeat": 2,
-      "busGrhaSeat": 45
+      "busGrhaSeat": 29
     },
     {
       "nama": "Ranthy Vitria Wijaksana",
@@ -1351,13 +1351,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 39,
       "asbGroups": [
         22
       ],
       "busSeat": 31,
-      "busGrhaSeat": 21
+      "busGrhaSeat": 24
     },
     {
       "nama": "Nabila Ayu Az Zahra",
@@ -1372,7 +1372,7 @@
         25
       ],
       "busSeat": 30,
-      "busGrhaSeat": 48
+      "busGrhaSeat": 5
     },
     {
       "nama": "Kayla Garnetha Natania",
@@ -1381,13 +1381,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 30,
       "asbGroups": [
         9
       ],
       "busSeat": 8,
-      "busGrhaSeat": 39
+      "busGrhaSeat": 51
     },
     {
       "nama": "Fanisa Zahira Priyanka",
@@ -1402,7 +1402,7 @@
         11
       ],
       "busSeat": 8,
-      "busGrhaSeat": 8
+      "busGrhaSeat": 22
     },
     {
       "nama": "Sharrin Nessia Maulida",
@@ -1411,13 +1411,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 43,
       "asbGroups": [
         2
       ],
       "busSeat": 10,
-      "busGrhaSeat": 22
+      "busGrhaSeat": 10
     },
     {
       "nama": "Nayla Rizka Nurfadilla Parma",
@@ -1432,7 +1432,7 @@
         18
       ],
       "busSeat": 21,
-      "busGrhaSeat": 34
+      "busGrhaSeat": 49
     },
     {
       "nama": "Syifa Nabila Dyanto",
@@ -1441,13 +1441,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 11,
       "asbGroups": [
         21
       ],
       "busSeat": 20,
-      "busGrhaSeat": 10
+      "busGrhaSeat": 32
     },
     {
       "nama": "Alicia Andiayani Anugerah Riswanto",
@@ -1456,13 +1456,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 48,
       "asbGroups": [
         14
       ],
       "busSeat": 13,
-      "busGrhaSeat": 34
+      "busGrhaSeat": 9
     },
     {
       "nama": "Alaicha Rahmadhania Putri Wibisono",
@@ -1471,13 +1471,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 5",
       "meja": 21,
       "asbGroups": [
         20
       ],
       "busSeat": 2,
-      "busGrhaSeat": 45
+      "busGrhaSeat": 14
     },
     {
       "nama": "Chesya Adelya",
@@ -1492,7 +1492,7 @@
         14
       ],
       "busSeat": 15,
-      "busGrhaSeat": 36
+      "busGrhaSeat": 15
     },
     {
       "nama": "Aqila Bahiratul Hakimah",
@@ -1501,13 +1501,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 40,
       "asbGroups": [
         16
       ],
       "busSeat": 14,
-      "busGrhaSeat": 4
+      "busGrhaSeat": 46
     },
     {
       "nama": "Faathimah Annaafiah",
@@ -1516,13 +1516,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 35,
       "asbGroups": [
         20
       ],
       "busSeat": 4,
-      "busGrhaSeat": 47
+      "busGrhaSeat": 25
     },
     {
       "nama": "Ghina Naila Lestari",
@@ -1531,13 +1531,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 26,
       "asbGroups": [
         16
       ],
       "busSeat": 12,
-      "busGrhaSeat": 2
+      "busGrhaSeat": 6
     },
     {
       "nama": "Aurelia Mecca Andjani",
@@ -1546,13 +1546,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 5,
       "asbGroups": [
         18
       ],
       "busSeat": 14,
-      "busGrhaSeat": 27
+      "busGrhaSeat": 30
     },
     {
       "nama": "Shafa Feby Ayuningtyas",
@@ -1561,13 +1561,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 29,
       "asbGroups": [
         6
       ],
       "busSeat": 31,
-      "busGrhaSeat": 12
+      "busGrhaSeat": 37
     },
     {
       "nama": "Nur Junita",
@@ -1576,13 +1576,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 4",
       "meja": 6,
       "asbGroups": [
         23
       ],
       "busSeat": 27,
-      "busGrhaSeat": 27
+      "busGrhaSeat": 41
     },
     {
       "nama": "Habiba Rodhiana",
@@ -1591,13 +1591,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 4",
       "meja": 32,
       "asbGroups": [
         21
       ],
       "busSeat": 17,
-      "busGrhaSeat": 7
+      "busGrhaSeat": 44
     },
     {
       "nama": "Anggita Sukma Anggun Simbolon",
@@ -1606,13 +1606,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 1",
       "meja": 2,
       "asbGroups": [
         16
       ],
       "busSeat": 13,
-      "busGrhaSeat": 3
+      "busGrhaSeat": 6
     },
     {
       "nama": "Syifa Azzahra",
@@ -1621,13 +1621,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 11,
       "asbGroups": [
         25
       ],
       "busSeat": 34,
-      "busGrhaSeat": 52
+      "busGrhaSeat": 37
     },
     {
       "nama": "Bunga Adelya Novianti",
@@ -1642,7 +1642,7 @@
         11
       ],
       "busSeat": 7,
-      "busGrhaSeat": 7
+      "busGrhaSeat": 26
     },
     {
       "nama": "Rahma Rizqia",
@@ -1651,13 +1651,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 12,
       "asbGroups": [
         20
       ],
       "busSeat": 8,
-      "busGrhaSeat": 51
+      "busGrhaSeat": 38
     },
     {
       "nama": "Safna Maulida",
@@ -1666,13 +1666,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 42,
       "asbGroups": [
         3
       ],
       "busSeat": 16,
-      "busGrhaSeat": 28
+      "busGrhaSeat": 48
     },
     {
       "nama": "Daleya Fakhrun Nisa",
@@ -1687,7 +1687,7 @@
         12
       ],
       "busSeat": 16,
-      "busGrhaSeat": 16
+      "busGrhaSeat": 47
     },
     {
       "nama": "Brikita Rahel Silaban",
@@ -1696,13 +1696,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 33,
       "asbGroups": [
         1
       ],
       "busSeat": 3,
-      "busGrhaSeat": 2
+      "busGrhaSeat": 52
     },
     {
       "nama": "Vallerin Maleachi Sumbayak",
@@ -1711,13 +1711,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 4,
       "asbGroups": [
         1
       ],
       "busSeat": 13,
-      "busGrhaSeat": 12
+      "busGrhaSeat": 52
     },
     {
       "nama": "Mulan Reihat En Nejad",
@@ -1726,13 +1726,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 37,
       "asbGroups": [
         18
       ],
       "busSeat": 19,
-      "busGrhaSeat": 32
+      "busGrhaSeat": 10
     },
     {
       "nama": "Syifa Rajiih",
@@ -1741,7 +1741,7 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 1",
       "meja": 46,
       "asbGroups": [
         20
@@ -1756,13 +1756,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 43,
       "asbGroups": [
         9
       ],
       "busSeat": 13,
-      "busGrhaSeat": 44
+      "busGrhaSeat": 23
     },
     {
       "nama": "Yoja Anjarwatussolekah",
@@ -1771,13 +1771,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 4",
       "meja": 49,
       "asbGroups": [
         25
       ],
       "busSeat": 35,
-      "busGrhaSeat": 53
+      "busGrhaSeat": 25
     },
     {
       "nama": "Nafisha Prita Aurellya",
@@ -1792,7 +1792,7 @@
         22
       ],
       "busSeat": 29,
-      "busGrhaSeat": 19
+      "busGrhaSeat": 39
     },
     {
       "nama": "Sinta Bella Wati",
@@ -1807,7 +1807,7 @@
         16
       ],
       "busSeat": 22,
-      "busGrhaSeat": 12
+      "busGrhaSeat": 53
     },
     {
       "nama": "Nyi Panca Maulidya",
@@ -1816,13 +1816,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 36,
       "asbGroups": [
         20
       ],
       "busSeat": 7,
-      "busGrhaSeat": 50
+      "busGrhaSeat": 31
     },
     {
       "nama": "Suci Maharani",
@@ -1831,13 +1831,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 19,
       "asbGroups": [
         17
       ],
       "busSeat": 11,
-      "busGrhaSeat": 24
+      "busGrhaSeat": 7
     },
     {
       "nama": "Adeyla Okta Ramadhani",
@@ -1846,13 +1846,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 7,
       "asbGroups": [
         11
       ],
       "busSeat": 3,
-      "busGrhaSeat": 3
+      "busGrhaSeat": 39
     },
     {
       "nama": "Febriana Nur Hidayah",
@@ -1861,13 +1861,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 1",
       "meja": 47,
       "asbGroups": [
         18
       ],
       "busSeat": 17,
-      "busGrhaSeat": 30
+      "busGrhaSeat": 5
     },
     {
       "nama": "Lusia Ira Widya",
@@ -1876,13 +1876,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 43,
       "asbGroups": [
         6
       ],
       "busSeat": 28,
-      "busGrhaSeat": 9
+      "busGrhaSeat": 37
     },
     {
       "nama": "Vinon Apip Pranata",
@@ -1897,7 +1897,7 @@
         13
       ],
       "busSeat": 10,
-      "busGrhaSeat": 31
+      "busGrhaSeat": 51
     },
     {
       "nama": "Betaria Martogi Siregar",
@@ -1906,13 +1906,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 3",
       "meja": 21,
       "asbGroups": [
         9
       ],
       "busSeat": 2,
-      "busGrhaSeat": 33
+      "busGrhaSeat": 37
     },
     {
       "nama": "Nashriyyah Nur Imani",
@@ -1927,7 +1927,7 @@
         2
       ],
       "busSeat": 6,
-      "busGrhaSeat": 18
+      "busGrhaSeat": 7
     },
     {
       "nama": "Belvana Khansa Ramadhani",
@@ -1942,7 +1942,7 @@
         9
       ],
       "busSeat": 6,
-      "busGrhaSeat": 37
+      "busGrhaSeat": 54
     },
     {
       "nama": "Sadira Rafa Amalia",
@@ -1951,13 +1951,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 11,
       "asbGroups": [
         6
       ],
       "busSeat": 21,
-      "busGrhaSeat": 2
+      "busGrhaSeat": 21
     },
     {
       "nama": "Tessa B.l. Manurung",
@@ -1966,13 +1966,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 26,
       "asbGroups": [
         4
       ],
       "busSeat": 26,
-      "busGrhaSeat": 44
+      "busGrhaSeat": 28
     },
     {
       "nama": "Ayunisa Hafsari Ningsih",
@@ -1996,13 +1996,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 15,
       "asbGroups": [
         13
       ],
       "busSeat": 6,
-      "busGrhaSeat": 27
+      "busGrhaSeat": 18
     },
     {
       "nama": "Carissa Dea Lova Br. Purba",
@@ -2017,7 +2017,7 @@
         24
       ],
       "busSeat": 25,
-      "busGrhaSeat": 35
+      "busGrhaSeat": 19
     },
     {
       "nama": "Chelsea Aulia Cahyono",
@@ -2032,7 +2032,7 @@
         22
       ],
       "busSeat": 25,
-      "busGrhaSeat": 15
+      "busGrhaSeat": 53
     },
     {
       "nama": "Shapna Nindri Ganesti",
@@ -2041,13 +2041,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 3,
       "asbGroups": [
         1
       ],
       "busSeat": 12,
-      "busGrhaSeat": 11
+      "busGrhaSeat": 15
     },
     {
       "nama": "Megan Madeeha",
@@ -2062,7 +2062,7 @@
         21
       ],
       "busSeat": 18,
-      "busGrhaSeat": 8
+      "busGrhaSeat": 12
     },
     {
       "nama": "Wa Safariana",
@@ -2071,13 +2071,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 4,
       "asbGroups": [
         7
       ],
       "busSeat": 22,
-      "busGrhaSeat": 23
+      "busGrhaSeat": 36
     },
     {
       "nama": "Suci Ramadhani Siregar",
@@ -2086,13 +2086,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 49,
       "asbGroups": [
         13
       ],
       "busSeat": 8,
-      "busGrhaSeat": 29
+      "busGrhaSeat": 3
     },
     {
       "nama": "Aniq Rahma Aisyina",
@@ -2101,13 +2101,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 28,
       "asbGroups": [
         12
       ],
       "busSeat": 13,
-      "busGrhaSeat": 13
+      "busGrhaSeat": 12
     },
     {
       "nama": "Faiza Tika Aulia Arifin",
@@ -2116,13 +2116,13 @@
       "wisma": "Wisma 3",
       "jk": "P",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 24,
       "asbGroups": [
         15
       ],
       "busSeat": 5,
-      "busGrhaSeat": 48
+      "busGrhaSeat": 47
     },
     {
       "nama": "Laudya Shela Pangaribuan",
@@ -2137,7 +2137,7 @@
         7
       ],
       "busSeat": 12,
-      "busGrhaSeat": 13
+      "busGrhaSeat": 51
     },
     {
       "nama": "Marvien Lee",
@@ -2146,13 +2146,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 42,
       "asbGroups": [
         24
       ],
       "busSeat": 28,
-      "busGrhaSeat": 38
+      "busGrhaSeat": 12
     },
     {
       "nama": "Waiel Rahid",
@@ -2161,13 +2161,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 40,
       "asbGroups": [
         3
       ],
       "busSeat": 20,
-      "busGrhaSeat": 32
+      "busGrhaSeat": 18
     },
     {
       "nama": "Hafizh Naufal Fahrizaldy",
@@ -2176,13 +2176,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 29,
       "asbGroups": [
         12
       ],
       "busSeat": 17,
-      "busGrhaSeat": 17
+      "busGrhaSeat": 2
     },
     {
       "nama": "Raydhan Faza",
@@ -2191,13 +2191,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 50,
       "asbGroups": [
         25
       ],
       "busSeat": 33,
-      "busGrhaSeat": 51
+      "busGrhaSeat": 39
     },
     {
       "nama": "Hardian Akhsan Irawan",
@@ -2206,13 +2206,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 45,
       "asbGroups": [
         14
       ],
       "busSeat": 17,
-      "busGrhaSeat": 38
+      "busGrhaSeat": 10
     },
     {
       "nama": "Farhan Fariz Rizqullah",
@@ -2221,13 +2221,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 34,
       "asbGroups": [
         19
       ],
       "busSeat": 25,
-      "busGrhaSeat": 37
+      "busGrhaSeat": 36
     },
     {
       "nama": "Muhammad Dzaky Al Ghazy",
@@ -2242,7 +2242,7 @@
         23
       ],
       "busSeat": 22,
-      "busGrhaSeat": 22
+      "busGrhaSeat": 25
     },
     {
       "nama": "Fajri Islami Akbar",
@@ -2257,7 +2257,7 @@
         18
       ],
       "busSeat": 15,
-      "busGrhaSeat": 28
+      "busGrhaSeat": 32
     },
     {
       "nama": "Igreya Hapukh Perdana Ginting",
@@ -2266,7 +2266,7 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 21,
       "asbGroups": [
         19
@@ -2287,7 +2287,7 @@
         5
       ],
       "busSeat": 5,
-      "busGrhaSeat": 50
+      "busGrhaSeat": 30
     },
     {
       "nama": "Keimal Syah Tawurutubun",
@@ -2296,13 +2296,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 33,
       "asbGroups": [
         12
       ],
       "busSeat": 12,
-      "busGrhaSeat": 12
+      "busGrhaSeat": 47
     },
     {
       "nama": "Teguh Iman Saputra",
@@ -2317,7 +2317,7 @@
         5
       ],
       "busSeat": 11,
-      "busGrhaSeat": 56
+      "busGrhaSeat": 11
     },
     {
       "nama": "Rio Apriyansyah",
@@ -2332,7 +2332,7 @@
         4
       ],
       "busSeat": 23,
-      "busGrhaSeat": 41
+      "busGrhaSeat": 52
     },
     {
       "nama": "Yoanes De Britto Anthony Aksama",
@@ -2347,7 +2347,7 @@
         19
       ],
       "busSeat": 31,
-      "busGrhaSeat": 43
+      "busGrhaSeat": 47
     },
     {
       "nama": "Muhammad Brian Maulana Adiarto",
@@ -2356,13 +2356,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 5",
       "meja": 32,
       "asbGroups": [
         20
       ],
       "busSeat": 5,
-      "busGrhaSeat": 48
+      "busGrhaSeat": 2
     },
     {
       "nama": "Niko Panggabean",
@@ -2371,13 +2371,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 32,
       "asbGroups": [
         25
       ],
       "busSeat": 32,
-      "busGrhaSeat": 50
+      "busGrhaSeat": 48
     },
     {
       "nama": "Zulhafiz Al Bukhory",
@@ -2386,13 +2386,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 25,
       "asbGroups": [
         11
       ],
       "busSeat": 11,
-      "busGrhaSeat": 11
+      "busGrhaSeat": 9
     },
     {
       "nama": "Muhammad Bona Satya Pratama",
@@ -2401,13 +2401,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 39,
       "asbGroups": [
         11
       ],
       "busSeat": 2,
-      "busGrhaSeat": 2
+      "busGrhaSeat": 42
     },
     {
       "nama": "Aburizal Nuraulia Ikhsan",
@@ -2416,13 +2416,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 27,
       "asbGroups": [
         6
       ],
       "busSeat": 22,
-      "busGrhaSeat": 3
+      "busGrhaSeat": 10
     },
     {
       "nama": "Tisna Prima Ramadhan",
@@ -2431,13 +2431,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 5",
       "meja": 44,
       "asbGroups": [
         17
       ],
       "busSeat": 10,
-      "busGrhaSeat": 23
+      "busGrhaSeat": 6
     },
     {
       "nama": "Arjuna Prawira Jaya Diningrat",
@@ -2446,13 +2446,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 45,
       "asbGroups": [
         11
       ],
       "busSeat": 5,
-      "busGrhaSeat": 5
+      "busGrhaSeat": 20
     },
     {
       "nama": "Muhamad Lukman Hakim",
@@ -2461,13 +2461,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 20,
       "asbGroups": [
         24
       ],
       "busSeat": 29,
-      "busGrhaSeat": 39
+      "busGrhaSeat": 15
     },
     {
       "nama": "Mukhammad Abdul Zunus",
@@ -2476,13 +2476,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 40,
       "asbGroups": [
         6
       ],
       "busSeat": 30,
-      "busGrhaSeat": 11
+      "busGrhaSeat": 51
     },
     {
       "nama": "Prasetya Angga Saputra",
@@ -2491,13 +2491,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 4",
       "meja": 27,
       "asbGroups": [
         23
       ],
       "busSeat": 28,
-      "busGrhaSeat": 28
+      "busGrhaSeat": 17
     },
     {
       "nama": "Markus Nababan",
@@ -2506,13 +2506,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 19,
       "asbGroups": [
         4
       ],
       "busSeat": 22,
-      "busGrhaSeat": 40
+      "busGrhaSeat": 41
     },
     {
       "nama": "Raden Naufal Al Fikri",
@@ -2527,7 +2527,7 @@
         2
       ],
       "busSeat": 8,
-      "busGrhaSeat": 20
+      "busGrhaSeat": 50
     },
     {
       "nama": "Taufiq Sadri",
@@ -2536,13 +2536,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 49,
       "asbGroups": [
         10
       ],
       "busSeat": 23,
-      "busGrhaSeat": 54
+      "busGrhaSeat": 32
     },
     {
       "nama": "Ramadhani Anwar",
@@ -2551,13 +2551,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 22,
       "asbGroups": [
         23
       ],
       "busSeat": 30,
-      "busGrhaSeat": 30
+      "busGrhaSeat": 15
     },
     {
       "nama": "Ramzie Dwiki Firnanda",
@@ -2566,13 +2566,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 48,
       "asbGroups": [
         1
       ],
       "busSeat": 10,
-      "busGrhaSeat": 9
+      "busGrhaSeat": 19
     },
     {
       "nama": "Arya Zidan Zidnafan",
@@ -2581,13 +2581,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 19,
       "asbGroups": [
         20
       ],
       "busSeat": 3,
-      "busGrhaSeat": 46
+      "busGrhaSeat": 14
     },
     {
       "nama": "Guido Owen Banaorudu Moho",
@@ -2596,13 +2596,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 15,
       "asbGroups": [
         21
       ],
       "busSeat": 12,
-      "busGrhaSeat": 2
+      "busGrhaSeat": 22
     },
     {
       "nama": "Mochamad Ramadhan Aditya Rachman",
@@ -2611,13 +2611,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 10,
       "asbGroups": [
         3
       ],
       "busSeat": 12,
-      "busGrhaSeat": 24
+      "busGrhaSeat": 33
     },
     {
       "nama": "Andika Alfiano",
@@ -2626,13 +2626,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 7,
       "asbGroups": [
         6
       ],
       "busSeat": 23,
-      "busGrhaSeat": 4
+      "busGrhaSeat": 16
     },
     {
       "nama": "Farrel Rayhan Sudiana",
@@ -2641,13 +2641,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 8,
       "asbGroups": [
         21
       ],
       "busSeat": 16,
-      "busGrhaSeat": 6
+      "busGrhaSeat": 33
     },
     {
       "nama": "Immanuel Rafael Doa Ginting",
@@ -2656,13 +2656,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 3",
       "meja": 17,
       "asbGroups": [
         6
       ],
       "busSeat": 27,
-      "busGrhaSeat": 8
+      "busGrhaSeat": 18
     },
     {
       "nama": "Arif Febianto",
@@ -2677,7 +2677,7 @@
         1
       ],
       "busSeat": 6,
-      "busGrhaSeat": 5
+      "busGrhaSeat": 42
     },
     {
       "nama": "Boston Sagala",
@@ -2686,13 +2686,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 22,
       "asbGroups": [
         4
       ],
       "busSeat": 18,
-      "busGrhaSeat": 36
+      "busGrhaSeat": 52
     },
     {
       "nama": "Mahmud",
@@ -2701,13 +2701,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 4",
       "meja": 37,
       "asbGroups": [
         25
       ],
       "busSeat": 28,
-      "busGrhaSeat": 46
+      "busGrhaSeat": 2
     },
     {
       "nama": "Fabio Firmani",
@@ -2722,7 +2722,7 @@
         9
       ],
       "busSeat": 7,
-      "busGrhaSeat": 38
+      "busGrhaSeat": 34
     },
     {
       "nama": "Anggi Ilwansyah",
@@ -2737,7 +2737,7 @@
         9
       ],
       "busSeat": 3,
-      "busGrhaSeat": 34
+      "busGrhaSeat": 10
     },
     {
       "nama": "Mohammad Zanny",
@@ -2746,13 +2746,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 15,
       "asbGroups": [
         2
       ],
       "busSeat": 4,
-      "busGrhaSeat": 16
+      "busGrhaSeat": 7
     },
     {
       "nama": "Nadif Imam Febian",
@@ -2761,13 +2761,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 11,
       "asbGroups": [
         1
       ],
       "busSeat": 9,
-      "busGrhaSeat": 8
+      "busGrhaSeat": 27
     },
     {
       "nama": "Bryan Nathanael Saragih",
@@ -2776,13 +2776,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 17,
       "asbGroups": [
         22
       ],
       "busSeat": 24,
-      "busGrhaSeat": 14
+      "busGrhaSeat": 50
     },
     {
       "nama": "Muhammad Kafa Billah",
@@ -2791,13 +2791,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 7,
       "asbGroups": [
         8
       ],
       "busSeat": 28,
-      "busGrhaSeat": 29
+      "busGrhaSeat": 43
     },
     {
       "nama": "Aidil Tegar Ramadhani",
@@ -2806,13 +2806,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 1",
       "meja": 17,
       "asbGroups": [
         20
       ],
       "busSeat": 1,
-      "busGrhaSeat": 44
+      "busGrhaSeat": 17
     },
     {
       "nama": "Firsto Al Kautsar Jagad Kurniaji",
@@ -2821,13 +2821,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 16,
       "asbGroups": [
         13
       ],
       "busSeat": 4,
-      "busGrhaSeat": 25
+      "busGrhaSeat": 27
     },
     {
       "nama": "Hastantio Ridhwandi Adam",
@@ -2836,13 +2836,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 37,
       "asbGroups": [
         4
       ],
       "busSeat": 20,
-      "busGrhaSeat": 38
+      "busGrhaSeat": 45
     },
     {
       "nama": "Rafiudin Al Hamidy",
@@ -2851,13 +2851,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 44,
       "asbGroups": [
         15
       ],
       "busSeat": 1,
-      "busGrhaSeat": 44
+      "busGrhaSeat": 33
     },
     {
       "nama": "Diky Indra Permana",
@@ -2866,13 +2866,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 15,
       "asbGroups": [
         5
       ],
       "busSeat": 6,
-      "busGrhaSeat": 51
+      "busGrhaSeat": 26
     },
     {
       "nama": "Danis Fakhrul Arifin",
@@ -2881,13 +2881,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 38,
       "asbGroups": [
         7
       ],
       "busSeat": 17,
-      "busGrhaSeat": 18
+      "busGrhaSeat": 30
     },
     {
       "nama": "Fauzi Fadhlurrohman",
@@ -2896,13 +2896,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 14,
       "asbGroups": [
         5
       ],
       "busSeat": 7,
-      "busGrhaSeat": 52
+      "busGrhaSeat": 11
     },
     {
       "nama": "Salman Al Farisi",
@@ -2911,13 +2911,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 20,
       "asbGroups": [
         16
       ],
       "busSeat": 20,
-      "busGrhaSeat": 10
+      "busGrhaSeat": 45
     },
     {
       "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
@@ -2926,13 +2926,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 10,
       "asbGroups": [
         14
       ],
       "busSeat": 20,
-      "busGrhaSeat": 41
+      "busGrhaSeat": 8
     },
     {
       "nama": "Muhammad Qolbi Imansyah",
@@ -2941,13 +2941,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 13,
       "asbGroups": [
         2
       ],
       "busSeat": 5,
-      "busGrhaSeat": 17
+      "busGrhaSeat": 44
     },
     {
       "nama": "Muhammad Fathur Sabila",
@@ -2956,13 +2956,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 3",
       "meja": 9,
       "asbGroups": [
         8
       ],
       "busSeat": 27,
-      "busGrhaSeat": 28
+      "busGrhaSeat": 13
     },
     {
       "nama": "Rafi Adi Prapta Taufik",
@@ -2971,13 +2971,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 6,
       "asbGroups": [
         14
       ],
       "busSeat": 21,
-      "busGrhaSeat": 42
+      "busGrhaSeat": 28
     },
     {
       "nama": "Faiz Rahmatullah",
@@ -2986,13 +2986,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 30,
       "asbGroups": [
         3
       ],
       "busSeat": 11,
-      "busGrhaSeat": 23
+      "busGrhaSeat": 2
     },
     {
       "nama": "Fathu Royan Alkayisa",
@@ -3001,13 +3001,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 17,
       "asbGroups": [
         14
       ],
       "busSeat": 12,
-      "busGrhaSeat": 33
+      "busGrhaSeat": 11
     },
     {
       "nama": "Raihan Dwindra Kusuma",
@@ -3016,7 +3016,7 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 42,
       "asbGroups": [
         15
@@ -3031,13 +3031,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 19,
       "asbGroups": [
         16
       ],
       "busSeat": 23,
-      "busGrhaSeat": 13
+      "busGrhaSeat": 9
     },
     {
       "nama": "Ardi Maulana Ahmad",
@@ -3046,14 +3046,14 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 9,
       "asbGroups": [
         13,
         14
       ],
       "busSeat": 22,
-      "busGrhaSeat": 43
+      "busGrhaSeat": 23
     },
     {
       "nama": "Muhammad Febriansyah Rizqiamaluddin",
@@ -3062,13 +3062,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 3",
       "meja": 7,
       "asbGroups": [
         6
       ],
       "busSeat": 29,
-      "busGrhaSeat": 10
+      "busGrhaSeat": 11
     },
     {
       "nama": "Satria Panjie Kelana",
@@ -3077,13 +3077,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 3",
       "meja": 20,
       "asbGroups": [
         7
       ],
       "busSeat": 20,
-      "busGrhaSeat": 21
+      "busGrhaSeat": 29
     },
     {
       "nama": "Fajar Aditya Suharto",
@@ -3092,13 +3092,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 36,
       "asbGroups": [
         13
       ],
       "busSeat": 3,
-      "busGrhaSeat": 24
+      "busGrhaSeat": 15
     },
     {
       "nama": "Nehan Ruwayfi Mika Rahil",
@@ -3113,7 +3113,7 @@
         8
       ],
       "busSeat": 29,
-      "busGrhaSeat": 30
+      "busGrhaSeat": 20
     },
     {
       "nama": "Muhammad Hafiz Rahman",
@@ -3128,7 +3128,7 @@
         15
       ],
       "busSeat": 8,
-      "busGrhaSeat": 51
+      "busGrhaSeat": 20
     },
     {
       "nama": "Andharu Daffa Aji",
@@ -3137,13 +3137,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 4",
       "meja": 38,
       "asbGroups": [
         11
       ],
       "busSeat": 4,
-      "busGrhaSeat": 4
+      "busGrhaSeat": 26
     },
     {
       "nama": "Juneo Caesar Azis Wibowo",
@@ -3152,13 +3152,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 21,
       "asbGroups": [
         19
       ],
       "busSeat": 28,
-      "busGrhaSeat": 40
+      "busGrhaSeat": 17
     },
     {
       "nama": "Mohammad Khanif Nur Khannan",
@@ -3167,13 +3167,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 50,
       "asbGroups": [
         16
       ],
       "busSeat": 16,
-      "busGrhaSeat": 6
+      "busGrhaSeat": 3
     },
     {
       "nama": "Ahmad Irsyaduddin Brillianto",
@@ -3188,7 +3188,7 @@
         18
       ],
       "busSeat": 12,
-      "busGrhaSeat": 25
+      "busGrhaSeat": 7
     },
     {
       "nama": "Muhammad Syafrie Agung Handaya",
@@ -3197,13 +3197,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 23,
       "asbGroups": [
         17
       ],
       "busSeat": 6,
-      "busGrhaSeat": 19
+      "busGrhaSeat": 1
     },
     {
       "nama": "Michael Joe Feris Siahaan",
@@ -3212,13 +3212,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 1",
       "meja": 16,
       "asbGroups": [
         10
       ],
       "busSeat": 14,
-      "busGrhaSeat": 45
+      "busGrhaSeat": 46
     },
     {
       "nama": "Fakhri Galih Syaefudin",
@@ -3227,13 +3227,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 18,
       "asbGroups": [
         22
       ],
       "busSeat": 26,
-      "busGrhaSeat": 16
+      "busGrhaSeat": 24
     },
     {
       "nama": "Iko Nugroho",
@@ -3248,7 +3248,7 @@
         7
       ],
       "busSeat": 18,
-      "busGrhaSeat": 19
+      "busGrhaSeat": 4
     },
     {
       "nama": "Nico Virya Ananta",
@@ -3257,13 +3257,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 14,
       "asbGroups": [
         16
       ],
       "busSeat": 19,
-      "busGrhaSeat": 9
+      "busGrhaSeat": 16
     },
     {
       "nama": "Jajik Pangestu",
@@ -3272,13 +3272,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 26,
       "asbGroups": [
         12
       ],
       "busSeat": 18,
-      "busGrhaSeat": 18
+      "busGrhaSeat": 53
     },
     {
       "nama": "Tepidi Tibakoto",
@@ -3287,13 +3287,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 45,
       "asbGroups": [
         8
       ],
       "busSeat": 31,
-      "busGrhaSeat": 32
+      "busGrhaSeat": 30
     },
     {
       "nama": "Mourlen Lm. Situmorang",
@@ -3302,13 +3302,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 8,
       "asbGroups": [
         22
       ],
       "busSeat": 22,
-      "busGrhaSeat": 12
+      "busGrhaSeat": 8
     },
     {
       "nama": "Fadly Nabil Liantama",
@@ -3323,7 +3323,7 @@
         21
       ],
       "busSeat": 14,
-      "busGrhaSeat": 4
+      "busGrhaSeat": 1
     },
     {
       "nama": "Febrion Caviezel Lumban Batu",
@@ -3332,13 +3332,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 3,
       "asbGroups": [
         6
       ],
       "busSeat": 24,
-      "busGrhaSeat": 5
+      "busGrhaSeat": 51
     },
     {
       "nama": "Raihan Al Farizi",
@@ -3347,13 +3347,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 48,
       "asbGroups": [
         3
       ],
       "busSeat": 14,
-      "busGrhaSeat": 26
+      "busGrhaSeat": 24
     },
     {
       "nama": "Rofil Ramdani",
@@ -3362,13 +3362,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 46,
       "asbGroups": [
         4
       ],
       "busSeat": 24,
-      "busGrhaSeat": 42
+      "busGrhaSeat": 23
     },
     {
       "nama": "Muhammad Dwi Rama",
@@ -3377,13 +3377,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 12,
       "asbGroups": [
         11
       ],
       "busSeat": 9,
-      "busGrhaSeat": 9
+      "busGrhaSeat": 22
     },
     {
       "nama": "Muhamad Fibril Abhigail",
@@ -3392,13 +3392,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 31,
       "asbGroups": [
         12
       ],
       "busSeat": 19,
-      "busGrhaSeat": 19
+      "busGrhaSeat": 32
     },
     {
       "nama": "Sulthan Rafi Albasith",
@@ -3407,13 +3407,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 4,
       "asbGroups": [
         13
       ],
       "busSeat": 9,
-      "busGrhaSeat": 30
+      "busGrhaSeat": 35
     },
     {
       "nama": "Danial Ghazi Arsyad",
@@ -3422,13 +3422,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 41,
       "asbGroups": [
         15
       ],
       "busSeat": 11,
-      "busGrhaSeat": 54
+      "busGrhaSeat": 33
     },
     {
       "nama": "Jonathan Cristofel Siburian",
@@ -3437,13 +3437,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 5",
       "meja": 10,
       "asbGroups": [
         15
       ],
       "busSeat": 6,
-      "busGrhaSeat": 49
+      "busGrhaSeat": 4
     },
     {
       "nama": "Muhammad Salman Alfauzan Dudayev",
@@ -3452,13 +3452,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 1",
       "meja": 39,
       "asbGroups": [
         20
       ],
       "busSeat": 6,
-      "busGrhaSeat": 49
+      "busGrhaSeat": 13
     },
     {
       "nama": "Ahdan Rozakun Nawafi",
@@ -3473,7 +3473,7 @@
         10
       ],
       "busSeat": 15,
-      "busGrhaSeat": 46
+      "busGrhaSeat": 5
     },
     {
       "nama": "Muhammad Ulinnuha",
@@ -3482,13 +3482,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 34,
       "asbGroups": [
         9
       ],
       "busSeat": 10,
-      "busGrhaSeat": 41
+      "busGrhaSeat": 20
     },
     {
       "nama": "Muhammad Adif Febrian",
@@ -3497,13 +3497,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 41,
       "asbGroups": [
         16
       ],
       "busSeat": 17,
-      "busGrhaSeat": 7
+      "busGrhaSeat": 44
     },
     {
       "nama": "Azril Fahmiardi",
@@ -3512,13 +3512,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 3",
       "meja": 25,
       "asbGroups": [
         10
       ],
       "busSeat": 18,
-      "busGrhaSeat": 49
+      "busGrhaSeat": 53
     },
     {
       "nama": "Mochamad Adi Krisnawan",
@@ -3533,7 +3533,7 @@
         17
       ],
       "busSeat": 1,
-      "busGrhaSeat": 14
+      "busGrhaSeat": 50
     },
     {
       "nama": "Mei Nor Hafizal",
@@ -3548,7 +3548,7 @@
         21
       ],
       "busSeat": 19,
-      "busGrhaSeat": 9
+      "busGrhaSeat": 34
     },
     {
       "nama": "Zacky Brayen Alversyah",
@@ -3557,13 +3557,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 2,
       "asbGroups": [
         2
       ],
       "busSeat": 2,
-      "busGrhaSeat": 14
+      "busGrhaSeat": 19
     },
     {
       "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
@@ -3572,13 +3572,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 1",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 16,
       "asbGroups": [
         2
       ],
       "busSeat": 3,
-      "busGrhaSeat": 15
+      "busGrhaSeat": 13
     },
     {
       "nama": "Absalom Sergio Aquero Rombon",
@@ -3587,13 +3587,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 2",
       "meja": 45,
       "asbGroups": [
         17
       ],
       "busSeat": 2,
-      "busGrhaSeat": 15
+      "busGrhaSeat": 1
     },
     {
       "nama": "Rizki Adnan Affandi",
@@ -3602,13 +3602,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 3",
       "meja": 28,
       "asbGroups": [
         1
       ],
       "busSeat": 11,
-      "busGrhaSeat": 10
+      "busGrhaSeat": 6
     },
     {
       "nama": "Candra Fradika Yoani",
@@ -3623,7 +3623,7 @@
         12
       ],
       "busSeat": 15,
-      "busGrhaSeat": 15
+      "busGrhaSeat": 49
     },
     {
       "nama": "Bintang Simparico",
@@ -3638,7 +3638,7 @@
         24
       ],
       "busSeat": 24,
-      "busGrhaSeat": 34
+      "busGrhaSeat": 38
     },
     {
       "nama": "Abdan Habib Bait Mahbubi",
@@ -3653,7 +3653,7 @@
         18
       ],
       "busSeat": 13,
-      "busGrhaSeat": 26
+      "busGrhaSeat": 46
     },
     {
       "nama": "Aqilla Sakhaa Ar Ridwan",
@@ -3662,13 +3662,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 43,
       "asbGroups": [
         25
       ],
       "busSeat": 25,
-      "busGrhaSeat": 43
+      "busGrhaSeat": 53
     },
     {
       "nama": "Muhammad Fatih Putra Nugraha",
@@ -3677,13 +3677,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 3",
       "meja": 15,
       "asbGroups": [
         18
       ],
       "busSeat": 18,
-      "busGrhaSeat": 31
+      "busGrhaSeat": 36
     },
     {
       "nama": "Al Fharidz Fajar Ramadhansyah",
@@ -3692,13 +3692,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 3",
       "meja": 9,
       "asbGroups": [
         7
       ],
       "busSeat": 14,
-      "busGrhaSeat": 15
+      "busGrhaSeat": 5
     },
     {
       "nama": "Hazel Tsaqif Arrizqy",
@@ -3707,13 +3707,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 16,
       "asbGroups": [
         23
       ],
       "busSeat": 25,
-      "busGrhaSeat": 25
+      "busGrhaSeat": 35
     },
     {
       "nama": "Mohammad Shan Athar Belmiro",
@@ -3722,13 +3722,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 2",
       "meja": 24,
       "asbGroups": [
         4
       ],
       "busSeat": 15,
-      "busGrhaSeat": 33
+      "busGrhaSeat": 43
     },
     {
       "nama": "Ardianto Simanjuntak",
@@ -3737,13 +3737,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 30,
       "asbGroups": [
         9
       ],
       "busSeat": 4,
-      "busGrhaSeat": 35
+      "busGrhaSeat": 16
     },
     {
       "nama": "M. Sulthon Syafiq Daniala Romli",
@@ -3752,13 +3752,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 5,
       "asbGroups": [
         1
       ],
       "busSeat": 8,
-      "busGrhaSeat": 7
+      "busGrhaSeat": 31
     },
     {
       "nama": "Resal Abdi Alhaqi",
@@ -3773,7 +3773,7 @@
         3
       ],
       "busSeat": 15,
-      "busGrhaSeat": 27
+      "busGrhaSeat": 25
     },
     {
       "nama": "Abdul Raziq",
@@ -3782,13 +3782,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": null,
       "meja": null,
       "asbGroups": [
         1
       ],
       "busSeat": 14,
-      "busGrhaSeat": 13
+      "busGrhaSeat": null
     },
     {
       "nama": "Akhdan Novrizal Tumanggor",
@@ -3797,13 +3797,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 2",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 5",
       "meja": 29,
       "asbGroups": [
         1
       ],
       "busSeat": 5,
-      "busGrhaSeat": 4
+      "busGrhaSeat": 21
     },
     {
       "nama": "Muhamad Febra Aqmal",
@@ -3818,7 +3818,7 @@
         17
       ],
       "busSeat": 5,
-      "busGrhaSeat": 18
+      "busGrhaSeat": 8
     },
     {
       "nama": "Benediktus Teti Nahak",
@@ -3827,13 +3827,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 11,
       "asbGroups": [
         24
       ],
       "busSeat": 23,
-      "busGrhaSeat": 33
+      "busGrhaSeat": 43
     },
     {
       "nama": "Tubagus Daiva Ardila",
@@ -3842,13 +3842,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 4",
       "meja": 1,
       "asbGroups": [
         10
       ],
       "busSeat": 25,
-      "busGrhaSeat": 56
+      "busGrhaSeat": 14
     },
     {
       "nama": "Aldo Firma Saragih",
@@ -3857,13 +3857,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 13,
       "asbGroups": [
         22
       ],
       "busSeat": 23,
-      "busGrhaSeat": 13
+      "busGrhaSeat": 35
     },
     {
       "nama": "Rio Ferdinand Munthe",
@@ -3872,13 +3872,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 3",
-      "busGrha": "Bus 1",
+      "busGrha": "Bus 4",
       "meja": 38,
       "asbGroups": [
         5
       ],
       "busSeat": 10,
-      "busGrhaSeat": 55
+      "busGrhaSeat": 45
     },
     {
       "nama": "Muhammad Naufal",
@@ -3887,13 +3887,14 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 5",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 1",
       "meja": 5,
       "asbGroups": [
         22
       ],
       "busSeat": 28,
-      "busGrhaSeat": 18
+      "busGrhaSeat": 3,
+      "busGrhaName": "Muhammad Naufal Khoiron"
     },
     {
       "nama": "Arris Ahmad Fadillah",
@@ -3902,13 +3903,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 4",
-      "busGrha": "Bus 2",
+      "busGrha": "Bus 5",
       "meja": 5,
       "asbGroups": [
         9
       ],
       "busSeat": 5,
-      "busGrhaSeat": 36
+      "busGrhaSeat": 46
     },
     {
       "nama": "Bimasakti Nayottama",
@@ -3917,13 +3918,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 8,
       "asbGroups": [
         14
       ],
       "busSeat": 14,
-      "busGrhaSeat": 35
+      "busGrhaSeat": 16
     },
     {
       "nama": "Putra Safira Mahardika",
@@ -3938,7 +3939,7 @@
         2
       ],
       "busSeat": 7,
-      "busGrhaSeat": 19
+      "busGrhaSeat": 49
     },
     {
       "nama": "Raden Putro Prakoso Rahmat",
@@ -3947,13 +3948,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 7",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 3",
       "meja": 16,
       "asbGroups": [
         23
       ],
       "busSeat": 29,
-      "busGrhaSeat": 29
+      "busGrhaSeat": 4
     },
     {
       "nama": "Nabil Faiz Pangestu",
@@ -3962,13 +3963,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 4",
+      "busGrha": "Bus 1",
       "meja": 40,
       "asbGroups": [
         16
       ],
       "busSeat": 18,
-      "busGrhaSeat": 8
+      "busGrhaSeat": 37
     },
     {
       "nama": "Fajar Dwi Saputra",
@@ -3977,13 +3978,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 8",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 6,
       "asbGroups": [
         24
       ],
       "busSeat": 27,
-      "busGrhaSeat": 37
+      "busGrhaSeat": 49
     },
     {
       "nama": "Rafiq Wahid Alifudin",
@@ -3992,13 +3993,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 1",
       "meja": 30,
       "asbGroups": [
         13
       ],
       "busSeat": 7,
-      "busGrhaSeat": 28
+      "busGrhaSeat": 38
     },
     {
       "nama": "Zia Zahron",
@@ -4007,13 +4008,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 6",
-      "busGrha": "Bus 3",
+      "busGrha": "Bus 2",
       "meja": 23,
       "asbGroups": [
         13
       ],
       "busSeat": 11,
-      "busGrhaSeat": 32
+      "busGrhaSeat": 9
     },
     {
       "nama": "Nathanael Aditya Nugraha",
@@ -4022,13 +4023,13 @@
       "wisma": "Wisma 2",
       "jk": "L",
       "bus": "Bus 9",
-      "busGrha": "Bus 5",
+      "busGrha": "Bus 2",
       "meja": 4,
       "asbGroups": [
         25
       ],
       "busSeat": 31,
-      "busGrhaSeat": 49
+      "busGrhaSeat": 23
     },
     {
       "nama": "Chiara Chantika Chairunisa",
@@ -4037,11 +4038,11 @@
       "wisma": null,
       "jk": "P",
       "bus": "Bus 4",
-      "busGrha": "Bus 4",
+      "busGrha": null,
       "meja": 19,
       "asbGroups": [],
       "busSeat": 26,
-      "busGrhaSeat": 55
+      "busGrhaSeat": null
     }
   ],
   "buses": [
@@ -5815,1491 +5816,1880 @@
       "number": 1,
       "operator": "Bin Ilyas",
       "capacity": 59,
-      "passengers": 59,
-      "participants": 55,
-      "foundation": 3,
+      "passengers": 55,
+      "participants": 54,
+      "foundation": 0,
       "crew": 1,
-      "lo": "Nava",
-      "groups": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "teamBlocks": [
-        {
-          "groups": [
-            1
-          ],
-          "label": "Tim 1",
-          "seatStart": 2,
-          "seatEnd": 13,
-          "count": 12,
-          "members": [
-            {
-              "nama": "Brikita Rahel Silaban",
-              "seat": 2
-            },
-            {
-              "nama": "Aisya Najma Nadira",
-              "seat": 3
-            },
-            {
-              "nama": "Akhdan Novrizal Tumanggor",
-              "seat": 4
-            },
-            {
-              "nama": "Arif Febianto",
-              "seat": 5
-            },
-            {
-              "nama": "Hasna Diva Salsabilla",
-              "seat": 6
-            },
-            {
-              "nama": "M. Sulthon Syafiq Daniala Romli",
-              "seat": 7
-            },
-            {
-              "nama": "Nadif Imam Febian",
-              "seat": 8
-            },
-            {
-              "nama": "Ramzie Dwiki Firnanda",
-              "seat": 9
-            },
-            {
-              "nama": "Rizki Adnan Affandi",
-              "seat": 10
-            },
-            {
-              "nama": "Shapna Nindri Ganesti",
-              "seat": 11
-            },
-            {
-              "nama": "Vallerin Maleachi Sumbayak",
-              "seat": 12
-            },
-            {
-              "nama": "Abdul Raziq",
-              "seat": 13
-            }
-          ]
-        },
-        {
-          "groups": [
-            2
-          ],
-          "label": "Tim 2",
-          "seatStart": 14,
-          "seatEnd": 22,
-          "count": 9,
-          "members": [
-            {
-              "nama": "Zacky Brayen Alversyah",
-              "seat": 14
-            },
-            {
-              "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
-              "seat": 15
-            },
-            {
-              "nama": "Mohammad Zanny",
-              "seat": 16
-            },
-            {
-              "nama": "Muhammad Qolbi Imansyah",
-              "seat": 17
-            },
-            {
-              "nama": "Nashriyyah Nur Imani",
-              "seat": 18
-            },
-            {
-              "nama": "Putra Safira Mahardika",
-              "seat": 19
-            },
-            {
-              "nama": "Raden Naufal Al Fikri",
-              "seat": 20
-            },
-            {
-              "nama": "Rosava Artya Meidiya",
-              "seat": 21
-            },
-            {
-              "nama": "Sharrin Nessia Maulida",
-              "seat": 22
-            }
-          ]
-        },
-        {
-          "groups": [
-            3
-          ],
-          "label": "Tim 3",
-          "seatStart": 23,
-          "seatEnd": 32,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Faiz Rahmatullah",
-              "seat": 23
-            },
-            {
-              "nama": "Mochamad Ramadhan Aditya Rachman",
-              "seat": 24
-            },
-            {
-              "nama": "Raden Roro Almira Mulia Savitri",
-              "seat": 25
-            },
-            {
-              "nama": "Raihan Al Farizi",
-              "seat": 26
-            },
-            {
-              "nama": "Resal Abdi Alhaqi",
-              "seat": 27
-            },
-            {
-              "nama": "Safna Maulida",
-              "seat": 28
-            },
-            {
-              "nama": "Sarah Noviana C. Simatupang",
-              "seat": 29
-            },
-            {
-              "nama": "Sheza Vanisha Kalila",
-              "seat": 30
-            },
-            {
-              "nama": "Vica Lovina",
-              "seat": 31
-            },
-            {
-              "nama": "Waiel Rahid",
-              "seat": 32
-            }
-          ]
-        },
-        {
-          "groups": [
-            4
-          ],
-          "label": "Tim 4",
-          "seatStart": 33,
-          "seatEnd": 46,
-          "count": 14,
-          "members": [
-            {
-              "nama": "Mohammad Shan Athar Belmiro",
-              "seat": 33
-            },
-            {
-              "nama": "Ayunisa Hafsari Ningsih",
-              "seat": 34
-            },
-            {
-              "nama": "Azza Almira Lalitya",
-              "seat": 35
-            },
-            {
-              "nama": "Boston Sagala",
-              "seat": 36
-            },
-            {
-              "nama": "Ghaitsaa Azira",
-              "seat": 37
-            },
-            {
-              "nama": "Hastantio Ridhwandi Adam",
-              "seat": 38
-            },
-            {
-              "nama": "Khoyyiroh Zatil Aqmar",
-              "seat": 39
-            },
-            {
-              "nama": "Markus Nababan",
-              "seat": 40
-            },
-            {
-              "nama": "Rio Apriyansyah",
-              "seat": 41
-            },
-            {
-              "nama": "Rofil Ramdani",
-              "seat": 42
-            },
-            {
-              "nama": "Suci Mahrani",
-              "seat": 43
-            },
-            {
-              "nama": "Tessa B.l. Manurung",
-              "seat": 44
-            },
-            {
-              "nama": "Witri Suharyatin",
-              "seat": 45
-            },
-            {
-              "nama": "Yunita Fatma Ayunidya",
-              "seat": 46
-            }
-          ]
-        },
-        {
-          "groups": [
-            5
-          ],
-          "label": "Tim 5",
-          "seatStart": 47,
-          "seatEnd": 56,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Nadia Rahma Azalea Putri",
-              "seat": 47
-            },
-            {
-              "nama": "Annisa Hana Devi",
-              "seat": 48
-            },
-            {
-              "nama": "Arisma Shaskia Paramita",
-              "seat": 49
-            },
-            {
-              "nama": "Cristian Michael Halim",
-              "seat": 50
-            },
-            {
-              "nama": "Diky Indra Permana",
-              "seat": 51
-            },
-            {
-              "nama": "Fauzi Fadhlurrohman",
-              "seat": 52
-            },
-            {
-              "nama": "Khaerunnisa Az-zahra",
-              "seat": 53
-            },
-            {
-              "nama": "Rafeyfa Nathazwa Affida",
-              "seat": 54
-            },
-            {
-              "nama": "Rio Ferdinand Munthe",
-              "seat": 55
-            },
-            {
-              "nama": "Teguh Iman Saputra",
-              "seat": 56
-            }
-          ]
-        }
-      ],
+      "vacant": 4,
       "crewSeats": [
-        1
+        55
       ],
-      "foundationSeats": [
+      "foundationSeats": [],
+      "vacantSeats": [
+        56,
         57,
         58,
         59
+      ],
+      "manifest": [
+        {
+          "seat": 1,
+          "nama": "Nelci Lenorci Fenanlabir",
+          "category": "Peserta",
+          "sourceRow": 2
+        },
+        {
+          "seat": 2,
+          "nama": "Hafizh Naufal Fahrizaldy",
+          "category": "Peserta",
+          "sourceRow": 3
+        },
+        {
+          "seat": 3,
+          "nama": "Muhammad Naufal Khoiron",
+          "category": "Peserta",
+          "sourceRow": 4
+        },
+        {
+          "seat": 4,
+          "nama": "Gabriella Ranya Cleodora",
+          "category": "Peserta",
+          "sourceRow": 5
+        },
+        {
+          "seat": 5,
+          "nama": "Febriana Nur Hidayah",
+          "category": "Peserta",
+          "sourceRow": 6
+        },
+        {
+          "seat": 6,
+          "nama": "Anggita Sukma Anggun Simbolon",
+          "category": "Peserta",
+          "sourceRow": 7
+        },
+        {
+          "seat": 7,
+          "nama": "Nashriyyah Nur Imani",
+          "category": "Peserta",
+          "sourceRow": 8
+        },
+        {
+          "seat": 8,
+          "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
+          "category": "Peserta",
+          "sourceRow": 9
+        },
+        {
+          "seat": 9,
+          "nama": "Zulhafiz Al Bukhory",
+          "category": "Peserta",
+          "sourceRow": 10
+        },
+        {
+          "seat": 10,
+          "nama": "Hardian Akhsan Irawan",
+          "category": "Peserta",
+          "sourceRow": 11
+        },
+        {
+          "seat": 11,
+          "nama": "Teguh Iman Saputra",
+          "category": "Peserta",
+          "sourceRow": 12
+        },
+        {
+          "seat": 12,
+          "nama": "Handara Kinasih Maheswara Poerwadi",
+          "category": "Peserta",
+          "sourceRow": 13
+        },
+        {
+          "seat": 13,
+          "nama": "Muhammad Salman Alfauzan Dudayev",
+          "category": "Peserta",
+          "sourceRow": 14
+        },
+        {
+          "seat": 14,
+          "nama": "Rosya Nur Qomariyah",
+          "category": "Peserta",
+          "sourceRow": 15
+        },
+        {
+          "seat": 15,
+          "nama": "Muhamad Lukman Hakim",
+          "category": "Peserta",
+          "sourceRow": 16
+        },
+        {
+          "seat": 16,
+          "nama": "Bimasakti Nayottama",
+          "category": "Peserta",
+          "sourceRow": 17
+        },
+        {
+          "seat": 17,
+          "nama": "Aidil Tegar Ramadhani",
+          "category": "Peserta",
+          "sourceRow": 18
+        },
+        {
+          "seat": 18,
+          "nama": "Nanda Adis Nurapriliani",
+          "category": "Peserta",
+          "sourceRow": 19
+        },
+        {
+          "seat": 19,
+          "nama": "Aulia Eva Rosanda",
+          "category": "Peserta",
+          "sourceRow": 20
+        },
+        {
+          "seat": 20,
+          "nama": "Daffa Ailla Ardika",
+          "category": "Peserta",
+          "sourceRow": 21
+        },
+        {
+          "seat": 21,
+          "nama": "Adinda Putri Azzahra",
+          "category": "Peserta",
+          "sourceRow": 22
+        },
+        {
+          "seat": 22,
+          "nama": "Muhammad Dwi Rama",
+          "category": "Peserta",
+          "sourceRow": 23
+        },
+        {
+          "seat": 23,
+          "nama": "Zakiati Latifa",
+          "category": "Peserta",
+          "sourceRow": 24
+        },
+        {
+          "seat": 24,
+          "nama": "Fakhri Galih Syaefudin",
+          "category": "Peserta",
+          "sourceRow": 25
+        },
+        {
+          "seat": 25,
+          "nama": "Resal Abdi Alhaqi",
+          "category": "Peserta",
+          "sourceRow": 26
+        },
+        {
+          "seat": 26,
+          "nama": "Adzkya Laini Putri",
+          "category": "Peserta",
+          "sourceRow": 27
+        },
+        {
+          "seat": 27,
+          "nama": "Nadia Azka Silmy Ahsani",
+          "category": "Peserta",
+          "sourceRow": 28
+        },
+        {
+          "seat": 28,
+          "nama": "Septi Aulia",
+          "category": "Peserta",
+          "sourceRow": 29
+        },
+        {
+          "seat": 29,
+          "nama": "Witri Suharyatin",
+          "category": "Peserta",
+          "sourceRow": 30
+        },
+        {
+          "seat": 30,
+          "nama": "Cristian Michael Halim",
+          "category": "Peserta",
+          "sourceRow": 31
+        },
+        {
+          "seat": 31,
+          "nama": "Fadiyah Azzah Maisarah Yusuf",
+          "category": "Peserta",
+          "sourceRow": 32
+        },
+        {
+          "seat": 32,
+          "nama": "Taufiq Sadri",
+          "category": "Peserta",
+          "sourceRow": 33
+        },
+        {
+          "seat": 33,
+          "nama": "Danial Ghazi Arsyad",
+          "category": "Peserta",
+          "sourceRow": 34
+        },
+        {
+          "seat": 34,
+          "nama": "Ayunisa Hafsari Ningsih",
+          "category": "Peserta",
+          "sourceRow": 35
+        },
+        {
+          "seat": 35,
+          "nama": "Shabrina Aulia Denafa",
+          "category": "Peserta",
+          "sourceRow": 36
+        },
+        {
+          "seat": 36,
+          "nama": "Wa Safariana",
+          "category": "Peserta",
+          "sourceRow": 37
+        },
+        {
+          "seat": 37,
+          "nama": "Nabil Faiz Pangestu",
+          "category": "Peserta",
+          "sourceRow": 38
+        },
+        {
+          "seat": 38,
+          "nama": "Rafiq Wahid Alifudin",
+          "category": "Peserta",
+          "sourceRow": 39
+        },
+        {
+          "seat": 39,
+          "nama": "Adeyla Okta Ramadhani",
+          "category": "Peserta",
+          "sourceRow": 40
+        },
+        {
+          "seat": 40,
+          "nama": "Malika Eliza Rahman",
+          "category": "Peserta",
+          "sourceRow": 41
+        },
+        {
+          "seat": 41,
+          "nama": "Ghaitsaa Azira",
+          "category": "Peserta",
+          "sourceRow": 42
+        },
+        {
+          "seat": 42,
+          "nama": "Arif Febianto",
+          "category": "Peserta",
+          "sourceRow": 43
+        },
+        {
+          "seat": 43,
+          "nama": "Benediktus Teti Nahak",
+          "category": "Peserta",
+          "sourceRow": 44
+        },
+        {
+          "seat": 44,
+          "nama": "Anggiana Chantika Fitri",
+          "category": "Peserta",
+          "sourceRow": 45
+        },
+        {
+          "seat": 45,
+          "nama": "Sabrina Nuraida Sasongko",
+          "category": "Peserta",
+          "sourceRow": 46
+        },
+        {
+          "seat": 46,
+          "nama": "Michael Joe Feris Siahaan",
+          "category": "Peserta",
+          "sourceRow": 47
+        },
+        {
+          "seat": 47,
+          "nama": "Faiza Tika Aulia Arifin",
+          "category": "Peserta",
+          "sourceRow": 48
+        },
+        {
+          "seat": 48,
+          "nama": "Niko Panggabean",
+          "category": "Peserta",
+          "sourceRow": 49
+        },
+        {
+          "seat": 49,
+          "nama": "Putra Safira Mahardika",
+          "category": "Peserta",
+          "sourceRow": 50
+        },
+        {
+          "seat": 50,
+          "nama": "Raden Naufal Al Fikri",
+          "category": "Peserta",
+          "sourceRow": 51
+        },
+        {
+          "seat": 51,
+          "nama": "Mukhammad Abdul Zunus",
+          "category": "Peserta",
+          "sourceRow": 52
+        },
+        {
+          "seat": 52,
+          "nama": "Rio Apriyansyah",
+          "category": "Peserta",
+          "sourceRow": 53
+        },
+        {
+          "seat": 53,
+          "nama": "Jajik Pangestu",
+          "category": "Peserta",
+          "sourceRow": 54
+        },
+        {
+          "seat": 54,
+          "nama": "Syifa Rajiih",
+          "category": "Peserta",
+          "sourceRow": 55
+        },
+        {
+          "seat": 55,
+          "nama": "Tirta",
+          "category": "Panitia",
+          "sourceRow": 56
+        },
+        {
+          "seat": 56,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 57
+        },
+        {
+          "seat": 57,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 58
+        },
+        {
+          "seat": 58,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 59
+        },
+        {
+          "seat": 59,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 60
+        }
       ]
     },
     {
       "number": 2,
       "operator": "Bin Ilyas",
       "capacity": 59,
-      "passengers": 59,
-      "participants": 55,
-      "foundation": 3,
+      "passengers": 55,
+      "participants": 54,
+      "foundation": 0,
       "crew": 1,
-      "lo": "Faiza",
-      "groups": [
-        6,
-        7,
-        8,
-        9,
-        10
-      ],
-      "teamBlocks": [
-        {
-          "groups": [
-            6
-          ],
-          "label": "Tim 6",
-          "seatStart": 2,
-          "seatEnd": 12,
-          "count": 11,
-          "members": [
-            {
-              "nama": "Sadira Rafa Amalia",
-              "seat": 2
-            },
-            {
-              "nama": "Aburizal Nuraulia Ikhsan",
-              "seat": 3
-            },
-            {
-              "nama": "Andika Alfiano",
-              "seat": 4
-            },
-            {
-              "nama": "Febrion Caviezel Lumban Batu",
-              "seat": 5
-            },
-            {
-              "nama": "Handara Kinasih Maheswara Poerwadi",
-              "seat": 6
-            },
-            {
-              "nama": "Imelda Kirana",
-              "seat": 7
-            },
-            {
-              "nama": "Immanuel Rafael Doa Ginting",
-              "seat": 8
-            },
-            {
-              "nama": "Lusia Ira Widya",
-              "seat": 9
-            },
-            {
-              "nama": "Muhammad Febriansyah Rizqiamaluddin",
-              "seat": 10
-            },
-            {
-              "nama": "Mukhammad Abdul Zunus",
-              "seat": 11
-            },
-            {
-              "nama": "Shafa Feby Ayuningtyas",
-              "seat": 12
-            }
-          ]
-        },
-        {
-          "groups": [
-            7
-          ],
-          "label": "Tim 7",
-          "seatStart": 13,
-          "seatEnd": 23,
-          "count": 11,
-          "members": [
-            {
-              "nama": "Laudya Shela Pangaribuan",
-              "seat": 13
-            },
-            {
-              "nama": "Adinda Putri Azzahra",
-              "seat": 14
-            },
-            {
-              "nama": "Al Fharidz Fajar Ramadhansyah",
-              "seat": 15
-            },
-            {
-              "nama": "Azmi Arifatus Salma",
-              "seat": 16
-            },
-            {
-              "nama": "Daffa Ailla Ardika",
-              "seat": 17
-            },
-            {
-              "nama": "Danis Fakhrul Arifin",
-              "seat": 18
-            },
-            {
-              "nama": "Iko Nugroho",
-              "seat": 19
-            },
-            {
-              "nama": "Sabrina Nuraida Sasongko",
-              "seat": 20
-            },
-            {
-              "nama": "Satria Panjie Kelana",
-              "seat": 21
-            },
-            {
-              "nama": "Shofiyyatul Ghoniyyah",
-              "seat": 22
-            },
-            {
-              "nama": "Wa Safariana",
-              "seat": 23
-            }
-          ]
-        },
-        {
-          "groups": [
-            8
-          ],
-          "label": "Tim 8",
-          "seatStart": 24,
-          "seatEnd": 32,
-          "count": 9,
-          "members": [
-            {
-              "nama": "Lala Diana Mita",
-              "seat": 24
-            },
-            {
-              "nama": "Aza Ma Rifatun Niswa",
-              "seat": 25
-            },
-            {
-              "nama": "Finastika Khoirunisa",
-              "seat": 26
-            },
-            {
-              "nama": "Gabriella Ranya Cleodora",
-              "seat": 27
-            },
-            {
-              "nama": "Muhammad Fathur Sabila",
-              "seat": 28
-            },
-            {
-              "nama": "Muhammad Kafa Billah",
-              "seat": 29
-            },
-            {
-              "nama": "Nehan Ruwayfi Mika Rahil",
-              "seat": 30
-            },
-            {
-              "nama": "Putriani Pirma A Sagala",
-              "seat": 31
-            },
-            {
-              "nama": "Tepidi Tibakoto",
-              "seat": 32
-            }
-          ]
-        },
-        {
-          "groups": [
-            9
-          ],
-          "label": "Tim 9",
-          "seatStart": 33,
-          "seatEnd": 44,
-          "count": 12,
-          "members": [
-            {
-              "nama": "Betaria Martogi Siregar",
-              "seat": 33
-            },
-            {
-              "nama": "Anggi Ilwansyah",
-              "seat": 34
-            },
-            {
-              "nama": "Ardianto Simanjuntak",
-              "seat": 35
-            },
-            {
-              "nama": "Arris Ahmad Fadillah",
-              "seat": 36
-            },
-            {
-              "nama": "Belvana Khansa Ramadhani",
-              "seat": 37
-            },
-            {
-              "nama": "Fabio Firmani",
-              "seat": 38
-            },
-            {
-              "nama": "Kayla Garnetha Natania",
-              "seat": 39
-            },
-            {
-              "nama": "Khaulah Ummaira Al Khansa",
-              "seat": 40
-            },
-            {
-              "nama": "Muhammad Ulinnuha",
-              "seat": 41
-            },
-            {
-              "nama": "Shabrina Aulia Denafa",
-              "seat": 42
-            },
-            {
-              "nama": "Tri Mei Apta Arjanti",
-              "seat": 43
-            },
-            {
-              "nama": "Zakiati Latifa",
-              "seat": 44
-            }
-          ]
-        },
-        {
-          "groups": [
-            10
-          ],
-          "label": "Tim 10",
-          "seatStart": 45,
-          "seatEnd": 56,
-          "count": 12,
-          "members": [
-            {
-              "nama": "Michael Joe Feris Siahaan",
-              "seat": 45
-            },
-            {
-              "nama": "Ahdan Rozakun Nawafi",
-              "seat": 46
-            },
-            {
-              "nama": "Annisa Balqis Kusuma Putri",
-              "seat": 47
-            },
-            {
-              "nama": "Aulia Eva Rosanda",
-              "seat": 48
-            },
-            {
-              "nama": "Azril Fahmiardi",
-              "seat": 49
-            },
-            {
-              "nama": "Belinda Vaniaprima",
-              "seat": 50
-            },
-            {
-              "nama": "Putri Delvi Silvia",
-              "seat": 51
-            },
-            {
-              "nama": "Qonita Hilyatul Firdausa",
-              "seat": 52
-            },
-            {
-              "nama": "Siti Nadzirah",
-              "seat": 53
-            },
-            {
-              "nama": "Taufiq Sadri",
-              "seat": 54
-            },
-            {
-              "nama": "Tiara Priskila Ester Lumi",
-              "seat": 55
-            },
-            {
-              "nama": "Tubagus Daiva Ardila",
-              "seat": 56
-            }
-          ]
-        }
-      ],
+      "vacant": 4,
       "crewSeats": [
-        1
+        55
       ],
-      "foundationSeats": [
+      "foundationSeats": [],
+      "vacantSeats": [
+        56,
         57,
         58,
         59
+      ],
+      "manifest": [
+        {
+          "seat": 1,
+          "nama": "Absalom Sergio Aquero Rombon",
+          "category": "Peserta",
+          "sourceRow": 61
+        },
+        {
+          "seat": 2,
+          "nama": "Faiz Rahmatullah",
+          "category": "Peserta",
+          "sourceRow": 62
+        },
+        {
+          "seat": 3,
+          "nama": "Suci Ramadhani Siregar",
+          "category": "Peserta",
+          "sourceRow": 63
+        },
+        {
+          "seat": 4,
+          "nama": "Iko Nugroho",
+          "category": "Peserta",
+          "sourceRow": 64
+        },
+        {
+          "seat": 5,
+          "nama": "Ahdan Rozakun Nawafi",
+          "category": "Peserta",
+          "sourceRow": 65
+        },
+        {
+          "seat": 6,
+          "nama": "Ghina Naila Lestari",
+          "category": "Peserta",
+          "sourceRow": 66
+        },
+        {
+          "seat": 7,
+          "nama": "Suci Maharani",
+          "category": "Peserta",
+          "sourceRow": 67
+        },
+        {
+          "seat": 8,
+          "nama": "Mourlen Lm. Situmorang",
+          "category": "Peserta",
+          "sourceRow": 68
+        },
+        {
+          "seat": 9,
+          "nama": "Zia Zahron",
+          "category": "Peserta",
+          "sourceRow": 69
+        },
+        {
+          "seat": 10,
+          "nama": "Anggi Ilwansyah",
+          "category": "Peserta",
+          "sourceRow": 70
+        },
+        {
+          "seat": 11,
+          "nama": "Fathu Royan Alkayisa",
+          "category": "Peserta",
+          "sourceRow": 71
+        },
+        {
+          "seat": 12,
+          "nama": "Aniq Rahma Aisyina",
+          "category": "Peserta",
+          "sourceRow": 72
+        },
+        {
+          "seat": 13,
+          "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
+          "category": "Peserta",
+          "sourceRow": 73
+        },
+        {
+          "seat": 14,
+          "nama": "Rafeyfa Nathazwa Affida",
+          "category": "Peserta",
+          "sourceRow": 74
+        },
+        {
+          "seat": 15,
+          "nama": "Ramadhani Anwar",
+          "category": "Peserta",
+          "sourceRow": 75
+        },
+        {
+          "seat": 16,
+          "nama": "Nico Virya Ananta",
+          "category": "Peserta",
+          "sourceRow": 76
+        },
+        {
+          "seat": 17,
+          "nama": "Juneo Caesar Azis Wibowo",
+          "category": "Peserta",
+          "sourceRow": 77
+        },
+        {
+          "seat": 18,
+          "nama": "Waiel Rahid",
+          "category": "Peserta",
+          "sourceRow": 78
+        },
+        {
+          "seat": 19,
+          "nama": "Zata Amanda Shafira",
+          "category": "Peserta",
+          "sourceRow": 79
+        },
+        {
+          "seat": 20,
+          "nama": "Nehan Ruwayfi Mika Rahil",
+          "category": "Peserta",
+          "sourceRow": 80
+        },
+        {
+          "seat": 21,
+          "nama": "Imelda Andriani Komala",
+          "category": "Peserta",
+          "sourceRow": 81
+        },
+        {
+          "seat": 22,
+          "nama": "Guido Owen Banaorudu Moho",
+          "category": "Peserta",
+          "sourceRow": 82
+        },
+        {
+          "seat": 23,
+          "nama": "Nathanael Aditya Nugraha",
+          "category": "Peserta",
+          "sourceRow": 83
+        },
+        {
+          "seat": 24,
+          "nama": "Raihan Al Farizi",
+          "category": "Peserta",
+          "sourceRow": 84
+        },
+        {
+          "seat": 25,
+          "nama": "Faathimah Annaafiah",
+          "category": "Peserta",
+          "sourceRow": 85
+        },
+        {
+          "seat": 26,
+          "nama": "Diky Indra Permana",
+          "category": "Peserta",
+          "sourceRow": 86
+        },
+        {
+          "seat": 27,
+          "nama": "Khaulah Ummaira Al Khansa",
+          "category": "Peserta",
+          "sourceRow": 87
+        },
+        {
+          "seat": 28,
+          "nama": "Tessa B.l. Manurung",
+          "category": "Peserta",
+          "sourceRow": 88
+        },
+        {
+          "seat": 29,
+          "nama": "Dwi Yanti Adam Makno",
+          "category": "Peserta",
+          "sourceRow": 89
+        },
+        {
+          "seat": 30,
+          "nama": "Aurelia Mecca Andjani",
+          "category": "Peserta",
+          "sourceRow": 90
+        },
+        {
+          "seat": 31,
+          "nama": "Vica Lovina",
+          "category": "Peserta",
+          "sourceRow": 91
+        },
+        {
+          "seat": 32,
+          "nama": "Syifa Nabila Dyanto",
+          "category": "Peserta",
+          "sourceRow": 92
+        },
+        {
+          "seat": 33,
+          "nama": "Farrel Rayhan Sudiana",
+          "category": "Peserta",
+          "sourceRow": 93
+        },
+        {
+          "seat": 34,
+          "nama": "Fabio Firmani",
+          "category": "Peserta",
+          "sourceRow": 94
+        },
+        {
+          "seat": 35,
+          "nama": "Hazel Tsaqif Arrizqy",
+          "category": "Peserta",
+          "sourceRow": 95
+        },
+        {
+          "seat": 36,
+          "nama": "Farhan Fariz Rizqullah",
+          "category": "Peserta",
+          "sourceRow": 96
+        },
+        {
+          "seat": 37,
+          "nama": "Syifa Azzahra",
+          "category": "Peserta",
+          "sourceRow": 97
+        },
+        {
+          "seat": 38,
+          "nama": "Rahma Rizqia",
+          "category": "Peserta",
+          "sourceRow": 98
+        },
+        {
+          "seat": 39,
+          "nama": "Auliya Atika Mauliani",
+          "category": "Peserta",
+          "sourceRow": 99
+        },
+        {
+          "seat": 40,
+          "nama": "Tantri Liuyi",
+          "category": "Peserta",
+          "sourceRow": 100
+        },
+        {
+          "seat": 41,
+          "nama": "Markus Nababan",
+          "category": "Peserta",
+          "sourceRow": 101
+        },
+        {
+          "seat": 42,
+          "nama": "Putriani Pirma A Sagala",
+          "category": "Peserta",
+          "sourceRow": 102
+        },
+        {
+          "seat": 43,
+          "nama": "Mohammad Shan Athar Belmiro",
+          "category": "Peserta",
+          "sourceRow": 103
+        },
+        {
+          "seat": 44,
+          "nama": "Muhammad Qolbi Imansyah",
+          "category": "Peserta",
+          "sourceRow": 104
+        },
+        {
+          "seat": 45,
+          "nama": "Salman Al Farisi",
+          "category": "Peserta",
+          "sourceRow": 105
+        },
+        {
+          "seat": 46,
+          "nama": "Aqila Bahiratul Hakimah",
+          "category": "Peserta",
+          "sourceRow": 106
+        },
+        {
+          "seat": 47,
+          "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
+          "category": "Peserta",
+          "sourceRow": 107
+        },
+        {
+          "seat": 48,
+          "nama": "Finastika Khoirunisa",
+          "category": "Peserta",
+          "sourceRow": 108
+        },
+        {
+          "seat": 49,
+          "nama": "Fajar Dwi Saputra",
+          "category": "Peserta",
+          "sourceRow": 109
+        },
+        {
+          "seat": 50,
+          "nama": "Bryan Nathanael Saragih",
+          "category": "Peserta",
+          "sourceRow": 110
+        },
+        {
+          "seat": 51,
+          "nama": "Laudya Shela Pangaribuan",
+          "category": "Peserta",
+          "sourceRow": 111
+        },
+        {
+          "seat": 52,
+          "nama": "Boston Sagala",
+          "category": "Peserta",
+          "sourceRow": 112
+        },
+        {
+          "seat": 53,
+          "nama": "Aqilla Sakhaa Ar Ridwan",
+          "category": "Peserta",
+          "sourceRow": 113
+        },
+        {
+          "seat": 54,
+          "nama": "Belvana Khansa Ramadhani",
+          "category": "Peserta",
+          "sourceRow": 114
+        },
+        {
+          "seat": 55,
+          "nama": "Fadhil",
+          "category": "Panitia",
+          "sourceRow": 115
+        },
+        {
+          "seat": 56,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 116
+        },
+        {
+          "seat": 57,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 117
+        },
+        {
+          "seat": 58,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 118
+        },
+        {
+          "seat": 59,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 119
+        }
       ]
     },
     {
       "number": 3,
       "operator": "Bin Ilyas",
       "capacity": 59,
-      "passengers": 59,
+      "passengers": 53,
       "participants": 53,
-      "foundation": 5,
-      "crew": 1,
-      "lo": "Patir",
-      "groups": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "teamBlocks": [
-        {
-          "groups": [
-            11
-          ],
-          "label": "Tim 11",
-          "seatStart": 2,
-          "seatEnd": 11,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Muhammad Bona Satya Pratama",
-              "seat": 2
-            },
-            {
-              "nama": "Adeyla Okta Ramadhani",
-              "seat": 3
-            },
-            {
-              "nama": "Andharu Daffa Aji",
-              "seat": 4
-            },
-            {
-              "nama": "Arjuna Prawira Jaya Diningrat",
-              "seat": 5
-            },
-            {
-              "nama": "Awalia Salma Farikhah",
-              "seat": 6
-            },
-            {
-              "nama": "Bunga Adelya Novianti",
-              "seat": 7
-            },
-            {
-              "nama": "Fanisa Zahira Priyanka",
-              "seat": 8
-            },
-            {
-              "nama": "Muhammad Dwi Rama",
-              "seat": 9
-            },
-            {
-              "nama": "Nadia Azizatun Nafisah",
-              "seat": 10
-            },
-            {
-              "nama": "Zulhafiz Al Bukhory",
-              "seat": 11
-            }
-          ]
-        },
-        {
-          "groups": [
-            12
-          ],
-          "label": "Tim 12",
-          "seatStart": 12,
-          "seatEnd": 21,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Keimal Syah Tawurutubun",
-              "seat": 12
-            },
-            {
-              "nama": "Aniq Rahma Aisyina",
-              "seat": 13
-            },
-            {
-              "nama": "Auliya Atika Mauliani",
-              "seat": 14
-            },
-            {
-              "nama": "Candra Fradika Yoani",
-              "seat": 15
-            },
-            {
-              "nama": "Daleya Fakhrun Nisa",
-              "seat": 16
-            },
-            {
-              "nama": "Hafizh Naufal Fahrizaldy",
-              "seat": 17
-            },
-            {
-              "nama": "Jajik Pangestu",
-              "seat": 18
-            },
-            {
-              "nama": "Muhamad Fibril Abhigail",
-              "seat": 19
-            },
-            {
-              "nama": "Nasywa Dava Fajrina",
-              "seat": 20
-            },
-            {
-              "nama": "Septi Aulia",
-              "seat": 21
-            }
-          ]
-        },
-        {
-          "groups": [
-            13,
-            14
-          ],
-          "label": "Tim 13 & 14",
-          "seatStart": 22,
-          "seatEnd": 43,
-          "count": 22,
-          "members": [
-            {
-              "nama": "Salsabila",
-              "seat": 22
-            },
-            {
-              "nama": "Adzkya Laini Putri",
-              "seat": 23
-            },
-            {
-              "nama": "Fajar Aditya Suharto",
-              "seat": 24
-            },
-            {
-              "nama": "Firsto Al Kautsar Jagad Kurniaji",
-              "seat": 25
-            },
-            {
-              "nama": "Malika Eliza Rahman",
-              "seat": 26
-            },
-            {
-              "nama": "Nanda Adis Nurapriliani",
-              "seat": 27
-            },
-            {
-              "nama": "Rafiq Wahid Alifudin",
-              "seat": 28
-            },
-            {
-              "nama": "Suci Ramadhani Siregar",
-              "seat": 29
-            },
-            {
-              "nama": "Sulthan Rafi Albasith",
-              "seat": 30
-            },
-            {
-              "nama": "Vinon Apip Pranata",
-              "seat": 31
-            },
-            {
-              "nama": "Zia Zahron",
-              "seat": 32
-            },
-            {
-              "nama": "Fathu Royan Alkayisa",
-              "seat": 33
-            },
-            {
-              "nama": "Alicia Andiayani Anugerah Riswanto",
-              "seat": 34
-            },
-            {
-              "nama": "Bimasakti Nayottama",
-              "seat": 35
-            },
-            {
-              "nama": "Chesya Adelya",
-              "seat": 36
-            },
-            {
-              "nama": "Dwi Yanti Adam Makno",
-              "seat": 37
-            },
-            {
-              "nama": "Hardian Akhsan Irawan",
-              "seat": 38
-            },
-            {
-              "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
-              "seat": 39
-            },
-            {
-              "nama": "Maya Puspita Sari",
-              "seat": 40
-            },
-            {
-              "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
-              "seat": 41
-            },
-            {
-              "nama": "Rafi Adi Prapta Taufik",
-              "seat": 42
-            },
-            {
-              "nama": "Ardi Maulana Ahmad",
-              "seat": 43
-            }
-          ]
-        },
-        {
-          "groups": [
-            15
-          ],
-          "label": "Tim 15",
-          "seatStart": 44,
-          "seatEnd": 54,
-          "count": 11,
-          "members": [
-            {
-              "nama": "Rafiudin Al Hamidy",
-              "seat": 44
-            },
-            {
-              "nama": "Alwiyah Mulachela",
-              "seat": 45
-            },
-            {
-              "nama": "Devika Eka Ramadhani",
-              "seat": 46
-            },
-            {
-              "nama": "Fadiyah Azzah Maisarah Yusuf",
-              "seat": 47
-            },
-            {
-              "nama": "Faiza Tika Aulia Arifin",
-              "seat": 48
-            },
-            {
-              "nama": "Jonathan Cristofel Siburian",
-              "seat": 49
-            },
-            {
-              "nama": "Lestin Amelia Rafiqoh",
-              "seat": 50
-            },
-            {
-              "nama": "Muhammad Hafiz Rahman",
-              "seat": 51
-            },
-            {
-              "nama": "Raihan Dwindra Kusuma",
-              "seat": 52
-            },
-            {
-              "nama": "Tantri Liuyi",
-              "seat": 53
-            },
-            {
-              "nama": "Danial Ghazi Arsyad",
-              "seat": 54
-            }
-          ]
-        }
-      ],
-      "crewSeats": [
-        1
-      ],
-      "foundationSeats": [
-        55,
-        56,
-        57,
-        58,
-        59
-      ]
-    },
-    {
-      "number": 4,
-      "operator": "Bin Ilyas",
-      "capacity": 59,
-      "passengers": 59,
-      "participants": 54,
-      "foundation": 4,
-      "crew": 1,
-      "lo": "Dicky",
-      "groups": [
-        16,
-        17,
-        18,
-        19,
-        20
-      ],
-      "teamBlocks": [
-        {
-          "groups": [
-            16
-          ],
-          "label": "Tim 16",
-          "seatStart": 2,
-          "seatEnd": 13,
-          "count": 12,
-          "members": [
-            {
-              "nama": "Ghina Naila Lestari",
-              "seat": 2
-            },
-            {
-              "nama": "Anggita Sukma Anggun Simbolon",
-              "seat": 3
-            },
-            {
-              "nama": "Aqila Bahiratul Hakimah",
-              "seat": 4
-            },
-            {
-              "nama": "Chyndana Vilza Humaidyah",
-              "seat": 5
-            },
-            {
-              "nama": "Mohammad Khanif Nur Khannan",
-              "seat": 6
-            },
-            {
-              "nama": "Muhammad Adif Febrian",
-              "seat": 7
-            },
-            {
-              "nama": "Nabil Faiz Pangestu",
-              "seat": 8
-            },
-            {
-              "nama": "Nico Virya Ananta",
-              "seat": 9
-            },
-            {
-              "nama": "Salman Al Farisi",
-              "seat": 10
-            },
-            {
-              "nama": "Shahila Petricia",
-              "seat": 11
-            },
-            {
-              "nama": "Sinta Bella Wati",
-              "seat": 12
-            },
-            {
-              "nama": "Ridwan Yoga Saputra",
-              "seat": 13
-            }
-          ]
-        },
-        {
-          "groups": [
-            17
-          ],
-          "label": "Tim 17",
-          "seatStart": 14,
-          "seatEnd": 24,
-          "count": 11,
-          "members": [
-            {
-              "nama": "Mochamad Adi Krisnawan",
-              "seat": 14
-            },
-            {
-              "nama": "Absalom Sergio Aquero Rombon",
-              "seat": 15
-            },
-            {
-              "nama": "Ade Aulia Pramudhita",
-              "seat": 16
-            },
-            {
-              "nama": "Imelda Andriani Komala",
-              "seat": 17
-            },
-            {
-              "nama": "Muhamad Febra Aqmal",
-              "seat": 18
-            },
-            {
-              "nama": "Muhammad Syafrie Agung Handaya",
-              "seat": 19
-            },
-            {
-              "nama": "Nabila Dewi Puspitasari",
-              "seat": 20
-            },
-            {
-              "nama": "Nurlaela",
-              "seat": 21
-            },
-            {
-              "nama": "Raden Rara Sekar Gandes Gantari",
-              "seat": 22
-            },
-            {
-              "nama": "Tisna Prima Ramadhan",
-              "seat": 23
-            },
-            {
-              "nama": "Suci Maharani",
-              "seat": 24
-            }
-          ]
-        },
-        {
-          "groups": [
-            18
-          ],
-          "label": "Tim 18",
-          "seatStart": 25,
-          "seatEnd": 34,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Ahmad Irsyaduddin Brillianto",
-              "seat": 25
-            },
-            {
-              "nama": "Abdan Habib Bait Mahbubi",
-              "seat": 26
-            },
-            {
-              "nama": "Aurelia Mecca Andjani",
-              "seat": 27
-            },
-            {
-              "nama": "Fajri Islami Akbar",
-              "seat": 28
-            },
-            {
-              "nama": "Faradilla Dwi Aryani",
-              "seat": 29
-            },
-            {
-              "nama": "Febriana Nur Hidayah",
-              "seat": 30
-            },
-            {
-              "nama": "Muhammad Fatih Putra Nugraha",
-              "seat": 31
-            },
-            {
-              "nama": "Mulan Reihat En Nejad",
-              "seat": 32
-            },
-            {
-              "nama": "Najwa Salsa Bella",
-              "seat": 33
-            },
-            {
-              "nama": "Nayla Rizka Nurfadilla Parma",
-              "seat": 34
-            }
-          ]
-        },
-        {
-          "groups": [
-            19
-          ],
-          "label": "Tim 19",
-          "seatStart": 35,
-          "seatEnd": 43,
-          "count": 9,
-          "members": [
-            {
-              "nama": "Elsya Putri Oktavianingsih",
-              "seat": 35
-            },
-            {
-              "nama": "Diva Nisa Nuruzulfah",
-              "seat": 36
-            },
-            {
-              "nama": "Farhan Fariz Rizqullah",
-              "seat": 37
-            },
-            {
-              "nama": "Igreya Hapukh Perdana Ginting",
-              "seat": 38
-            },
-            {
-              "nama": "Jesenda Reigita Shalom Pasassang",
-              "seat": 39
-            },
-            {
-              "nama": "Juneo Caesar Azis Wibowo",
-              "seat": 40
-            },
-            {
-              "nama": "Najwa Putri Indira Kusuma",
-              "seat": 41
-            },
-            {
-              "nama": "Rosya Nur Qomariyah",
-              "seat": 42
-            },
-            {
-              "nama": "Yoanes De Britto Anthony Aksama",
-              "seat": 43
-            }
-          ]
-        },
-        {
-          "groups": [
-            20
-          ],
-          "label": "Tim 20",
-          "seatStart": 44,
-          "seatEnd": 54,
-          "count": 11,
-          "members": [
-            {
-              "nama": "Aidil Tegar Ramadhani",
-              "seat": 44
-            },
-            {
-              "nama": "Alaicha Rahmadhania Putri Wibisono",
-              "seat": 45
-            },
-            {
-              "nama": "Arya Zidan Zidnafan",
-              "seat": 46
-            },
-            {
-              "nama": "Faathimah Annaafiah",
-              "seat": 47
-            },
-            {
-              "nama": "Muhammad Brian Maulana Adiarto",
-              "seat": 48
-            },
-            {
-              "nama": "Muhammad Salman Alfauzan Dudayev",
-              "seat": 49
-            },
-            {
-              "nama": "Nyi Panca Maulidya",
-              "seat": 50
-            },
-            {
-              "nama": "Rahma Rizqia",
-              "seat": 51
-            },
-            {
-              "nama": "Siti Khadijah Icha Olivia",
-              "seat": 52
-            },
-            {
-              "nama": "Syapira Ghiska Nanda",
-              "seat": 53
-            },
-            {
-              "nama": "Syifa Rajiih",
-              "seat": 54
-            }
-          ]
-        },
-        {
-          "groups": [],
-          "label": "Peserta lainnya",
-          "seatStart": 55,
-          "seatEnd": 55,
-          "count": 1,
-          "members": [
-            {
-              "nama": "Chiara Chantika Chairunisa",
-              "seat": 55
-            }
-          ]
-        }
-      ],
-      "crewSeats": [
-        1
-      ],
-      "foundationSeats": [
-        56,
-        57,
-        58,
-        59
-      ]
-    },
-    {
-      "number": 5,
-      "operator": "Bin Ilyas",
-      "capacity": 59,
-      "passengers": 59,
-      "participants": 52,
-      "foundation": 6,
-      "crew": 1,
-      "lo": "Fadhil",
-      "groups": [
-        21,
-        22,
-        23,
-        24,
-        25
-      ],
-      "teamBlocks": [
-        {
-          "groups": [
-            21
-          ],
-          "label": "Tim 21",
-          "seatStart": 2,
-          "seatEnd": 11,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Guido Owen Banaorudu Moho",
-              "seat": 2
-            },
-            {
-              "nama": "Alya Fitri Astari",
-              "seat": 3
-            },
-            {
-              "nama": "Fadly Nabil Liantama",
-              "seat": 4
-            },
-            {
-              "nama": "Farah Gunawan",
-              "seat": 5
-            },
-            {
-              "nama": "Farrel Rayhan Sudiana",
-              "seat": 6
-            },
-            {
-              "nama": "Habiba Rodhiana",
-              "seat": 7
-            },
-            {
-              "nama": "Megan Madeeha",
-              "seat": 8
-            },
-            {
-              "nama": "Mei Nor Hafizal",
-              "seat": 9
-            },
-            {
-              "nama": "Syifa Nabila Dyanto",
-              "seat": 10
-            },
-            {
-              "nama": "Zata Amanda Shafira",
-              "seat": 11
-            }
-          ]
-        },
-        {
-          "groups": [
-            22
-          ],
-          "label": "Tim 22",
-          "seatStart": 12,
-          "seatEnd": 21,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Mourlen Lm. Situmorang",
-              "seat": 12
-            },
-            {
-              "nama": "Aldo Firma Saragih",
-              "seat": 13
-            },
-            {
-              "nama": "Bryan Nathanael Saragih",
-              "seat": 14
-            },
-            {
-              "nama": "Chelsea Aulia Cahyono",
-              "seat": 15
-            },
-            {
-              "nama": "Fakhri Galih Syaefudin",
-              "seat": 16
-            },
-            {
-              "nama": "Marcella Sisilia Sitepu",
-              "seat": 17
-            },
-            {
-              "nama": "Muhammad Naufal",
-              "seat": 18
-            },
-            {
-              "nama": "Nafisha Prita Aurellya",
-              "seat": 19
-            },
-            {
-              "nama": "Putri Nia Agustin",
-              "seat": 20
-            },
-            {
-              "nama": "Ranthy Vitria Wijaksana",
-              "seat": 21
-            }
-          ]
-        },
-        {
-          "groups": [
-            23
-          ],
-          "label": "Tim 23",
-          "seatStart": 22,
-          "seatEnd": 31,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Muhammad Dzaky Al Ghazy",
-              "seat": 22
-            },
-            {
-              "nama": "Adelia Anggarwati",
-              "seat": 23
-            },
-            {
-              "nama": "Earlene Naifah Yumna Shakti",
-              "seat": 24
-            },
-            {
-              "nama": "Hazel Tsaqif Arrizqy",
-              "seat": 25
-            },
-            {
-              "nama": "Nelci Lenorci Fenanlabir",
-              "seat": 26
-            },
-            {
-              "nama": "Nur Junita",
-              "seat": 27
-            },
-            {
-              "nama": "Prasetya Angga Saputra",
-              "seat": 28
-            },
-            {
-              "nama": "Raden Putro Prakoso Rahmat",
-              "seat": 29
-            },
-            {
-              "nama": "Ramadhani Anwar",
-              "seat": 30
-            },
-            {
-              "nama": "Zahrani Dwi Aryanti",
-              "seat": 31
-            }
-          ]
-        },
-        {
-          "groups": [
-            24
-          ],
-          "label": "Tim 24",
-          "seatStart": 32,
-          "seatEnd": 41,
-          "count": 10,
-          "members": [
-            {
-              "nama": "Anggiana Chantika Fitri",
-              "seat": 32
-            },
-            {
-              "nama": "Benediktus Teti Nahak",
-              "seat": 33
-            },
-            {
-              "nama": "Bintang Simparico",
-              "seat": 34
-            },
-            {
-              "nama": "Carissa Dea Lova Br. Purba",
-              "seat": 35
-            },
-            {
-              "nama": "Dwita Diyah Pratiwi",
-              "seat": 36
-            },
-            {
-              "nama": "Fajar Dwi Saputra",
-              "seat": 37
-            },
-            {
-              "nama": "Marvien Lee",
-              "seat": 38
-            },
-            {
-              "nama": "Muhamad Lukman Hakim",
-              "seat": 39
-            },
-            {
-              "nama": "Nadia Azka Silmy Ahsani",
-              "seat": 40
-            },
-            {
-              "nama": "Nice Anisafitri",
-              "seat": 41
-            }
-          ]
-        },
-        {
-          "groups": [
-            25
-          ],
-          "label": "Tim 25",
-          "seatStart": 42,
-          "seatEnd": 53,
-          "count": 12,
-          "members": [
-            {
-              "nama": "Audrey Rania Putri",
-              "seat": 42
-            },
-            {
-              "nama": "Aqilla Sakhaa Ar Ridwan",
-              "seat": 43
-            },
-            {
-              "nama": "Arini Sekar Taji",
-              "seat": 44
-            },
-            {
-              "nama": "Keysia Cinta Mutiara Simangunsong",
-              "seat": 45
-            },
-            {
-              "nama": "Mahmud",
-              "seat": 46
-            },
-            {
-              "nama": "Marsya Nurul Aulia",
-              "seat": 47
-            },
-            {
-              "nama": "Nabila Ayu Az Zahra",
-              "seat": 48
-            },
-            {
-              "nama": "Nathanael Aditya Nugraha",
-              "seat": 49
-            },
-            {
-              "nama": "Niko Panggabean",
-              "seat": 50
-            },
-            {
-              "nama": "Raydhan Faza",
-              "seat": 51
-            },
-            {
-              "nama": "Syifa Azzahra",
-              "seat": 52
-            },
-            {
-              "nama": "Yoja Anjarwatussolekah",
-              "seat": 53
-            }
-          ]
-        }
-      ],
-      "crewSeats": [
-        1
-      ],
-      "foundationSeats": [
+      "foundation": 0,
+      "crew": 0,
+      "vacant": 6,
+      "crewSeats": [],
+      "foundationSeats": [],
+      "vacantSeats": [
         54,
         55,
         56,
         57,
         58,
         59
+      ],
+      "manifest": [
+        {
+          "seat": 1,
+          "nama": "Muhammad Syafrie Agung Handaya",
+          "category": "Peserta",
+          "sourceRow": 120
+        },
+        {
+          "seat": 2,
+          "nama": "Nadia Rahma Azalea Putri",
+          "category": "Peserta",
+          "sourceRow": 121
+        },
+        {
+          "seat": 3,
+          "nama": "Mohammad Khanif Nur Khannan",
+          "category": "Peserta",
+          "sourceRow": 122
+        },
+        {
+          "seat": 4,
+          "nama": "Raden Putro Prakoso Rahmat",
+          "category": "Peserta",
+          "sourceRow": 123
+        },
+        {
+          "seat": 5,
+          "nama": "Al Fharidz Fajar Ramadhansyah",
+          "category": "Peserta",
+          "sourceRow": 124
+        },
+        {
+          "seat": 6,
+          "nama": "Rizki Adnan Affandi",
+          "category": "Peserta",
+          "sourceRow": 125
+        },
+        {
+          "seat": 7,
+          "nama": "Mohammad Zanny",
+          "category": "Peserta",
+          "sourceRow": 126
+        },
+        {
+          "seat": 8,
+          "nama": "Sheza Vanisha Kalila",
+          "category": "Peserta",
+          "sourceRow": 127
+        },
+        {
+          "seat": 9,
+          "nama": "Ridwan Yoga Saputra",
+          "category": "Peserta",
+          "sourceRow": 128
+        },
+        {
+          "seat": 10,
+          "nama": "Mulan Reihat En Nejad",
+          "category": "Peserta",
+          "sourceRow": 129
+        },
+        {
+          "seat": 11,
+          "nama": "Muhammad Febriansyah Rizqiamaluddin",
+          "category": "Peserta",
+          "sourceRow": 130
+        },
+        {
+          "seat": 12,
+          "nama": "Marvien Lee",
+          "category": "Peserta",
+          "sourceRow": 131
+        },
+        {
+          "seat": 13,
+          "nama": "Muhammad Fathur Sabila",
+          "category": "Peserta",
+          "sourceRow": 132
+        },
+        {
+          "seat": 14,
+          "nama": "Arya Zidan Zidnafan",
+          "category": "Peserta",
+          "sourceRow": 133
+        },
+        {
+          "seat": 15,
+          "nama": "Chesya Adelya",
+          "category": "Peserta",
+          "sourceRow": 134
+        },
+        {
+          "seat": 16,
+          "nama": "Chyndana Vilza Humaidyah",
+          "category": "Peserta",
+          "sourceRow": 135
+        },
+        {
+          "seat": 17,
+          "nama": "Raden Roro Almira Mulia Savitri",
+          "category": "Peserta",
+          "sourceRow": 136
+        },
+        {
+          "seat": 18,
+          "nama": "Immanuel Rafael Doa Ginting",
+          "category": "Peserta",
+          "sourceRow": 137
+        },
+        {
+          "seat": 19,
+          "nama": "Zacky Brayen Alversyah",
+          "category": "Peserta",
+          "sourceRow": 138
+        },
+        {
+          "seat": 20,
+          "nama": "Muhammad Hafiz Rahman",
+          "category": "Peserta",
+          "sourceRow": 139
+        },
+        {
+          "seat": 21,
+          "nama": "Nadia Azizatun Nafisah",
+          "category": "Peserta",
+          "sourceRow": 140
+        },
+        {
+          "seat": 22,
+          "nama": "Fanisa Zahira Priyanka",
+          "category": "Peserta",
+          "sourceRow": 141
+        },
+        {
+          "seat": 23,
+          "nama": "Aisya Najma Nadira",
+          "category": "Peserta",
+          "sourceRow": 142
+        },
+        {
+          "seat": 24,
+          "nama": "Ranthy Vitria Wijaksana",
+          "category": "Peserta",
+          "sourceRow": 143
+        },
+        {
+          "seat": 25,
+          "nama": "Lestin Amelia Rafiqoh",
+          "category": "Peserta",
+          "sourceRow": 144
+        },
+        {
+          "seat": 26,
+          "nama": "Bunga Adelya Novianti",
+          "category": "Peserta",
+          "sourceRow": 145
+        },
+        {
+          "seat": 27,
+          "nama": "Nadif Imam Febian",
+          "category": "Peserta",
+          "sourceRow": 146
+        },
+        {
+          "seat": 28,
+          "nama": "Elsya Putri Oktavianingsih",
+          "category": "Peserta",
+          "sourceRow": 147
+        },
+        {
+          "seat": 29,
+          "nama": "Satria Panjie Kelana",
+          "category": "Peserta",
+          "sourceRow": 148
+        },
+        {
+          "seat": 30,
+          "nama": "Putri Nia Agustin",
+          "category": "Peserta",
+          "sourceRow": 149
+        },
+        {
+          "seat": 31,
+          "nama": "Nyi Panca Maulidya",
+          "category": "Peserta",
+          "sourceRow": 150
+        },
+        {
+          "seat": 32,
+          "nama": "Marcella Sisilia Sitepu",
+          "category": "Peserta",
+          "sourceRow": 151
+        },
+        {
+          "seat": 33,
+          "nama": "Mochamad Ramadhan Aditya Rachman",
+          "category": "Peserta",
+          "sourceRow": 152
+        },
+        {
+          "seat": 34,
+          "nama": "Audrey Rania Putri",
+          "category": "Peserta",
+          "sourceRow": 153
+        },
+        {
+          "seat": 35,
+          "nama": "Aldo Firma Saragih",
+          "category": "Peserta",
+          "sourceRow": 154
+        },
+        {
+          "seat": 36,
+          "nama": "Muhammad Fatih Putra Nugraha",
+          "category": "Peserta",
+          "sourceRow": 155
+        },
+        {
+          "seat": 37,
+          "nama": "Betaria Martogi Siregar",
+          "category": "Peserta",
+          "sourceRow": 156
+        },
+        {
+          "seat": 38,
+          "nama": "Igreya Hapukh Perdana Ginting",
+          "category": "Peserta",
+          "sourceRow": 157
+        },
+        {
+          "seat": 39,
+          "nama": "Raydhan Faza",
+          "category": "Peserta",
+          "sourceRow": 158
+        },
+        {
+          "seat": 40,
+          "nama": "Devika Eka Ramadhani",
+          "category": "Peserta",
+          "sourceRow": 159
+        },
+        {
+          "seat": 41,
+          "nama": "Raden Rara Sekar Gandes Gantari",
+          "category": "Peserta",
+          "sourceRow": 160
+        },
+        {
+          "seat": 42,
+          "nama": "Sarah Noviana C. Simatupang",
+          "category": "Peserta",
+          "sourceRow": 161
+        },
+        {
+          "seat": 43,
+          "nama": "Hasna Diva Salsabilla",
+          "category": "Peserta",
+          "sourceRow": 162
+        },
+        {
+          "seat": 44,
+          "nama": "Muhammad Adif Febrian",
+          "category": "Peserta",
+          "sourceRow": 163
+        },
+        {
+          "seat": 45,
+          "nama": "Arini Sekar Taji",
+          "category": "Peserta",
+          "sourceRow": 164
+        },
+        {
+          "seat": 46,
+          "nama": "Suci Mahrani",
+          "category": "Peserta",
+          "sourceRow": 165
+        },
+        {
+          "seat": 47,
+          "nama": "Daleya Fakhrun Nisa",
+          "category": "Peserta",
+          "sourceRow": 166
+        },
+        {
+          "seat": 48,
+          "nama": "Safna Maulida",
+          "category": "Peserta",
+          "sourceRow": 167
+        },
+        {
+          "seat": 49,
+          "nama": "Candra Fradika Yoani",
+          "category": "Peserta",
+          "sourceRow": 168
+        },
+        {
+          "seat": 50,
+          "nama": "Dwita Diyah Pratiwi",
+          "category": "Peserta",
+          "sourceRow": 169
+        },
+        {
+          "seat": 51,
+          "nama": "Vinon Apip Pranata",
+          "category": "Peserta",
+          "sourceRow": 170
+        },
+        {
+          "seat": 52,
+          "nama": "Vallerin Maleachi Sumbayak",
+          "category": "Peserta",
+          "sourceRow": 171
+        },
+        {
+          "seat": 53,
+          "nama": "Azril Fahmiardi",
+          "category": "Peserta",
+          "sourceRow": 172
+        },
+        {
+          "seat": 54,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 173
+        },
+        {
+          "seat": 55,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 174
+        },
+        {
+          "seat": 56,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 175
+        },
+        {
+          "seat": 57,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 176
+        },
+        {
+          "seat": 58,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 177
+        },
+        {
+          "seat": 59,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 178
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "operator": "Bin Ilyas",
+      "capacity": 59,
+      "passengers": 53,
+      "participants": 53,
+      "foundation": 0,
+      "crew": 0,
+      "vacant": 6,
+      "crewSeats": [],
+      "foundationSeats": [],
+      "vacantSeats": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "manifest": [
+        {
+          "seat": 1,
+          "nama": "Shahila Petricia",
+          "category": "Peserta",
+          "sourceRow": 179
+        },
+        {
+          "seat": 2,
+          "nama": "Mahmud",
+          "category": "Peserta",
+          "sourceRow": 180
+        },
+        {
+          "seat": 3,
+          "nama": "Qonita Hilyatul Firdausa",
+          "category": "Peserta",
+          "sourceRow": 181
+        },
+        {
+          "seat": 4,
+          "nama": "Faradilla Dwi Aryani",
+          "category": "Peserta",
+          "sourceRow": 182
+        },
+        {
+          "seat": 5,
+          "nama": "Ade Aulia Pramudhita",
+          "category": "Peserta",
+          "sourceRow": 183
+        },
+        {
+          "seat": 6,
+          "nama": "Siti Khadijah Icha Olivia",
+          "category": "Peserta",
+          "sourceRow": 184
+        },
+        {
+          "seat": 7,
+          "nama": "Ahmad Irsyaduddin Brillianto",
+          "category": "Peserta",
+          "sourceRow": 185
+        },
+        {
+          "seat": 8,
+          "nama": "Muhamad Febra Aqmal",
+          "category": "Peserta",
+          "sourceRow": 186
+        },
+        {
+          "seat": 9,
+          "nama": "Alicia Andiayani Anugerah Riswanto",
+          "category": "Peserta",
+          "sourceRow": 187
+        },
+        {
+          "seat": 10,
+          "nama": "Aburizal Nuraulia Ikhsan",
+          "category": "Peserta",
+          "sourceRow": 188
+        },
+        {
+          "seat": 11,
+          "nama": "Belinda Vaniaprima",
+          "category": "Peserta",
+          "sourceRow": 189
+        },
+        {
+          "seat": 12,
+          "nama": "Salsabila",
+          "category": "Peserta",
+          "sourceRow": 190
+        },
+        {
+          "seat": 13,
+          "nama": "Khoyyiroh Zatil Aqmar",
+          "category": "Peserta",
+          "sourceRow": 191
+        },
+        {
+          "seat": 14,
+          "nama": "Tubagus Daiva Ardila",
+          "category": "Peserta",
+          "sourceRow": 192
+        },
+        {
+          "seat": 15,
+          "nama": "Fajar Aditya Suharto",
+          "category": "Peserta",
+          "sourceRow": 193
+        },
+        {
+          "seat": 16,
+          "nama": "Ardianto Simanjuntak",
+          "category": "Peserta",
+          "sourceRow": 194
+        },
+        {
+          "seat": 17,
+          "nama": "Prasetya Angga Saputra",
+          "category": "Peserta",
+          "sourceRow": 195
+        },
+        {
+          "seat": 18,
+          "nama": "Nabila Dewi Puspitasari",
+          "category": "Peserta",
+          "sourceRow": 196
+        },
+        {
+          "seat": 19,
+          "nama": "Ramzie Dwiki Firnanda",
+          "category": "Peserta",
+          "sourceRow": 197
+        },
+        {
+          "seat": 20,
+          "nama": "Arjuna Prawira Jaya Diningrat",
+          "category": "Peserta",
+          "sourceRow": 198
+        },
+        {
+          "seat": 21,
+          "nama": "Sadira Rafa Amalia",
+          "category": "Peserta",
+          "sourceRow": 199
+        },
+        {
+          "seat": 22,
+          "nama": "Awalia Salma Farikhah",
+          "category": "Peserta",
+          "sourceRow": 200
+        },
+        {
+          "seat": 23,
+          "nama": "Rofil Ramdani",
+          "category": "Peserta",
+          "sourceRow": 201
+        },
+        {
+          "seat": 24,
+          "nama": "Imelda Kirana",
+          "category": "Peserta",
+          "sourceRow": 202
+        },
+        {
+          "seat": 25,
+          "nama": "Yoja Anjarwatussolekah",
+          "category": "Peserta",
+          "sourceRow": 203
+        },
+        {
+          "seat": 26,
+          "nama": "Andharu Daffa Aji",
+          "category": "Peserta",
+          "sourceRow": 204
+        },
+        {
+          "seat": 27,
+          "nama": "Firsto Al Kautsar Jagad Kurniaji",
+          "category": "Peserta",
+          "sourceRow": 205
+        },
+        {
+          "seat": 28,
+          "nama": "Rafi Adi Prapta Taufik",
+          "category": "Peserta",
+          "sourceRow": 206
+        },
+        {
+          "seat": 29,
+          "nama": "Alwiyah Mulachela",
+          "category": "Peserta",
+          "sourceRow": 207
+        },
+        {
+          "seat": 30,
+          "nama": "Danis Fakhrul Arifin",
+          "category": "Peserta",
+          "sourceRow": 208
+        },
+        {
+          "seat": 31,
+          "nama": "M. Sulthon Syafiq Daniala Romli",
+          "category": "Peserta",
+          "sourceRow": 209
+        },
+        {
+          "seat": 32,
+          "nama": "Fajri Islami Akbar",
+          "category": "Peserta",
+          "sourceRow": 210
+        },
+        {
+          "seat": 33,
+          "nama": "Najwa Salsa Bella",
+          "category": "Peserta",
+          "sourceRow": 211
+        },
+        {
+          "seat": 34,
+          "nama": "Arisma Shaskia Paramita",
+          "category": "Peserta",
+          "sourceRow": 212
+        },
+        {
+          "seat": 35,
+          "nama": "Siti Nadzirah",
+          "category": "Peserta",
+          "sourceRow": 213
+        },
+        {
+          "seat": 36,
+          "nama": "Yunita Fatma Ayunidya",
+          "category": "Peserta",
+          "sourceRow": 214
+        },
+        {
+          "seat": 37,
+          "nama": "Lusia Ira Widya",
+          "category": "Peserta",
+          "sourceRow": 215
+        },
+        {
+          "seat": 38,
+          "nama": "Syapira Ghiska Nanda",
+          "category": "Peserta",
+          "sourceRow": 216
+        },
+        {
+          "seat": 39,
+          "nama": "Putri Delvi Silvia",
+          "category": "Peserta",
+          "sourceRow": 217
+        },
+        {
+          "seat": 40,
+          "nama": "Alya Fitri Astari",
+          "category": "Peserta",
+          "sourceRow": 218
+        },
+        {
+          "seat": 41,
+          "nama": "Nur Junita",
+          "category": "Peserta",
+          "sourceRow": 219
+        },
+        {
+          "seat": 42,
+          "nama": "Tri Mei Apta Arjanti",
+          "category": "Peserta",
+          "sourceRow": 220
+        },
+        {
+          "seat": 43,
+          "nama": "Zahrani Dwi Aryanti",
+          "category": "Peserta",
+          "sourceRow": 221
+        },
+        {
+          "seat": 44,
+          "nama": "Habiba Rodhiana",
+          "category": "Peserta",
+          "sourceRow": 222
+        },
+        {
+          "seat": 45,
+          "nama": "Rio Ferdinand Munthe",
+          "category": "Peserta",
+          "sourceRow": 223
+        },
+        {
+          "seat": 46,
+          "nama": "Abdan Habib Bait Mahbubi",
+          "category": "Peserta",
+          "sourceRow": 224
+        },
+        {
+          "seat": 47,
+          "nama": "Yoanes De Britto Anthony Aksama",
+          "category": "Peserta",
+          "sourceRow": 225
+        },
+        {
+          "seat": 48,
+          "nama": "Azmi Arifatus Salma",
+          "category": "Peserta",
+          "sourceRow": 226
+        },
+        {
+          "seat": 49,
+          "nama": "Nayla Rizka Nurfadilla Parma",
+          "category": "Peserta",
+          "sourceRow": 227
+        },
+        {
+          "seat": 50,
+          "nama": "Mochamad Adi Krisnawan",
+          "category": "Peserta",
+          "sourceRow": 228
+        },
+        {
+          "seat": 51,
+          "nama": "Febrion Caviezel Lumban Batu",
+          "category": "Peserta",
+          "sourceRow": 229
+        },
+        {
+          "seat": 52,
+          "nama": "Brikita Rahel Silaban",
+          "category": "Peserta",
+          "sourceRow": 230
+        },
+        {
+          "seat": 53,
+          "nama": "Sinta Bella Wati",
+          "category": "Peserta",
+          "sourceRow": 231
+        },
+        {
+          "seat": 54,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 232
+        },
+        {
+          "seat": 55,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 233
+        },
+        {
+          "seat": 56,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 234
+        },
+        {
+          "seat": 57,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 235
+        },
+        {
+          "seat": 58,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 236
+        },
+        {
+          "seat": 59,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 237
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "operator": "Bin Ilyas",
+      "capacity": 59,
+      "passengers": 53,
+      "participants": 53,
+      "foundation": 0,
+      "crew": 0,
+      "vacant": 6,
+      "crewSeats": [],
+      "foundationSeats": [],
+      "vacantSeats": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "manifest": [
+        {
+          "seat": 1,
+          "nama": "Fadly Nabil Liantama",
+          "category": "Peserta",
+          "sourceRow": 238
+        },
+        {
+          "seat": 2,
+          "nama": "Muhammad Brian Maulana Adiarto",
+          "category": "Peserta",
+          "sourceRow": 239
+        },
+        {
+          "seat": 3,
+          "nama": "Najwa Putri Indira Kusuma",
+          "category": "Peserta",
+          "sourceRow": 240
+        },
+        {
+          "seat": 4,
+          "nama": "Jonathan Cristofel Siburian",
+          "category": "Peserta",
+          "sourceRow": 241
+        },
+        {
+          "seat": 5,
+          "nama": "Nabila Ayu Az Zahra",
+          "category": "Peserta",
+          "sourceRow": 242
+        },
+        {
+          "seat": 6,
+          "nama": "Tisna Prima Ramadhan",
+          "category": "Peserta",
+          "sourceRow": 243
+        },
+        {
+          "seat": 7,
+          "nama": "Keysia Cinta Mutiara Simangunsong",
+          "category": "Peserta",
+          "sourceRow": 244
+        },
+        {
+          "seat": 8,
+          "nama": "Lala Diana Mita",
+          "category": "Peserta",
+          "sourceRow": 245
+        },
+        {
+          "seat": 9,
+          "nama": "Maya Puspita Sari",
+          "category": "Peserta",
+          "sourceRow": 246
+        },
+        {
+          "seat": 10,
+          "nama": "Sharrin Nessia Maulida",
+          "category": "Peserta",
+          "sourceRow": 247
+        },
+        {
+          "seat": 11,
+          "nama": "Fauzi Fadhlurrohman",
+          "category": "Peserta",
+          "sourceRow": 248
+        },
+        {
+          "seat": 12,
+          "nama": "Megan Madeeha",
+          "category": "Peserta",
+          "sourceRow": 249
+        },
+        {
+          "seat": 13,
+          "nama": "Annisa Hana Devi",
+          "category": "Peserta",
+          "sourceRow": 250
+        },
+        {
+          "seat": 14,
+          "nama": "Alaicha Rahmadhania Putri Wibisono",
+          "category": "Peserta",
+          "sourceRow": 251
+        },
+        {
+          "seat": 15,
+          "nama": "Shapna Nindri Ganesti",
+          "category": "Peserta",
+          "sourceRow": 252
+        },
+        {
+          "seat": 16,
+          "nama": "Andika Alfiano",
+          "category": "Peserta",
+          "sourceRow": 253
+        },
+        {
+          "seat": 17,
+          "nama": "Nurlaela",
+          "category": "Peserta",
+          "sourceRow": 254
+        },
+        {
+          "seat": 18,
+          "nama": "Nice Anisafitri",
+          "category": "Peserta",
+          "sourceRow": 255
+        },
+        {
+          "seat": 19,
+          "nama": "Carissa Dea Lova Br. Purba",
+          "category": "Peserta",
+          "sourceRow": 256
+        },
+        {
+          "seat": 20,
+          "nama": "Muhammad Ulinnuha",
+          "category": "Peserta",
+          "sourceRow": 257
+        },
+        {
+          "seat": 21,
+          "nama": "Akhdan Novrizal Tumanggor",
+          "category": "Peserta",
+          "sourceRow": 258
+        },
+        {
+          "seat": 22,
+          "nama": "Marsya Nurul Aulia",
+          "category": "Peserta",
+          "sourceRow": 259
+        },
+        {
+          "seat": 23,
+          "nama": "Ardi Maulana Ahmad",
+          "category": "Peserta",
+          "sourceRow": 260
+        },
+        {
+          "seat": 24,
+          "nama": "Shofiyyatul Ghoniyyah",
+          "category": "Peserta",
+          "sourceRow": 261
+        },
+        {
+          "seat": 25,
+          "nama": "Muhammad Dzaky Al Ghazy",
+          "category": "Peserta",
+          "sourceRow": 262
+        },
+        {
+          "seat": 26,
+          "nama": "Khaerunnisa Az-zahra",
+          "category": "Peserta",
+          "sourceRow": 263
+        },
+        {
+          "seat": 27,
+          "nama": "Diva Nisa Nuruzulfah",
+          "category": "Peserta",
+          "sourceRow": 264
+        },
+        {
+          "seat": 28,
+          "nama": "Tiara Priskila Ester Lumi",
+          "category": "Peserta",
+          "sourceRow": 265
+        },
+        {
+          "seat": 29,
+          "nama": "Nasywa Dava Fajrina",
+          "category": "Peserta",
+          "sourceRow": 266
+        },
+        {
+          "seat": 30,
+          "nama": "Tepidi Tibakoto",
+          "category": "Peserta",
+          "sourceRow": 267
+        },
+        {
+          "seat": 31,
+          "nama": "Annisa Balqis Kusuma Putri",
+          "category": "Peserta",
+          "sourceRow": 268
+        },
+        {
+          "seat": 32,
+          "nama": "Muhamad Fibril Abhigail",
+          "category": "Peserta",
+          "sourceRow": 269
+        },
+        {
+          "seat": 33,
+          "nama": "Rafiudin Al Hamidy",
+          "category": "Peserta",
+          "sourceRow": 270
+        },
+        {
+          "seat": 34,
+          "nama": "Mei Nor Hafizal",
+          "category": "Peserta",
+          "sourceRow": 271
+        },
+        {
+          "seat": 35,
+          "nama": "Sulthan Rafi Albasith",
+          "category": "Peserta",
+          "sourceRow": 272
+        },
+        {
+          "seat": 36,
+          "nama": "Rosava Artya Meidiya",
+          "category": "Peserta",
+          "sourceRow": 273
+        },
+        {
+          "seat": 37,
+          "nama": "Shafa Feby Ayuningtyas",
+          "category": "Peserta",
+          "sourceRow": 274
+        },
+        {
+          "seat": 38,
+          "nama": "Bintang Simparico",
+          "category": "Peserta",
+          "sourceRow": 275
+        },
+        {
+          "seat": 39,
+          "nama": "Nafisha Prita Aurellya",
+          "category": "Peserta",
+          "sourceRow": 276
+        },
+        {
+          "seat": 40,
+          "nama": "Farah Gunawan",
+          "category": "Peserta",
+          "sourceRow": 277
+        },
+        {
+          "seat": 41,
+          "nama": "Earlene Naifah Yumna Shakti",
+          "category": "Peserta",
+          "sourceRow": 278
+        },
+        {
+          "seat": 42,
+          "nama": "Muhammad Bona Satya Pratama",
+          "category": "Peserta",
+          "sourceRow": 279
+        },
+        {
+          "seat": 43,
+          "nama": "Muhammad Kafa Billah",
+          "category": "Peserta",
+          "sourceRow": 280
+        },
+        {
+          "seat": 44,
+          "nama": "Azza Almira Lalitya",
+          "category": "Peserta",
+          "sourceRow": 281
+        },
+        {
+          "seat": 45,
+          "nama": "Hastantio Ridhwandi Adam",
+          "category": "Peserta",
+          "sourceRow": 282
+        },
+        {
+          "seat": 46,
+          "nama": "Arris Ahmad Fadillah",
+          "category": "Peserta",
+          "sourceRow": 283
+        },
+        {
+          "seat": 47,
+          "nama": "Keimal Syah Tawurutubun",
+          "category": "Peserta",
+          "sourceRow": 284
+        },
+        {
+          "seat": 48,
+          "nama": "Aza Ma Rifatun Niswa",
+          "category": "Peserta",
+          "sourceRow": 285
+        },
+        {
+          "seat": 49,
+          "nama": "Adelia Anggarwati",
+          "category": "Peserta",
+          "sourceRow": 286
+        },
+        {
+          "seat": 50,
+          "nama": "Jesenda Reigita Shalom Pasassang",
+          "category": "Peserta",
+          "sourceRow": 287
+        },
+        {
+          "seat": 51,
+          "nama": "Kayla Garnetha Natania",
+          "category": "Peserta",
+          "sourceRow": 288
+        },
+        {
+          "seat": 52,
+          "nama": "Raihan Dwindra Kusuma",
+          "category": "Peserta",
+          "sourceRow": 289
+        },
+        {
+          "seat": 53,
+          "nama": "Chelsea Aulia Cahyono",
+          "category": "Peserta",
+          "sourceRow": 290
+        },
+        {
+          "seat": 54,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 291
+        },
+        {
+          "seat": 55,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 292
+        },
+        {
+          "seat": 56,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 293
+        },
+        {
+          "seat": 57,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 294
+        },
+        {
+          "seat": 58,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 295
+        },
+        {
+          "seat": 59,
+          "nama": "Slot Kosong",
+          "category": "Slot",
+          "sourceRow": 296
+        }
       ]
     }
   ],
@@ -7316,7 +7706,7 @@
       "destination": "Grha Pertamina",
       "sourceSheet": "Bus List Grha",
       "units": 5,
-      "allocationMode": "ASB groups; owner instruction 2 December 2026"
+      "allocationMode": "Bus List Grha source row order, refreshed 3 December 2026"
     }
   ],
   "roundTables": [
@@ -11038,7 +11428,7 @@
     "basis": "Existing 269 itinerary participants, joined to current Group List; not all 493 original Group List entries are bus passengers.",
     "workbookModifiedAt": "2026-12-02T11:11:52.275Z",
     "abdulGroup": 1,
-    "completeGroupsTogether": true,
+    "completeGroupsTogether": false,
     "duplicateGroupHandling": "Ardi Maulana Ahmad is listed in Tim 13 and 14 in the source. Both teams share one bus; he occupies one seat.",
     "staff": {
       "2026-12-03": {
@@ -11046,10 +11436,26 @@
         "crew": 6
       },
       "2026-12-04": {
-        "foundation": 21,
-        "crew": 5
+        "foundation": 0,
+        "crew": 2
       }
     },
-    "seatNumbering": "Panitia first, then consecutive team blocks, then Tim PF. Numbers are the event seating allocation."
+    "seatNumbering": "3 December: existing ASB blocks. 4 December: consecutive row position within each source bus, including vacant rows.",
+    "completeGroupsTogetherDates": [
+      "2026-12-03"
+    ]
+  },
+  "grhaSource": {
+    "sheet": "Bus List Grha",
+    "workbookModifiedAt": "2026-12-03T16:32:29.645Z",
+    "allocationMode": "Exact source row order; Slot Kosong remains vacant",
+    "unlistedParticipants": [
+      "Abdul Raziq",
+      "Chiara Chantika Chairunisa"
+    ],
+    "verifiedNameAlias": {
+      "Muhammad Naufal": "Muhammad Naufal Khoiron"
+    },
+    "aliasEvidence": "Same phone in KHDTK and Grha source sheets; phone not exported"
   }
 }

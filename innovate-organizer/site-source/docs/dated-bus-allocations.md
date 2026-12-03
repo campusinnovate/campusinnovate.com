@@ -1,3 +1,13 @@
+# Current Grha allocation · 3 December 2026
+
+The owner requested the latest Bus List Grha sheet as the exact source, superseding the historical ASB regrouping for 4 December only. Workbook modified 2026-12-03T16:32:29.645Z, downloaded read-only. Five buses have 59 source rows each: 267 participants, two named panitia (Tirta and Fadhil), and 26 Slot Kosong rows. No LO or team labels are shown in Grha bus cards. Names and row order, including vacant rows, match the sheet. Seat numbers denote row position within each bus.
+
+Participant counts: 54, 54, 53, 53, 53. Named panitia counts: 1, 1, 0, 0, 0. Vacant counts: 4, 4, 6, 6, 6. Vacant rows are not PF reservations. Abdul Raziq and Chiara are absent from this sheet, so only their Grha assignments are cleared. Their rooms, ASB memberships and KHDTK assignments remain. Muhammad Naufal Khoiron is joined to existing Muhammad Naufal using an exact source phone match between the two bus sheets; the phone is not exported. The Grha source name is searchable and displayed for 4 December.
+
+The 3 December nine-bus data, seat order, PDF, room assignments/PJs, full ASB directory, and name-only arrival popup remain unchanged. Both route aliases are identical. The sanitized fixture preserves source rows for exact manifest and search verification without private phone fields.
+
+## Historical context (superseded for 4 December)
+
 The arrival popup is name-first: a name input only, with no date selector. The full-page inline date selector and date-specific search logic remain available.
 
 # Date-specific search correction

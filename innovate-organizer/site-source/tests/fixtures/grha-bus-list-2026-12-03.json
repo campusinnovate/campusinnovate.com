@@ -1,0 +1,2067 @@
+[
+  {
+    "row": 2,
+    "bus": 1,
+    "nama": "Nelci Lenorci Fenanlabir",
+    "kampus": "Universitas Lelemuku Saumlaki",
+    "category": "Peserta"
+  },
+  {
+    "row": 3,
+    "bus": 1,
+    "nama": "Hafizh Naufal Fahrizaldy",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 4,
+    "bus": 1,
+    "nama": "Muhammad Naufal Khoiron",
+    "kampus": "Universitas pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 5,
+    "bus": 1,
+    "nama": "Gabriella Ranya Cleodora",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 6,
+    "bus": 1,
+    "nama": "Febriana Nur Hidayah",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 7,
+    "bus": 1,
+    "nama": "Anggita Sukma Anggun Simbolon",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 8,
+    "bus": 1,
+    "nama": "Nashriyyah Nur Imani",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 9,
+    "bus": 1,
+    "nama": "Muhammad Dewa Sampurna Putra Siliwangi",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 10,
+    "bus": 1,
+    "nama": "Zulhafiz Al Bukhory",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 11,
+    "bus": 1,
+    "nama": "Hardian Akhsan Irawan",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 12,
+    "bus": 1,
+    "nama": "Teguh Iman Saputra",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 13,
+    "bus": 1,
+    "nama": "Handara Kinasih Maheswara Poerwadi",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 14,
+    "bus": 1,
+    "nama": "Muhammad Salman Alfauzan Dudayev",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 15,
+    "bus": 1,
+    "nama": "Rosya Nur Qomariyah",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 16,
+    "bus": 1,
+    "nama": "Muhamad Lukman Hakim",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 17,
+    "bus": 1,
+    "nama": "Bimasakti Nayottama",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 18,
+    "bus": 1,
+    "nama": "Aidil Tegar Ramadhani",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 19,
+    "bus": 1,
+    "nama": "Nanda Adis Nurapriliani",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 20,
+    "bus": 1,
+    "nama": "Aulia Eva Rosanda",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 21,
+    "bus": 1,
+    "nama": "Daffa Ailla Ardika",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 22,
+    "bus": 1,
+    "nama": "Adinda Putri Azzahra",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 23,
+    "bus": 1,
+    "nama": "Muhammad Dwi Rama",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 24,
+    "bus": 1,
+    "nama": "Zakiati Latifa",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 25,
+    "bus": 1,
+    "nama": "Fakhri Galih Syaefudin",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 26,
+    "bus": 1,
+    "nama": "Resal Abdi Alhaqi",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 27,
+    "bus": 1,
+    "nama": "Adzkya Laini Putri",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 28,
+    "bus": 1,
+    "nama": "Nadia Azka Silmy Ahsani",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 29,
+    "bus": 1,
+    "nama": "Septi Aulia",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 30,
+    "bus": 1,
+    "nama": "Witri Suharyatin",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 31,
+    "bus": 1,
+    "nama": "Cristian Michael Halim",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 32,
+    "bus": 1,
+    "nama": "Fadiyah Azzah Maisarah Yusuf",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 33,
+    "bus": 1,
+    "nama": "Taufiq Sadri",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 34,
+    "bus": 1,
+    "nama": "Danial Ghazi Arsyad",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 35,
+    "bus": 1,
+    "nama": "Ayunisa Hafsari Ningsih",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 36,
+    "bus": 1,
+    "nama": "Shabrina Aulia Denafa",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 37,
+    "bus": 1,
+    "nama": "Wa Safariana",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 38,
+    "bus": 1,
+    "nama": "Nabil Faiz Pangestu",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 39,
+    "bus": 1,
+    "nama": "Rafiq Wahid Alifudin",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 40,
+    "bus": 1,
+    "nama": "Adeyla Okta Ramadhani",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 41,
+    "bus": 1,
+    "nama": "Malika Eliza Rahman",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 42,
+    "bus": 1,
+    "nama": "Ghaitsaa Azira",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 43,
+    "bus": 1,
+    "nama": "Arif Febianto",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 44,
+    "bus": 1,
+    "nama": "Benediktus Teti Nahak",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 45,
+    "bus": 1,
+    "nama": "Anggiana Chantika Fitri",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 46,
+    "bus": 1,
+    "nama": "Sabrina Nuraida Sasongko",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 47,
+    "bus": 1,
+    "nama": "Michael Joe Feris Siahaan",
+    "kampus": "Institut Teknologi Bandung",
+    "category": "Peserta"
+  },
+  {
+    "row": 48,
+    "bus": 1,
+    "nama": "Faiza Tika Aulia Arifin",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 49,
+    "bus": 1,
+    "nama": "Niko Panggabean",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 50,
+    "bus": 1,
+    "nama": "Putra Safira Mahardika",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 51,
+    "bus": 1,
+    "nama": "Raden Naufal Al Fikri",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 52,
+    "bus": 1,
+    "nama": "Mukhammad Abdul Zunus",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 53,
+    "bus": 1,
+    "nama": "Rio Apriyansyah",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 54,
+    "bus": 1,
+    "nama": "Jajik Pangestu",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 55,
+    "bus": 1,
+    "nama": "Syifa Rajiih",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 56,
+    "bus": 1,
+    "nama": "Tirta",
+    "kampus": null,
+    "category": "Panitia"
+  },
+  {
+    "row": 57,
+    "bus": 1,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 58,
+    "bus": 1,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 59,
+    "bus": 1,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 60,
+    "bus": 1,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 61,
+    "bus": 2,
+    "nama": "Absalom Sergio Aquero Rombon",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 62,
+    "bus": 2,
+    "nama": "Faiz Rahmatullah",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 63,
+    "bus": 2,
+    "nama": "Suci Ramadhani Siregar",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 64,
+    "bus": 2,
+    "nama": "Iko Nugroho",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 65,
+    "bus": 2,
+    "nama": "Ahdan Rozakun Nawafi",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 66,
+    "bus": 2,
+    "nama": "Ghina Naila Lestari",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 67,
+    "bus": 2,
+    "nama": "Suci Maharani",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 68,
+    "bus": 2,
+    "nama": "Mourlen Lm. Situmorang",
+    "kampus": "Universitas Udayana",
+    "category": "Peserta"
+  },
+  {
+    "row": 69,
+    "bus": 2,
+    "nama": "Zia Zahron",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 70,
+    "bus": 2,
+    "nama": "Anggi Ilwansyah",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 71,
+    "bus": 2,
+    "nama": "Fathu Royan Alkayisa",
+    "kampus": "Institut Teknologi Bandung",
+    "category": "Peserta"
+  },
+  {
+    "row": 72,
+    "bus": 2,
+    "nama": "Aniq Rahma Aisyina",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 73,
+    "bus": 2,
+    "nama": "Lucas Unggul Abimanyu Kusuma Hadi",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 74,
+    "bus": 2,
+    "nama": "Rafeyfa Nathazwa Affida",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 75,
+    "bus": 2,
+    "nama": "Ramadhani Anwar",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 76,
+    "bus": 2,
+    "nama": "Nico Virya Ananta",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 77,
+    "bus": 2,
+    "nama": "Juneo Caesar Azis Wibowo",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 78,
+    "bus": 2,
+    "nama": "Waiel Rahid",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 79,
+    "bus": 2,
+    "nama": "Zata Amanda Shafira",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 80,
+    "bus": 2,
+    "nama": "Nehan Ruwayfi Mika Rahil",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 81,
+    "bus": 2,
+    "nama": "Imelda Andriani Komala",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 82,
+    "bus": 2,
+    "nama": "Guido Owen Banaorudu Moho",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 83,
+    "bus": 2,
+    "nama": "Nathanael Aditya Nugraha",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 84,
+    "bus": 2,
+    "nama": "Raihan Al Farizi",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 85,
+    "bus": 2,
+    "nama": "Faathimah Annaafiah",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 86,
+    "bus": 2,
+    "nama": "Diky Indra Permana",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 87,
+    "bus": 2,
+    "nama": "Khaulah Ummaira Al Khansa",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 88,
+    "bus": 2,
+    "nama": "Tessa B.l. Manurung",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 89,
+    "bus": 2,
+    "nama": "Dwi Yanti Adam Makno",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 90,
+    "bus": 2,
+    "nama": "Aurelia Mecca Andjani",
+    "kampus": "Institut Teknologi Bandung",
+    "category": "Peserta"
+  },
+  {
+    "row": 91,
+    "bus": 2,
+    "nama": "Vica Lovina",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 92,
+    "bus": 2,
+    "nama": "Syifa Nabila Dyanto",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 93,
+    "bus": 2,
+    "nama": "Farrel Rayhan Sudiana",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 94,
+    "bus": 2,
+    "nama": "Fabio Firmani",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 95,
+    "bus": 2,
+    "nama": "Hazel Tsaqif Arrizqy",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 96,
+    "bus": 2,
+    "nama": "Farhan Fariz Rizqullah",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 97,
+    "bus": 2,
+    "nama": "Syifa Azzahra",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 98,
+    "bus": 2,
+    "nama": "Rahma Rizqia",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 99,
+    "bus": 2,
+    "nama": "Auliya Atika Mauliani",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 100,
+    "bus": 2,
+    "nama": "Tantri Liuyi",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 101,
+    "bus": 2,
+    "nama": "Markus Nababan",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 102,
+    "bus": 2,
+    "nama": "Putriani Pirma A Sagala",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 103,
+    "bus": 2,
+    "nama": "Mohammad Shan Athar Belmiro",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 104,
+    "bus": 2,
+    "nama": "Muhammad Qolbi Imansyah",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 105,
+    "bus": 2,
+    "nama": "Salman Al Farisi",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 106,
+    "bus": 2,
+    "nama": "Aqila Bahiratul Hakimah",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 107,
+    "bus": 2,
+    "nama": "I Gusti Agung Putu Sri Purnami Padmawati",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 108,
+    "bus": 2,
+    "nama": "Finastika Khoirunisa",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 109,
+    "bus": 2,
+    "nama": "Fajar Dwi Saputra",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 110,
+    "bus": 2,
+    "nama": "Bryan Nathanael Saragih",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 111,
+    "bus": 2,
+    "nama": "Laudya Shela Pangaribuan",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 112,
+    "bus": 2,
+    "nama": "Boston Sagala",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 113,
+    "bus": 2,
+    "nama": "Aqilla Sakhaa Ar Ridwan",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 114,
+    "bus": 2,
+    "nama": "Belvana Khansa Ramadhani",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 115,
+    "bus": 2,
+    "nama": "Fadhil",
+    "kampus": null,
+    "category": "Panitia"
+  },
+  {
+    "row": 116,
+    "bus": 2,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 117,
+    "bus": 2,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 118,
+    "bus": 2,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 119,
+    "bus": 2,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 120,
+    "bus": 3,
+    "nama": "Muhammad Syafrie Agung Handaya",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 121,
+    "bus": 3,
+    "nama": "Nadia Rahma Azalea Putri",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 122,
+    "bus": 3,
+    "nama": "Mohammad Khanif Nur Khannan",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 123,
+    "bus": 3,
+    "nama": "Raden Putro Prakoso Rahmat",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 124,
+    "bus": 3,
+    "nama": "Al Fharidz Fajar Ramadhansyah",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 125,
+    "bus": 3,
+    "nama": "Rizki Adnan Affandi",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 126,
+    "bus": 3,
+    "nama": "Mohammad Zanny",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 127,
+    "bus": 3,
+    "nama": "Sheza Vanisha Kalila",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 128,
+    "bus": 3,
+    "nama": "Ridwan Yoga Saputra",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 129,
+    "bus": 3,
+    "nama": "Mulan Reihat En Nejad",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 130,
+    "bus": 3,
+    "nama": "Muhammad Febriansyah Rizqiamaluddin",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 131,
+    "bus": 3,
+    "nama": "Marvien Lee",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 132,
+    "bus": 3,
+    "nama": "Muhammad Fathur Sabila",
+    "kampus": "Universitas Jambi",
+    "category": "Peserta"
+  },
+  {
+    "row": 133,
+    "bus": 3,
+    "nama": "Arya Zidan Zidnafan",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 134,
+    "bus": 3,
+    "nama": "Chesya Adelya",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 135,
+    "bus": 3,
+    "nama": "Chyndana Vilza Humaidyah",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 136,
+    "bus": 3,
+    "nama": "Raden Roro Almira Mulia Savitri",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 137,
+    "bus": 3,
+    "nama": "Immanuel Rafael Doa Ginting",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 138,
+    "bus": 3,
+    "nama": "Zacky Brayen Alversyah",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 139,
+    "bus": 3,
+    "nama": "Muhammad Hafiz Rahman",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 140,
+    "bus": 3,
+    "nama": "Nadia Azizatun Nafisah",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 141,
+    "bus": 3,
+    "nama": "Fanisa Zahira Priyanka",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 142,
+    "bus": 3,
+    "nama": "Aisya Najma Nadira",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 143,
+    "bus": 3,
+    "nama": "Ranthy Vitria Wijaksana",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 144,
+    "bus": 3,
+    "nama": "Lestin Amelia Rafiqoh",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 145,
+    "bus": 3,
+    "nama": "Bunga Adelya Novianti",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 146,
+    "bus": 3,
+    "nama": "Nadif Imam Febian",
+    "kampus": "Institut Teknologi Bandung",
+    "category": "Peserta"
+  },
+  {
+    "row": 147,
+    "bus": 3,
+    "nama": "Elsya Putri Oktavianingsih",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 148,
+    "bus": 3,
+    "nama": "Satria Panjie Kelana",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 149,
+    "bus": 3,
+    "nama": "Putri Nia Agustin",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 150,
+    "bus": 3,
+    "nama": "Nyi Panca Maulidya",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 151,
+    "bus": 3,
+    "nama": "Marcella Sisilia Sitepu",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 152,
+    "bus": 3,
+    "nama": "Mochamad Ramadhan Aditya Rachman",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 153,
+    "bus": 3,
+    "nama": "Audrey Rania Putri",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 154,
+    "bus": 3,
+    "nama": "Aldo Firma Saragih",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 155,
+    "bus": 3,
+    "nama": "Muhammad Fatih Putra Nugraha",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 156,
+    "bus": 3,
+    "nama": "Betaria Martogi Siregar",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 157,
+    "bus": 3,
+    "nama": "Igreya Hapukh Perdana Ginting",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 158,
+    "bus": 3,
+    "nama": "Raydhan Faza",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 159,
+    "bus": 3,
+    "nama": "Devika Eka Ramadhani",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 160,
+    "bus": 3,
+    "nama": "Raden Rara Sekar Gandes Gantari",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 161,
+    "bus": 3,
+    "nama": "Sarah Noviana C. Simatupang",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 162,
+    "bus": 3,
+    "nama": "Hasna Diva Salsabilla",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 163,
+    "bus": 3,
+    "nama": "Muhammad Adif Febrian",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 164,
+    "bus": 3,
+    "nama": "Arini Sekar Taji",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 165,
+    "bus": 3,
+    "nama": "Suci Mahrani",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 166,
+    "bus": 3,
+    "nama": "Daleya Fakhrun Nisa",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 167,
+    "bus": 3,
+    "nama": "Safna Maulida",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 168,
+    "bus": 3,
+    "nama": "Candra Fradika Yoani",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 169,
+    "bus": 3,
+    "nama": "Dwita Diyah Pratiwi",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 170,
+    "bus": 3,
+    "nama": "Vinon Apip Pranata",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 171,
+    "bus": 3,
+    "nama": "Vallerin Maleachi Sumbayak",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 172,
+    "bus": 3,
+    "nama": "Azril Fahmiardi",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 173,
+    "bus": 3,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 174,
+    "bus": 3,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 175,
+    "bus": 3,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 176,
+    "bus": 3,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 177,
+    "bus": 3,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 178,
+    "bus": 3,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 179,
+    "bus": 4,
+    "nama": "Shahila Petricia",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 180,
+    "bus": 4,
+    "nama": "Mahmud",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 181,
+    "bus": 4,
+    "nama": "Qonita Hilyatul Firdausa",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 182,
+    "bus": 4,
+    "nama": "Faradilla Dwi Aryani",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 183,
+    "bus": 4,
+    "nama": "Ade Aulia Pramudhita",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 184,
+    "bus": 4,
+    "nama": "Siti Khadijah Icha Olivia",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 185,
+    "bus": 4,
+    "nama": "Ahmad Irsyaduddin Brillianto",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 186,
+    "bus": 4,
+    "nama": "Muhamad Febra Aqmal",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 187,
+    "bus": 4,
+    "nama": "Alicia Andiayani Anugerah Riswanto",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 188,
+    "bus": 4,
+    "nama": "Aburizal Nuraulia Ikhsan",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 189,
+    "bus": 4,
+    "nama": "Belinda Vaniaprima",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 190,
+    "bus": 4,
+    "nama": "Salsabila",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 191,
+    "bus": 4,
+    "nama": "Khoyyiroh Zatil Aqmar",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 192,
+    "bus": 4,
+    "nama": "Tubagus Daiva Ardila",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 193,
+    "bus": 4,
+    "nama": "Fajar Aditya Suharto",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 194,
+    "bus": 4,
+    "nama": "Ardianto Simanjuntak",
+    "kampus": "Universitas Padjadjaran",
+    "category": "Peserta"
+  },
+  {
+    "row": 195,
+    "bus": 4,
+    "nama": "Prasetya Angga Saputra",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 196,
+    "bus": 4,
+    "nama": "Nabila Dewi Puspitasari",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 197,
+    "bus": 4,
+    "nama": "Ramzie Dwiki Firnanda",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 198,
+    "bus": 4,
+    "nama": "Arjuna Prawira Jaya Diningrat",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 199,
+    "bus": 4,
+    "nama": "Sadira Rafa Amalia",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 200,
+    "bus": 4,
+    "nama": "Awalia Salma Farikhah",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 201,
+    "bus": 4,
+    "nama": "Rofil Ramdani",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 202,
+    "bus": 4,
+    "nama": "Imelda Kirana",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 203,
+    "bus": 4,
+    "nama": "Yoja Anjarwatussolekah",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 204,
+    "bus": 4,
+    "nama": "Andharu Daffa Aji",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 205,
+    "bus": 4,
+    "nama": "Firsto Al Kautsar Jagad Kurniaji",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 206,
+    "bus": 4,
+    "nama": "Rafi Adi Prapta Taufik",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 207,
+    "bus": 4,
+    "nama": "Alwiyah Mulachela",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 208,
+    "bus": 4,
+    "nama": "Danis Fakhrul Arifin",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 209,
+    "bus": 4,
+    "nama": "M. Sulthon Syafiq Daniala Romli",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 210,
+    "bus": 4,
+    "nama": "Fajri Islami Akbar",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 211,
+    "bus": 4,
+    "nama": "Najwa Salsa Bella",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 212,
+    "bus": 4,
+    "nama": "Arisma Shaskia Paramita",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 213,
+    "bus": 4,
+    "nama": "Siti Nadzirah",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 214,
+    "bus": 4,
+    "nama": "Yunita Fatma Ayunidya",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 215,
+    "bus": 4,
+    "nama": "Lusia Ira Widya",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 216,
+    "bus": 4,
+    "nama": "Syapira Ghiska Nanda",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 217,
+    "bus": 4,
+    "nama": "Putri Delvi Silvia",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 218,
+    "bus": 4,
+    "nama": "Alya Fitri Astari",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 219,
+    "bus": 4,
+    "nama": "Nur Junita",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 220,
+    "bus": 4,
+    "nama": "Tri Mei Apta Arjanti",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 221,
+    "bus": 4,
+    "nama": "Zahrani Dwi Aryanti",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 222,
+    "bus": 4,
+    "nama": "Habiba Rodhiana",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 223,
+    "bus": 4,
+    "nama": "Rio Ferdinand Munthe",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 224,
+    "bus": 4,
+    "nama": "Abdan Habib Bait Mahbubi",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 225,
+    "bus": 4,
+    "nama": "Yoanes De Britto Anthony Aksama",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 226,
+    "bus": 4,
+    "nama": "Azmi Arifatus Salma",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 227,
+    "bus": 4,
+    "nama": "Nayla Rizka Nurfadilla Parma",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 228,
+    "bus": 4,
+    "nama": "Mochamad Adi Krisnawan",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 229,
+    "bus": 4,
+    "nama": "Febrion Caviezel Lumban Batu",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 230,
+    "bus": 4,
+    "nama": "Brikita Rahel Silaban",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 231,
+    "bus": 4,
+    "nama": "Sinta Bella Wati",
+    "kampus": "Universitas Sunan Bonang",
+    "category": "Peserta"
+  },
+  {
+    "row": 232,
+    "bus": 4,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 233,
+    "bus": 4,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 234,
+    "bus": 4,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 235,
+    "bus": 4,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 236,
+    "bus": 4,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 237,
+    "bus": 4,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 238,
+    "bus": 5,
+    "nama": "Fadly Nabil Liantama",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 239,
+    "bus": 5,
+    "nama": "Muhammad Brian Maulana Adiarto",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 240,
+    "bus": 5,
+    "nama": "Najwa Putri Indira Kusuma",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 241,
+    "bus": 5,
+    "nama": "Jonathan Cristofel Siburian",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 242,
+    "bus": 5,
+    "nama": "Nabila Ayu Az Zahra",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 243,
+    "bus": 5,
+    "nama": "Tisna Prima Ramadhan",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 244,
+    "bus": 5,
+    "nama": "Keysia Cinta Mutiara Simangunsong",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 245,
+    "bus": 5,
+    "nama": "Lala Diana Mita",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 246,
+    "bus": 5,
+    "nama": "Maya Puspita Sari",
+    "kampus": "Institut Pertanian Bogor",
+    "category": "Peserta"
+  },
+  {
+    "row": 247,
+    "bus": 5,
+    "nama": "Sharrin Nessia Maulida",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 248,
+    "bus": 5,
+    "nama": "Fauzi Fadhlurrohman",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 249,
+    "bus": 5,
+    "nama": "Megan Madeeha",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 250,
+    "bus": 5,
+    "nama": "Annisa Hana Devi",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 251,
+    "bus": 5,
+    "nama": "Alaicha Rahmadhania Putri Wibisono",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 252,
+    "bus": 5,
+    "nama": "Shapna Nindri Ganesti",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 253,
+    "bus": 5,
+    "nama": "Andika Alfiano",
+    "kampus": "Universitas Jambi",
+    "category": "Peserta"
+  },
+  {
+    "row": 254,
+    "bus": 5,
+    "nama": "Nurlaela",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 255,
+    "bus": 5,
+    "nama": "Nice Anisafitri",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 256,
+    "bus": 5,
+    "nama": "Carissa Dea Lova Br. Purba",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 257,
+    "bus": 5,
+    "nama": "Muhammad Ulinnuha",
+    "kampus": "Politeknik Negeri Cilacap",
+    "category": "Peserta"
+  },
+  {
+    "row": 258,
+    "bus": 5,
+    "nama": "Akhdan Novrizal Tumanggor",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 259,
+    "bus": 5,
+    "nama": "Marsya Nurul Aulia",
+    "kampus": "Universitas Sultan Ageng Tirtayasa",
+    "category": "Peserta"
+  },
+  {
+    "row": 260,
+    "bus": 5,
+    "nama": "Ardi Maulana Ahmad",
+    "kampus": "Universitas Udayana",
+    "category": "Peserta"
+  },
+  {
+    "row": 261,
+    "bus": 5,
+    "nama": "Shofiyyatul Ghoniyyah",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 262,
+    "bus": 5,
+    "nama": "Muhammad Dzaky Al Ghazy",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 263,
+    "bus": 5,
+    "nama": "Khaerunnisa Az-zahra",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 264,
+    "bus": 5,
+    "nama": "Diva Nisa Nuruzulfah",
+    "kampus": "Universitas Wiralodra",
+    "category": "Peserta"
+  },
+  {
+    "row": 265,
+    "bus": 5,
+    "nama": "Tiara Priskila Ester Lumi",
+    "kampus": "Universitas Indonesia",
+    "category": "Peserta"
+  },
+  {
+    "row": 266,
+    "bus": 5,
+    "nama": "Nasywa Dava Fajrina",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 267,
+    "bus": 5,
+    "nama": "Tepidi Tibakoto",
+    "kampus": "Universitas IVET",
+    "category": "Peserta"
+  },
+  {
+    "row": 268,
+    "bus": 5,
+    "nama": "Annisa Balqis Kusuma Putri",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 269,
+    "bus": 5,
+    "nama": "Muhamad Fibril Abhigail",
+    "kampus": "Universitas Singaperbangsa Karawang",
+    "category": "Peserta"
+  },
+  {
+    "row": 270,
+    "bus": 5,
+    "nama": "Rafiudin Al Hamidy",
+    "kampus": "Universitas Pertamina",
+    "category": "Peserta"
+  },
+  {
+    "row": 271,
+    "bus": 5,
+    "nama": "Mei Nor Hafizal",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 272,
+    "bus": 5,
+    "nama": "Sulthan Rafi Albasith",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 273,
+    "bus": 5,
+    "nama": "Rosava Artya Meidiya",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 274,
+    "bus": 5,
+    "nama": "Shafa Feby Ayuningtyas",
+    "kampus": "Universitas Negeri Yogyakarta",
+    "category": "Peserta"
+  },
+  {
+    "row": 275,
+    "bus": 5,
+    "nama": "Bintang Simparico",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 276,
+    "bus": 5,
+    "nama": "Nafisha Prita Aurellya",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 277,
+    "bus": 5,
+    "nama": "Farah Gunawan",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 278,
+    "bus": 5,
+    "nama": "Earlene Naifah Yumna Shakti",
+    "kampus": "Universitas Sebelas Maret",
+    "category": "Peserta"
+  },
+  {
+    "row": 279,
+    "bus": 5,
+    "nama": "Muhammad Bona Satya Pratama",
+    "kampus": "ITPB",
+    "category": "Peserta"
+  },
+  {
+    "row": 280,
+    "bus": 5,
+    "nama": "Muhammad Kafa Billah",
+    "kampus": "Universitas PGRI Ronggolawe Tuban",
+    "category": "Peserta"
+  },
+  {
+    "row": 281,
+    "bus": 5,
+    "nama": "Azza Almira Lalitya",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 282,
+    "bus": 5,
+    "nama": "Hastantio Ridhwandi Adam",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 283,
+    "bus": 5,
+    "nama": "Arris Ahmad Fadillah",
+    "kampus": "Institut Teknologi Sumatera",
+    "category": "Peserta"
+  },
+  {
+    "row": 284,
+    "bus": 5,
+    "nama": "Keimal Syah Tawurutubun",
+    "kampus": "Institut Teknologi Sepuluh Nopember",
+    "category": "Peserta"
+  },
+  {
+    "row": 285,
+    "bus": 5,
+    "nama": "Aza Ma Rifatun Niswa",
+    "kampus": "Universitas Brawijaya",
+    "category": "Peserta"
+  },
+  {
+    "row": 286,
+    "bus": 5,
+    "nama": "Adelia Anggarwati",
+    "kampus": "Universitas Diponegoro",
+    "category": "Peserta"
+  },
+  {
+    "row": 287,
+    "bus": 5,
+    "nama": "Jesenda Reigita Shalom Pasassang",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 288,
+    "bus": 5,
+    "nama": "Kayla Garnetha Natania",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 289,
+    "bus": 5,
+    "nama": "Raihan Dwindra Kusuma",
+    "kampus": "Universitas Gadjah Mada",
+    "category": "Peserta"
+  },
+  {
+    "row": 290,
+    "bus": 5,
+    "nama": "Chelsea Aulia Cahyono",
+    "kampus": "Universitas Airlangga",
+    "category": "Peserta"
+  },
+  {
+    "row": 291,
+    "bus": 5,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 292,
+    "bus": 5,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 293,
+    "bus": 5,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 294,
+    "bus": 5,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 295,
+    "bus": 5,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  },
+  {
+    "row": 296,
+    "bus": 5,
+    "nama": "Slot Kosong",
+    "kampus": null,
+    "category": "Slot"
+  }
+]

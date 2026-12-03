@@ -203,3 +203,5 @@
 [data-event-page="guide"] .bus-grid{align-items:start}
 
 .bus-search-date{margin:12px 0 16px;max-width:420px}.bus-search-date .roster-date{display:block;width:100%;min-height:44px;font-size:14px}
+
+.bus-sheet-manifest .bus-vacant-seat{color:#748096}.bus-sheet-manifest .bus-vacant-seat .bus-seat-number{background:#edf1f7;color:#748096}
