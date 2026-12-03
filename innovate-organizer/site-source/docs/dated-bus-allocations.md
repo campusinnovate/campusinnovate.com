@@ -1,6 +1,8 @@
+The arrival popup is name-first: a name input only, with no date selector. The full-page inline date selector and date-specific search logic remain available.
+
 # Date-specific search correction
 
-The Bus 1 query previously merged 3 and 4 December, returning 66 distinct participants instead of the 30 in the nine-bus KHDTK manifest. Default to 3 December; show explicit date selectors in both inline and popup search. Preserve the selected date when typing or reopening the popup. Remove combined-date mode and match a bus number exactly. Sort bus-query results by the selected date seat number, matching the PDF and bus-card manifest instead of room-list order. No passenger, bus assignment, seat number, room, or staff reservation was changed. The nine PDF manifests match all 269 names and seat numbers in the live bus cards.
+The Bus 1 query previously merged 3 and 4 December, returning 66 distinct participants instead of the 30 in the nine-bus KHDTK manifest. Default to 3 December; show the explicit date selector in inline search. Preserve the selected date when typing or reopening the popup. Remove combined-date mode and match a bus number exactly. Sort bus-query results by the selected date seat number, matching the PDF and bus-card manifest instead of room-list order. No passenger, bus assignment, seat number, room, or staff reservation was changed. The nine PDF manifests match all 269 names and seat numbers in the live bus cards.
 
 ## Current allocation · 2 December 2026, owner instruction
 

@@ -158,5 +158,5 @@ test('nine-bus searches default to 3 December and never merge the two dated mani
  c.renderVals().setModalQ({target:{value:'bus1'}});assert.equal(c.renderVals().busDate,'2026-12-04');assert.equal(c.renderVals().rooms.length,55);
  c.renderVals().setBusDate({target:{value:'all'}});assert.equal(c.renderVals().busDate,'2026-12-03');assert.equal(c.renderVals().rooms.length,30);
  c.renderVals().setModalQ({target:{value:'Abdul Raziq'}});let r=c.renderVals().rooms[0];assert.equal(r.bus,'Bus 2');assert.equal(r.busSeat,14);assert.equal(r.busGrha,'Bus 1');assert.equal(r.busGrhaSeat,13);
- assert.match(html,/id="participant-modal-bus-date"/);assert.doesNotMatch(html,/Kedua tanggal|class="roster-advanced"/);
+ assert.doesNotMatch(html,/id="participant-modal-bus-date"/);assert.match(html,/id="bus-date-filter"/);assert.doesNotMatch(html,/Kedua tanggal|class="roster-advanced"/);
 });
