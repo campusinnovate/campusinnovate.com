@@ -11,8 +11,11 @@ export function leadsInPeriod<T extends { date_added: string; extra_data?: Recor
 }
 export const isWon = (lead: MetricLead) => ['Won', 'Closed Won', 'Deal', 'Paid/Booked'].includes(lead.stage);
 export function leadTemperature(lead: MetricLead): LeadTemperature {
-  const value = lead.extra_data?.lead_temperature;
-  return value === 'cold' || value === 'hot' ? value : 'warm';
+  const stage = lead.stage.trim().toLocaleLowerCase('id-ID');
+  // Temperature follows pipeline progress. The stored legacy/manual value is intentionally ignored.
+  if (/proposal|offer|nego|decision|\bwon\b|\bdeal\b|booked|contract/.test(stage)) return 'hot';
+  if (/cold lead|target|research|unreachable|no response|closed lost|\blost\b|cancelled|canceled/.test(stage)) return 'cold';
+  return 'warm';
 }
 export function temperatureMetrics(leads: MetricLead[]) {
   const summary = { cold:{leads:0,proposal:0,won:0,projects:0}, warm:{leads:0,proposal:0,won:0,projects:0}, hot:{leads:0,proposal:0,won:0,projects:0} };
