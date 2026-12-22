@@ -7177,19 +7177,21 @@ html[data-rk-theme="dark"] body .rk-pos-card dl div{background:rgba(16,29,43,.34
 html[data-rk-theme="dark"] body .rk-pos-temperature-kpis>article,html[data-rk-theme="dark"] body .rk-pos-temperature-insight{color:#e6edf4;background:rgba(25,42,58,.72);border-color:#30475b}html[data-rk-theme="dark"] body .rk-pos-temperature-kpis>article[data-temperature="hot"]{border-top-color:#e1aa52}html[data-rk-theme="dark"] body .rk-pos-temperature-kpis>article[data-temperature="warm"]{border-top-color:#7c9ff2}html[data-rk-theme="dark"] body .rk-pos-temperature-kpis header span,html[data-rk-theme="dark"] body .rk-pos-temperature-kpis>article>div span,html[data-rk-theme="dark"] body .rk-pos-temperature-kpis>article>small,html[data-rk-theme="dark"] body .rk-pos-temperature-insight>header>span,html[data-rk-theme="dark"] body .rk-pos-temperature-insight>p,html[data-rk-theme="dark"] body .rk-pos-temperature-table>div:first-child{color:#a4b5c5}html[data-rk-theme="dark"] body .rk-pos-temp{color:#c2cfda;background:rgba(133,157,178,.14);border-color:#405568}html[data-rk-theme="dark"] body .rk-pos-temp[data-temperature="hot"]{color:#f0c47a}html[data-rk-theme="dark"] body .rk-pos-temp[data-temperature="warm"]{color:#a9c0ff}html[data-rk-theme="dark"] body .rk-pos-temperature-table>div{border-bottom-color:rgba(152,176,197,.15)}html[data-rk-theme="dark"] body .rk-pos-temperature-table>div[data-temperature="hot"] strong{color:#f0c47a}html[data-rk-theme="dark"] body .rk-pos-temperature-table>div[data-temperature="warm"] strong{color:#a9c0ff}html[data-rk-theme="dark"] body .rk-pos-temperature-table>div[data-temperature="cold"] strong{color:#b8c6d1}html[data-rk-theme="dark"] body .rk-pos-temperature-tabs button{color:#c3d0dc;background:#1b3042;border-color:#344c60}html[data-rk-theme="dark"] body .rk-pos-temperature-tabs button[data-active="true"]{color:#b4c8ff;background:rgba(92,130,220,.2)}html[data-rk-theme="dark"] body .rk-pos-temperature-tabs button[data-temperature="hot"][data-active="true"]{color:#f0c47a;background:rgba(222,161,66,.16)}html[data-rk-theme="dark"] body .rk-pos-temperature-tabs button[data-temperature="cold"][data-active="true"]{color:#cad5df;background:rgba(130,149,165,.16)}
 
 
-/* Compact, stage-driven pipeline temperature summary */
-.rk-pos-temperature-strip{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 14px;padding:8px 10px;border:1px solid rgba(114,145,168,.2);border-radius:13px;background:rgba(114,145,168,.045)}
-.rk-pos-temperature-strip-title{margin:0 4px;color:#71899d;font-size:10px;font-weight:850;letter-spacing:.06em;text-transform:uppercase}
-.rk-pos-temperature-strip button{display:flex;align-items:center;gap:9px;min-width:0;padding:7px 10px;border:1px solid rgba(114,145,168,.18);border-radius:9px;background:transparent;color:inherit;text-align:left;font-size:11px}
+/* Compact stage-driven Leads filters and analytics selector */
+.rk-pos-temperature-strip{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:8px 0 14px;padding:8px 10px;border:1px solid rgba(114,145,168,.2);border-radius:12px;background:rgba(114,145,168,.045)}
+.rk-pos-temperature-strip-title{margin:0 7px 0 2px;color:#71899d;font-size:12px;font-weight:850}
+.rk-pos-temperature-strip button{display:flex;align-items:center;gap:9px;min-width:0;padding:7px 10px;border:1px solid rgba(114,145,168,.18);border-radius:9px;background:transparent;color:inherit;text-align:left;font-size:11px;cursor:pointer;transition:background .16s ease,border-color .16s ease}
 .rk-pos-temperature-strip button strong{font-size:11px}
 .rk-pos-temperature-strip button span{color:#71899d;white-space:nowrap}
 .rk-pos-temperature-strip button[data-temperature="hot"] strong{color:#ad6d1a}
 .rk-pos-temperature-strip button[data-temperature="warm"] strong{color:#4a70bd}
 .rk-pos-temperature-strip button[data-temperature="cold"] strong{color:#718292}
 .rk-pos-temperature-strip button[data-active="true"]{background:rgba(92,130,220,.1);border-color:#7191dc}
+.rk-pos-temperature-strip button[data-temperature="hot"][data-active="true"]{background:rgba(222,161,66,.12);border-color:#d99431}
+.rk-pos-temperature-strip button[data-temperature="cold"][data-active="true"]{background:rgba(130,149,165,.12);border-color:#8295a5}
 html[data-rk-theme="dark"] body .rk-pos-temperature-strip{background:rgba(25,42,58,.48);border-color:#30475b}
 html[data-rk-theme="dark"] body .rk-pos-temperature-strip-title,html[data-rk-theme="dark"] body .rk-pos-temperature-strip button span{color:#a4b5c5}
 html[data-rk-theme="dark"] body .rk-pos-temperature-strip button[data-temperature="hot"] strong{color:#f0c47a}
 html[data-rk-theme="dark"] body .rk-pos-temperature-strip button[data-temperature="warm"] strong{color:#a9c0ff}
 html[data-rk-theme="dark"] body .rk-pos-temperature-strip button[data-temperature="cold"] strong{color:#b8c6d1}
-@media(max-width:700px){.rk-pos-temperature-strip{align-items:stretch}.rk-pos-temperature-strip-title{width:100%}.rk-pos-temperature-strip button{width:100%;justify-content:space-between;flex-wrap:wrap}}
+@media(max-width:700px){.rk-pos-temperature-strip{align-items:stretch}.rk-pos-temperature-strip-title{align-self:center}.rk-pos-temperature-strip button{flex:1 1 100%;justify-content:space-between;flex-wrap:wrap}}
