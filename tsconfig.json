@@ -38,6 +38,7 @@
   "exclude": [
     "node_modules",
     "supabase/functions",
+    "innovate-organizer/site-source",
     "**/* 2.ts",
     "**/* 2.tsx"
   ]
