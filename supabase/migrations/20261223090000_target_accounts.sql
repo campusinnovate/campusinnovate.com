@@ -91,6 +91,8 @@ declare result jsonb; begin
  end if;
  select jsonb_build_object(
   'year',target_year,
+  'can_manage',(public.current_user_has_permission('pipeline.manage_self') or public.current_user_has_permission('pipeline.manage_team')),
+  'can_import',public.current_user_has_permission('pipeline.manage_team'),
   'accounts',coalesce((select jsonb_agg(to_jsonb(a)||jsonb_build_object('owner_name',coalesce(m.full_name,m.email::text),'pipeline_lead_code',pl.lead_code,'events',coalesce((select jsonb_agg(jsonb_build_object('event_type',e.event_type,'detail',e.detail,'created_at',e.created_at,'actor_name',coalesce(actor.full_name,actor.email::text)) order by e.created_at desc) from public.target_account_events e left join public.memberships actor on actor.id=e.actor_membership_id where e.target_account_id=a.id),'[]'::jsonb)) order by a.organization)
    from public.target_accounts a left join public.memberships m on m.id=a.owner_membership_id left join public.pipeline_leads pl on pl.id=a.pipeline_lead_id
    where a.year=target_year and a.archived_at is null),'[]'::jsonb),
@@ -117,7 +119,7 @@ begin
  values(coalesce(nullif(payload->>'year','')::int,extract(year from current_date)::int),coalesce(nullif(payload->>'slug',''),lower(regexp_replace(trim(payload->>'organization'),'[^a-zA-Z0-9]+','-','g'))),trim(coalesce(payload->>'organization','')),coalesce(payload->>'region',''),coalesce(payload->>'program_name',''),nullif(payload->>'program_source_url',''),coalesce(array(select jsonb_array_elements_text(coalesce(payload->'proposal_months','[]'::jsonb))::int),'{}'),coalesce(array(select jsonb_array_elements_text(coalesce(payload->'program_months','[]'::jsonb))::int),'{}'),coalesce(nullif(payload->>'schedule_certainty',''),'Perkiraan'),nullif(payload->>'budget_info',''),nullif(payload->>'budget_source_url',''),nullif(payload->>'proposal_estimate_text',''),nullif(payload->>'proposal_estimate_value','')::numeric,nullif(payload->>'contact_unit',''),nullif(payload->>'contact_name',''),nullif(payload->>'email',''),nullif(payload->>'phone',''),nullif(payload->>'whatsapp',''),nullif(payload->>'address',''),nullif(payload->>'website',''),nullif(payload->>'proposal_path',''),nullif(payload->>'contact_source_url',''),coalesce(array(select jsonb_array_elements_text(coalesce(payload->'recommended_service_codes','[]'::jsonb))),'{}'),nullif(payload->>'first_action',''),coalesce(nullif(payload->>'fit',''),'Cocok'),coalesce(nullif(payload->>'status',''),'Belum dihubungi'),owner_id,nullif(payload->>'notes',''),actor,actor)
  on conflict(year,slug) do update set organization=excluded.organization,region=excluded.region,program_name=excluded.program_name,program_source_url=excluded.program_source_url,proposal_months=excluded.proposal_months,program_months=excluded.program_months,schedule_certainty=excluded.schedule_certainty,budget_info=excluded.budget_info,budget_source_url=excluded.budget_source_url,proposal_estimate_text=excluded.proposal_estimate_text,proposal_estimate_value=excluded.proposal_estimate_value,contact_unit=excluded.contact_unit,contact_name=excluded.contact_name,email=excluded.email,phone=excluded.phone,whatsapp=excluded.whatsapp,address=excluded.address,website=excluded.website,proposal_path=excluded.proposal_path,contact_source_url=excluded.contact_source_url,recommended_service_codes=excluded.recommended_service_codes,first_action=excluded.first_action,fit=excluded.fit,status=excluded.status,owner_membership_id=excluded.owner_membership_id,notes=excluded.notes,updated_by_membership_id=actor,updated_at=now()
  returning id into saved;
- insert into public.target_account_events(target_account_id,actor_membership_id,event_type,detail) values(saved,actor,case when target_id is null then 'created_or_imported' else 'updated' end,jsonb_build_object('organization',payload->>'organization'));
+ insert into public.target_account_events(target_account_id,actor_membership_id,event_type,detail) values(saved,actor,case when target_id is null then 'created_or_imported' else 'updated' end,jsonb_build_object('organization',payload->>'organization','changed_fields',coalesce((select jsonb_agg(k) from jsonb_object_keys(payload) k),'[]'::jsonb)));
  return saved;
 end; $$;
 create or replace function public.target_account_action(target_id uuid,action text,reason text default null)
@@ -174,7 +176,7 @@ begin
  insert into public.target_account_events(target_account_id,actor_membership_id,event_type,detail) values(a.id,actor,'moved_to_pipeline',jsonb_build_object('pipeline_lead_id',lead,'proposal_sent_on',proposal_sent_on,'service_code',service_code));
  return lead;
 end; $$;
-grant execute on function public.target_account_workspace(integer) to authenticated;
+revoke all on function public.target_account_workspace(integer),public.save_target_account(uuid,jsonb),public.target_account_action(uuid,text,text),public.import_target_accounts(jsonb),public.move_target_account_to_pipeline(uuid,date,numeric,text,text) from public,anon;\ngrant execute on function public.target_account_workspace(integer) to authenticated;
 grant execute on function public.save_target_account(uuid,jsonb) to authenticated;
 grant execute on function public.target_account_action(uuid,text,text) to authenticated;
 grant execute on function public.import_target_accounts(jsonb) to authenticated;
