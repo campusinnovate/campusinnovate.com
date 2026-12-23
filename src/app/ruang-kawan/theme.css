@@ -1436,3 +1436,51 @@ html[data-rk-theme="dark"] body .bs-target-plan li{color:#b3c2ce;background:rgba
 html[data-rk-theme="dark"] body .bs-target-plan li small{color:#9aaebd}
 html[data-rk-theme="dark"] body .bs-state.attention{color:#f3d18e;background:rgba(180,126,44,.19);border-color:rgba(210,163,82,.28)}
 @media(max-width:680px){.bs-checkpoint-row{grid-template-columns:1fr 1fr}.bs-checkpoint-row label:first-child{grid-column:1/-1}.bs-checkpoint-row>button{justify-self:end}.bs-target-plan li{grid-template-columns:1fr auto}.bs-target-plan li small{grid-column:1/-1}}
+
+
+/* Content Plan: every kanban lane and its nested controls use dark surfaces. */
+html[data-rk-theme="dark"] body .rk-content-foundation{background:radial-gradient(circle at 90% 0%,rgba(50,84,130,.16),transparent 34%),var(--rk-canvas)!important;color:var(--rk-text)!important}
+html[data-rk-theme="dark"] body .rk-content-nav :is(a,button){color:#a9c9e4!important}
+html[data-rk-theme="dark"] body .rk-content-stats article,html[data-rk-theme="dark"] body .rk-content-toolbar,html[data-rk-theme="dark"] body .rk-content-list{background:var(--rk-surface)!important;color:var(--rk-text)!important;border-color:var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-content-board{background:transparent!important}
+html[data-rk-theme="dark"] body .rk-content-board>div{background:linear-gradient(155deg,#142237,#111c2b)!important;color:var(--rk-text)!important;border:1px solid var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-content-board>div>header span{background:#263a52!important;color:#d7e6f5!important}
+html[data-rk-theme="dark"] body .rk-content-card{background:linear-gradient(145deg,#192a40,#142235)!important;color:var(--rk-text)!important;border-color:#31445c!important;box-shadow:0 10px 24px rgba(0,0,0,.2)!important}
+html[data-rk-theme="dark"] body .rk-content-card :is(h3,dd,strong){color:#eef4fb!important}
+html[data-rk-theme="dark"] body .rk-content-card :is(header span,p,dt,footer small,footer>a){color:#a8b8ca!important}
+html[data-rk-theme="dark"] body .rk-content-card-tags span{background:#23364d!important;color:#c2d4e7!important}
+html[data-rk-theme="dark"] body .rk-content-card dl{border-color:#31445a!important}
+html[data-rk-theme="dark"] body .rk-content-card em,html[data-rk-theme="dark"] body .rk-content-list em{background:#26374b!important;color:#c6d7e9!important}
+html[data-rk-theme="dark"] body .rk-content-card em[data-status=in_progress],html[data-rk-theme="dark"] body .rk-content-list em[data-status=in_progress]{background:rgba(189,139,49,.2)!important;color:#f2d48a!important}
+html[data-rk-theme="dark"] body .rk-content-card em[data-status=done],html[data-rk-theme="dark"] body .rk-content-list em[data-status=done]{background:rgba(49,151,111,.2)!important;color:#8ce1b8!important}
+html[data-rk-theme="dark"] body .rk-content-card em[data-status=blocked],html[data-rk-theme="dark"] body .rk-content-list em[data-status=blocked]{background:rgba(171,70,61,.2)!important;color:#ffaaa4!important}
+html[data-rk-theme="dark"] body .rk-content-sources button,html[data-rk-theme="dark"] body .rk-content-controls>span button{background:#192a3f!important;color:#b8c8da!important;border-color:var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-content-sources button[data-active=true],html[data-rk-theme="dark"] body .rk-content-controls>span button[data-active=true]{background:#214c60!important;color:#d9f5eb!important;border-color:#4a8c87!important}
+html[data-rk-theme="dark"] body .rk-content-controls>label,html[data-rk-theme="dark"] body .rk-content-controls select{background:#111c2b!important;color:var(--rk-text)!important;border-color:var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-content-controls input{background:transparent!important;color:var(--rk-text)!important}
+html[data-rk-theme="dark"] body .rk-content-list>header{background:#1a2a3d!important;color:#a8bad0!important}
+html[data-rk-theme="dark"] body .rk-content-list>article{border-color:#283a50!important}
+html[data-rk-theme="dark"] body .rk-content-list :is(strong,button){color:#e5eef8!important}
+html[data-rk-theme="dark"] body .rk-content-list small,html[data-rk-theme="dark"] body .rk-content-empty{color:#a8b8ca!important}
+html[data-rk-theme="dark"] body .rk-content-modal>form,html[data-rk-theme="dark"] body .rk-content-form fieldset{background:#111c2b!important;color:var(--rk-text)!important;border-color:var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-content-modal>form>:is(header,footer){background:#152337!important;color:var(--rk-text)!important;border-color:var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-content-form :is(label,legend){color:#c4d2e2!important}
+html[data-rk-theme="dark"] body .rk-content-form :is(input,select,textarea){background:#0d1726!important;color:var(--rk-text)!important;border-color:#34465d!important}
+html[data-rk-theme="dark"] body .rk-content-modal footer button:not([data-primary]):not([data-danger]){background:#1b2b40!important;color:#d8e4f1!important;border-color:#3a4c62!important}
+html[data-rk-theme="dark"] body .rk-content-modal footer button[data-primary]{background:#2d765f!important;color:#f2fff8!important;border-color:#2d765f!important}
+
+/* Marketing brand cards and dialog fields should not leave pale rectangles in dark mode. */
+html[data-rk-theme="dark"] body .rk-marketing-panel,html[data-rk-theme="dark"] body .rk-marketing-grid{background:transparent!important}
+html[data-rk-theme="dark"] body .rk-marketing-grid article{background:linear-gradient(145deg,#152438,#111c2b)!important;border-color:var(--rk-border)!important;color:var(--rk-text)!important}
+html[data-rk-theme="dark"] body .rk-marketing-grid article dl{background:#1a2b40!important;border:1px solid #2a3d54!important;border-radius:12px;padding:12px!important}
+html[data-rk-theme="dark"] body .rk-marketing-grid article :is(dt,dd){color:#d9e5f1!important}
+html[data-rk-theme="dark"] body .rk-marketing-modal>form{background:#111c2b!important;color:var(--rk-text)!important;border-color:var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-marketing-modal>form>header,html[data-rk-theme="dark"] body .rk-marketing-modal>form>footer{background:#152337!important;color:var(--rk-text)!important;border-color:var(--rk-border)!important}
+html[data-rk-theme="dark"] body .rk-marketing-modal>form>div{background:#111c2b!important}
+html[data-rk-theme="dark"] body .rk-marketing-modal label{color:#c7d4e2!important}
+html[data-rk-theme="dark"] body .rk-marketing-modal :is(input,select,textarea){background:#0d1726!important;color:var(--rk-text)!important;border-color:#34465d!important}
+
+/* Target Account modal actions are neutral slate buttons in dark mode. */
+html[data-rk-theme="dark"] body .rk-target-modal footer button:not(.primary),html[data-rk-theme="dark"] body .rk-target-modal footer .rk-target-button:not(.primary){background:#1a2b40!important;color:#dce8f4!important;border-color:#3a4e65!important}
+html[data-rk-theme="dark"] body .rk-target-modal footer button.primary,html[data-rk-theme="dark"] body .rk-target-modal footer .rk-target-button.primary{background:linear-gradient(135deg,#3b9a7b,#277c69)!important;color:#f1fff8!important;border-color:#4baf8c!important}
+html[data-rk-theme="dark"] body .rk-target-modal header>button{background:#192c3d!important;color:#e6eff7!important}
