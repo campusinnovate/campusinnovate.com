@@ -170,13 +170,17 @@ begin
  else select id into source from public.work_sources where key='pipeline_program' and module_type='pipeline'; business:='Capacity Building Programs'; end if;
  if source is null then raise exception 'Pipeline layanan tidak ditemukan.'; end if;
  owner:=coalesce(a.owner_membership_id,actor);
- payload:=jsonb_build_object('source_id',source,'owner_membership_id',owner,'date_added',current_date,'account_name',a.organization,'contact_name',a.contact_name,'contact_details',concat_ws(E'\n',a.email,a.phone,a.whatsapp,a.address),'email_contact',a.email,'whatsapp_contact',a.whatsapp,'business_unit',business,'lead_source','Target Account','stage','Proposal','priority',case a.fit when 'Paling cocok' then 'High' when 'Pelengkap' then 'Low' else 'Medium' end,'proposal_date',coalesce(proposal_sent_on,current_date),'proposal_value',offer,'activity_type','Proposal Sent','next_action',coalesce(nullif(a.first_action,''),'Follow up proposal'),'due_date',current_date+7,'notes',concat_ws(E'\n\n','Target Account: '||a.program_name,a.first_action,a.notes),'document_url',proposal_url,'extra_data',jsonb_build_object('target_account_id',a.id,'budget_info',a.budget_info,'budget_source_url',a.budget_source_url,'proposal_estimate_text',a.proposal_estimate_text,'proposal_path',a.proposal_path,'website',a.website,'program_source_url',a.program_source_url,'recommended_service_codes',a.recommended_service_codes));
+ payload:=jsonb_build_object('source_id',source,'owner_membership_id',owner,'date_added',current_date,'account_name',a.organization,'contact_name',a.contact_name,'contact_details',concat_ws(E'
+',a.email,a.phone,a.whatsapp,a.address),'email_contact',a.email,'whatsapp_contact',a.whatsapp,'business_unit',business,'lead_source','Target Account','stage','Proposal','priority',case a.fit when 'Paling cocok' then 'High' when 'Pelengkap' then 'Low' else 'Medium' end,'proposal_date',coalesce(proposal_sent_on,current_date),'proposal_value',offer,'activity_type','Proposal Sent','next_action',coalesce(nullif(a.first_action,''),'Follow up proposal'),'due_date',current_date+7,'notes',concat_ws(E'
+
+','Target Account: '||a.program_name,a.first_action,a.notes),'document_url',proposal_url,'extra_data',jsonb_build_object('target_account_id',a.id,'budget_info',a.budget_info,'budget_source_url',a.budget_source_url,'proposal_estimate_text',a.proposal_estimate_text,'proposal_path',a.proposal_path,'website',a.website,'program_source_url',a.program_source_url,'recommended_service_codes',a.recommended_service_codes));
  lead:=public.save_pipeline_lead(null,payload);
  update public.target_accounts set pipeline_lead_id=lead,status='Di pipeline',updated_by_membership_id=actor,updated_at=now() where id=a.id;
  insert into public.target_account_events(target_account_id,actor_membership_id,event_type,detail) values(a.id,actor,'moved_to_pipeline',jsonb_build_object('pipeline_lead_id',lead,'proposal_sent_on',proposal_sent_on,'service_code',service_code));
  return lead;
 end; $$;
-revoke all on function public.target_account_workspace(integer),public.save_target_account(uuid,jsonb),public.target_account_action(uuid,text,text),public.import_target_accounts(jsonb),public.move_target_account_to_pipeline(uuid,date,numeric,text,text) from public,anon;\ngrant execute on function public.target_account_workspace(integer) to authenticated;
+revoke all on function public.target_account_workspace(integer),public.save_target_account(uuid,jsonb),public.target_account_action(uuid,text,text),public.import_target_accounts(jsonb),public.move_target_account_to_pipeline(uuid,date,numeric,text,text) from public,anon;
+grant execute on function public.target_account_workspace(integer) to authenticated;
 grant execute on function public.save_target_account(uuid,jsonb) to authenticated;
 grant execute on function public.target_account_action(uuid,text,text) to authenticated;
 grant execute on function public.import_target_accounts(jsonb) to authenticated;
