@@ -44,7 +44,9 @@ export default function WorkspaceSettingsPage() {
       const { data: { session } } = await supabase.auth.getSession();
       if (!session) { window.location.replace('/ruang-kawan/'); return; }
       const stored = session.user.user_metadata?.rk_workspace_settings as Partial<WorkspaceSettings> | undefined;
-      const next = { ...defaults, ...stored };
+      const localTheme = window.localStorage.getItem('rk_theme_preference');
+      const validTheme = (value: unknown): value is Theme => value === 'light' || value === 'dark' || value === 'system';
+      const next: WorkspaceSettings = { ...defaults, ...stored, theme: validTheme(stored?.theme) ? stored.theme : validTheme(localTheme) ? localTheme : defaults.theme };
       const { data } = await supabase.rpc('get_my_access');
       const member = (Array.isArray(data) ? data[0] : data) as Access | null;
       if (!active) return;
@@ -81,6 +83,7 @@ export default function WorkspaceSettingsPage() {
     });
     setSaving(false);
     if (updateError) { setError('Pengaturan belum tersimpan. Coba lagi.'); return; }
+    window.localStorage.setItem('rk_theme_preference', settings.theme);
     applyTheme(settings.theme);
     window.dispatchEvent(new CustomEvent('kawan-settings-updated', { detail: { theme: settings.theme } }));
     setNotice('Pengaturan berhasil disimpan.');
@@ -91,7 +94,7 @@ export default function WorkspaceSettingsPage() {
   const themeOptions: { id: Theme; label: string; hint: string; icon: typeof FiSun }[] = [
     { id: 'light', label: 'Light', hint: 'Tampilan terang', icon: FiSun },
     { id: 'dark', label: 'Dark', hint: 'Tampilan gelap', icon: FiMoon },
-    { id: 'system', label: 'Ikuti sistem', hint: 'Sesuaikan dengan perangkat', icon: FiMonitor },
+    { id: 'system', label: 'Default', hint: 'Ikuti tema perangkat', icon: FiMonitor },
   ];
 
   return <main className={styles.page}>
