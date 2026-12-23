@@ -165,7 +165,7 @@ begin
  if a.pipeline_lead_id is not null then return a.pipeline_lead_id; end if;
  if service_code is null or not service_code=any(a.recommended_service_codes) then raise exception 'Pilih layanan rekomendasi target ini.'; end if;
  code:=service_code;
- if code like 'EVT-%' then select id into source from public.work_sources where key='pipeline_bd' and module_type='pipeline'; business:='Educational Events';
+ if code like 'EVT-%' then select id into source from public.work_sources where key='pipeline_bd' and module_type='pipeline'; business:='EO/Event Experience';
  elsif code like 'DIG-%' then select id into source from public.work_sources where key='ds' and module_type='pipeline'; business:='School/Campus System Development';
  else select id into source from public.work_sources where key='pipeline_program' and module_type='pipeline'; business:='Capacity Building Programs'; end if;
  if source is null then raise exception 'Pipeline layanan tidak ditemukan.'; end if;
