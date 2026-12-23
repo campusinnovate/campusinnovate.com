@@ -20,3 +20,40 @@
 .outreach .history{margin-top:15px}.helper{color:#60778d;font-size:12px;line-height:1.5}.checklist{display:grid;gap:9px;margin:13px 0;padding:14px;border:1px solid #d6e9e3;border-radius:12px;background:#f2faf6}.checklist label{display:flex;align-items:center;gap:9px;color:#315a50;font-size:12px;font-weight:700}.checklist input{accent-color:#21816a}
 .promote .formGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.promote .formGrid .wide{grid-column:1/-1}.promote .formGrid label{min-width:0}.promote .formGrid textarea{resize:vertical}
 @media(max-width:720px){.promote .formGrid{grid-template-columns:1fr}.promote .formGrid .wide{grid-column:auto}}
+
+
+/* Theme-aware surfaces for CSS-module Prospect Inbox (the hashed classes cannot be caught by global rk selectors). */
+:global(html[data-rk-theme="dark"]) .foundation{background:radial-gradient(circle at 88% 4%,rgba(55,100,153,.15),transparent 32%),#0b1220;color:#edf3fb}
+:global(html[data-rk-theme="dark"]) .foundation::before{color:#9fc3e6;opacity:.045}
+:global(html[data-rk-theme="dark"]) .topnav :is(a,button){color:#a8c9e4}
+:global(html[data-rk-theme="dark"]) .stats article,:global(html[data-rk-theme="dark"]) .toolbar,:global(html[data-rk-theme="dark"]) .table,:global(html[data-rk-theme="dark"]) .reviewForm section,:global(html[data-rk-theme="dark"]) .promote,:global(html[data-rk-theme="dark"]) .converted,:global(html[data-rk-theme="dark"]) .outreach{background:linear-gradient(150deg,#142236,#111c2b);border-color:#2a3b51;box-shadow:inset 0 1px rgba(255,255,255,.025),0 12px 26px rgba(0,0,0,.15);color:#edf3fb}
+:global(html[data-rk-theme="dark"]) .stats article[data-attention=true]{background:linear-gradient(145deg,rgba(135,102,36,.18),#151f2c);border-color:rgba(245,200,76,.32)}
+:global(html[data-rk-theme="dark"]) .stats svg{color:#8bc3e8}
+:global(html[data-rk-theme="dark"]) .stats small,:global(html[data-rk-theme="dark"]) .resultMeta{color:#9eafc3}
+:global(html[data-rk-theme="dark"]) .toolbar>label{color:#a8bed3}
+:global(html[data-rk-theme="dark"]) .toolbar input,:global(html[data-rk-theme="dark"]) .toolbar select,:global(html[data-rk-theme="dark"]) .formGrid :is(input,select,textarea),:global(html[data-rk-theme="dark"]) .promote select,:global(html[data-rk-theme="dark"]) .outreach .formGrid :is(input,select,textarea),:global(html[data-rk-theme="dark"]) .promote .formGrid :is(input,select,textarea){background:#0d1726;color:#edf3fb;border-color:#34465d}
+:global(html[data-rk-theme="dark"]) .toolbar input::placeholder,:global(html[data-rk-theme="dark"]) .formGrid textarea::placeholder{color:#8397ad}
+:global(html[data-rk-theme="dark"]) .table>header{background:#1a2a3d;color:#a9bdd2}
+:global(html[data-rk-theme="dark"]) .table>article{border-color:#28394f}
+:global(html[data-rk-theme="dark"]) .table>article:hover{background:#18283c}
+:global(html[data-rk-theme="dark"]) .table small,:global(html[data-rk-theme="dark"]) .table p,:global(html[data-rk-theme="dark"]) .table em,:global(html[data-rk-theme="dark"]) .helper{color:#a8b8ca}
+:global(html[data-rk-theme="dark"]) .table article>button{background:#1b3046;border-color:#3a536b;color:#d8e7f5}
+:global(html[data-rk-theme="dark"]) .drawer{background:linear-gradient(150deg,#111d2c,#0e1826);color:#edf3fb}
+:global(html[data-rk-theme="dark"]) .drawerHeader :is(h2,p),:global(html[data-rk-theme="dark"]) .reviewForm :is(h3,label),:global(html[data-rk-theme="dark"]) .reviewForm header>span,:global(html[data-rk-theme="dark"]) .promote :is(h3,p,label),:global(html[data-rk-theme="dark"]) .research dt,:global(html[data-rk-theme="dark"]) .research dd,:global(html[data-rk-theme="dark"]) .longText,:global(html[data-rk-theme="dark"]) .history li,:global(html[data-rk-theme="dark"]) .history strong,:global(html[data-rk-theme="dark"]) .history small{color:#c4d2e2}
+:global(html[data-rk-theme="dark"]) .scoreCard{background:linear-gradient(110deg,#15375d,#1d6874);color:#f3f8ff}
+:global(html[data-rk-theme="dark"]) .status{background:#26374b;color:#c6d5e6}
+:global(html[data-rk-theme="dark"]) .status[data-status=potential]{background:rgba(49,151,111,.2);color:#8ce1b8}
+:global(html[data-rk-theme="dark"]) .status[data-status=needs_review],:global(html[data-rk-theme="dark"]) .status[data-status=replace_pic]{background:rgba(161,123,43,.2);color:#f0d58f}
+:global(html[data-rk-theme="dark"]) .status[data-status=duplicate]{background:rgba(116,88,174,.2);color:#d3bdff}
+:global(html[data-rk-theme="dark"]) .status[data-status=junk]{background:#263140;color:#bac4cf}
+:global(html[data-rk-theme="dark"]) .status[data-status=converted]{background:rgba(54,120,190,.2);color:#9dccf3}
+:global(html[data-rk-theme="dark"]) .research>div,:global(html[data-rk-theme="dark"]) .history li{border-color:#2a3d53}
+:global(html[data-rk-theme="dark"]) .links a,:global(html[data-rk-theme="dark"]) .reviewForm summary,:global(html[data-rk-theme="dark"]) .converted a{color:#91c8ef}
+:global(html[data-rk-theme="dark"]) .checklist{background:#132c2a;border-color:#285447}
+:global(html[data-rk-theme="dark"]) .checklist label{color:#b5e6d2}
+:global(html[data-rk-theme="dark"]) .empty{background:#111c2b;color:#a8b8ca;border-color:#35475c}
+:global(html[data-rk-theme="dark"]) .drawerHeader button{color:#c3d2e1}
+:global(html[data-rk-theme="dark"]) .saveButton,:global(html[data-rk-theme="dark"]) .promote>button{background:linear-gradient(135deg,#26765f,#236b72);color:#f4fff9}
+:global(html[data-rk-theme="dark"]) .heroActions :is(a,button){background:#d9f2e8;color:#124d39;border-color:#b9e4d3}
+:global(html[data-rk-theme="dark"]) .success{background:rgba(49,151,111,.2);color:#a2e6c5}
+:global(html[data-rk-theme="dark"]) .error{background:rgba(171,70,61,.2);color:#ffaaa4}
