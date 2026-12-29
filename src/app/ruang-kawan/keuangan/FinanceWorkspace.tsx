@@ -33,6 +33,8 @@ export default function FinanceWorkspace(){
  const [projectForm,setProjectForm]=useState<ProjectForm>({name:'',client:'',service_line:'',contract_value:0,start_date:today(),end_date:'',code:''});const [showNewProject,setShowNewProject]=useState(false);const [editingProject,setEditingProject]=useState<number|null>(null);
  const fin=useMemo(()=>createClient().schema('finance_pilot_dev'),[]);
  const can=(key:keyof NonNullable<Who['can']>)=>Boolean(who?.can?.[key]);
+ const accountRows=json((data.accounts as {data?:unknown})?.data??[]) as Row[];const serviceRows=json((data.services as {data?:unknown})?.data??[]) as Row[];const projectRows=json((data.projects as {data?:unknown})?.data??[]) as Row[];
+ const rabTotal=rabLines.reduce((sum,line)=>sum+Number(line.qty||0)*Number(line.unit_price||0),0);const selectedProject=projectRows.find(row=>Number(row.project_id)===Number(form.project));const contractValue=Number(selectedProject?.contract_value??0);const rabMargin=contractValue-rabTotal;const openingTotals=openingLines.reduce((tot,line)=>{const a=accountRows.find(row=>String(row.code)===line.account);const amount=Number(line.amount)||0;if(!a)return tot;const debit=(String(a.normal_balance)==='Debit')===(amount>0);if(debit)tot.debit+=Math.abs(amount);else tot.credit+=Math.abs(amount);return tot},{debit:0,credit:0});
  const load=useCallback(async()=>{
   setError('');setLoading(true);
   const identity=await fin.rpc('fin_whoami');
