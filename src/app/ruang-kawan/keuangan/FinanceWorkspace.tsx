@@ -7,6 +7,11 @@ import './finance.css';
 
 type Row = Record<string, unknown>;
 type Step = { siapa?: string; langkah?: string };
+type RabLine={category:string;description:string;qty:number;unit:string;unit_price:number;vendor:string};
+type OpeningLine={account:string;amount:number;key:string;party:string;note:string};
+type OpexLine={account:string;description:string;vendor:string;amount:number;due_date:string};
+type RealLine={date:string;description:string;account:string;amount:number;attachment_id:string};
+type ProjectForm={name:string;client:string;service_line:string;contract_value:number;start_date:string;end_date:string;code:string};
 type Who = { role: string | null; can?: { read?: boolean; input?: boolean; request?: boolean; approve?: boolean; admin?: boolean } };
 type Screen = 'Ringkasan'|'Penjualan & Proyek'|'RAB'|'Invoice'|'Transaksi'|'Mutasi Bank'|'Biaya'|'Pajak'|'Laporan'|'Tutup Buku'|'Pengaturan';
 const screens: Screen[] = ['Ringkasan','Penjualan & Proyek','RAB','Invoice','Transaksi','Mutasi Bank','Biaya','Pajak','Laporan','Tutup Buku','Pengaturan'];
@@ -21,6 +26,11 @@ export default function FinanceWorkspace(){
  const [data,setData]=useState<Record<string,unknown>>({}),[error,setError]=useState(''),[steps,setSteps]=useState<Step[]>([]),[notice,setNotice]=useState('');
  const [from,setFrom]=useState(monthStart()),[to,setTo]=useState(today()),[busy,setBusy]=useState(false);
  const [form,setForm]=useState({date:today(),amount:'',description:'',account:'',party:'',project:'',raw:'',period:monthStart(),kind:'out',pack:'internal',membership:'',role:'finance'});
+ const [rabLines,setRabLines]=useState<RabLine[]>([{category:'hpp',description:'',qty:1,unit:'unit',unit_price:0,vendor:''}]);
+ const [openingLines,setOpeningLines]=useState<OpeningLine[]>([{account:'',amount:0,key:'',party:'',note:''}]);
+ const [opexLines,setOpexLines]=useState<OpexLine[]>([{account:'',description:'',vendor:'',amount:0,due_date:''}]);
+ const [realLines,setRealLines]=useState<RealLine[]>([{date:today(),description:'',account:'',amount:0,attachment_id:''}]);
+ const [projectForm,setProjectForm]=useState<ProjectForm>({name:'',client:'',service_line:'',contract_value:0,start_date:today(),end_date:'',code:''});const [showNewProject,setShowNewProject]=useState(false);const [editingProject,setEditingProject]=useState<number|null>(null);
  const fin=useMemo(()=>createClient().schema('finance_pilot_dev'),[]);
  const can=(key:keyof NonNullable<Who['can']>)=>Boolean(who?.can?.[key]);
  const load=useCallback(async()=>{
@@ -31,7 +41,7 @@ export default function FinanceWorkspace(){
   if(!w?.role){setLoading(false);return}
   const call=async(name:string,args:Record<string,unknown>={})=>{const r=await fin.rpc(name,args);if(r.error)throw r.error;return r.data};
   try{
-   const result:Record<string,unknown>={};
+   const result:Record<string,unknown>={};const [accountList,serviceList]=await Promise.all([fin.from('fin_accounts').select('*').eq('active',true).order('code'),fin.from('fin_service_lines').select('*').order('name')]);if(accountList.error)throw accountList.error;if(serviceList.error)throw serviceList.error;result.accounts=accountList;result.services=serviceList;
    if(screen==='Ringkasan'){
     const [pl,bs,cash,stepsData]=await Promise.all([call('fin_laba_rugi',{p_from:from,p_to:to}),call('fin_neraca_total',{p_as_of:to}),call('fin_cash_by_month',{p_from:from,p_to:to}),call('fin_my_next_steps')]);
     result.laba=pl;result.neraca=bs;result.cash=cash;result.steps=stepsData;const journalCount=await fin.from('fin_journal_entries').select('id',{count:'exact',head:true});if(journalCount.error)throw journalCount.error;result.journalCount=journalCount.count??0;
