@@ -16,6 +16,7 @@ import {
   FiX,
 } from "react-icons/fi";
 import { createClient } from "@/lib/supabase/client";
+import AnnualSummary from "@/components/ruang-kawan/AnnualSummary";
 
 type Draft = {
   id: string;
@@ -459,6 +460,7 @@ export default function Reports() {
             <FiPlus /> Buat report
           </button>
         </header>
+        <AnnualSummary />
         <section className="rk-report-metrics">
           <article>
             <FiFileText />

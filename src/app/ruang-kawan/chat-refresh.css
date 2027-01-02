@@ -1,0 +1,221 @@
+/*
+  Kawan Chat refresh. Menimpa gaya lama (.rk-chat-*) dengan token --kx-*.
+  Markup chat tidak diubah, jadi seluruh perilaku tetap sama; hanya tampilannya yang dirapikan.
+*/
+html body .rk-chat-foundation { min-height: 0 !important; height: calc(100dvh - var(--kx-nav-h)); padding: 0 !important; background: var(--kx-bg) !important; background-image: none !important; color: var(--kx-ink) !important; font-family: var(--kx-font) !important; font-size: 14px; }
+html body .rk-chat-foundation :is(button, input, textarea, select) { font-family: inherit; }
+html body .rk-chat-foundation :is(a, button, input, textarea, select):focus-visible { outline: 2px solid var(--kx-link); outline-offset: 1px; }
+html body .rk-chat-shell { display: grid !important; grid-template-columns: 312px minmax(0, 1fr) !important; width: 100% !important; max-width: none !important; height: 100% !important; min-height: 0 !important; margin: 0 !important; border: 0 !important; border-radius: 0 !important; background: var(--kx-surface) !important; box-shadow: none !important; overflow: hidden; }
+html body .rk-chat-shell[data-detail="true"] { grid-template-columns: 312px minmax(0, 1fr) 320px !important; }
+
+/* ---------- Daftar percakapan ---------- */
+html body .rk-chat-sidebar { display: flex !important; flex-direction: column; gap: 0 !important; min-height: 0; padding: 0 !important; border: 0 !important; border-right: 1px solid var(--kx-line) !important; border-radius: 0 !important; background: var(--kx-bg) !important; background-image: none !important; color: var(--kx-ink) !important; overflow-y: auto; }
+html body .rk-chat-sidebar > header { display: flex !important; align-items: center; justify-content: space-between; padding: 18px 16px 10px !important; border: 0 !important; background: none !important; }
+html body .rk-chat-sidebar > header > div { display: flex; align-items: center; gap: 0 !important; }
+html body .rk-chat-sidebar > header > div > svg, html body .rk-chat-sidebar > header small { display: none !important; }
+html body .rk-chat-sidebar > header strong { color: var(--kx-ink) !important; font-size: 18px !important; font-weight: 650 !important; letter-spacing: -.01em; }
+html body .rk-chat-sidebar > header > button { display: none; }
+html body .rk-chat-new { display: flex !important; align-items: center; justify-content: center; gap: 7px; width: auto !important; min-height: 36px !important; margin: 0 16px 10px !important; padding: 0 14px !important; border: 1px solid var(--kx-accent) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-accent) !important; background-image: none !important; color: var(--kx-accent-ink) !important; box-shadow: none !important; font-size: 13.5px !important; font-weight: 600 !important; }
+html body .rk-chat-new:hover:not(:disabled) { filter: brightness(.96); }
+html body .rk-chat-search { display: flex !important; align-items: center; gap: 8px; min-height: 36px !important; margin: 0 16px 10px !important; padding: 0 10px !important; border: 1px solid var(--kx-line-strong) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-surface) !important; color: var(--kx-ink-3) !important; box-shadow: none !important; }
+html body .rk-chat-search input { flex: 1; min-width: 0; padding: 0 !important; border: 0 !important; outline: 0; background: none !important; color: var(--kx-ink) !important; font-size: 13.5px !important; }
+html body .rk-chat-search input::placeholder { color: var(--kx-ink-3) !important; }
+html body .rk-chat-search:focus-within { border-color: var(--kx-link) !important; }
+html body .rk-chat-foundation [class*="filterBar"] { margin: 0 !important; padding: 0 16px 10px !important; border-bottom: 1px solid var(--kx-line); background: none !important; overflow-x: auto; scrollbar-width: none; }
+html body .rk-chat-shortcuts { display: flex !important; gap: 6px !important; padding: 0 !important; margin: 0 !important; background: none !important; border: 0 !important; }
+html body .rk-chat-shortcuts button { position: relative; display: inline-flex !important; flex: none !important; align-items: center; gap: 5px; width: auto !important; min-height: 28px !important; padding: 0 10px !important; border: 1px solid var(--kx-line) !important; border-radius: 14px !important; background: var(--kx-surface) !important; color: var(--kx-ink-2) !important; box-shadow: none !important; font-size: 12.5px !important; font-weight: 500 !important; white-space: nowrap; }
+html body .rk-chat-shortcuts button svg { display: none; }
+html body .rk-chat-shortcuts button span { font-size: inherit !important; color: inherit !important; }
+html body .rk-chat-shortcuts button[data-active="true"] { border-color: var(--kx-ink) !important; background: var(--kx-ink) !important; color: var(--kx-surface) !important; }
+html body .rk-chat-foundation [class*="filterCount"] { position: static !important; display: inline-grid !important; place-items: center; min-width: 16px !important; height: 16px !important; padding: 0 4px !important; border: 0 !important; border-radius: 8px !important; background: var(--kx-sunk) !important; color: var(--kx-ink-2) !important; font-size: 10.5px !important; font-weight: 650 !important; box-shadow: none !important; transform: none !important; }
+html body .rk-chat-shortcuts button[data-active="true"] [class*="filterCount"] { background: rgba(255, 255, 255, .22) !important; color: inherit !important; }
+html body .rk-chat-group { display: block !important; margin: 0 !important; padding: 8px 8px 4px !important; border: 0 !important; background: none !important; }
+html body .rk-chat-group > header { display: flex !important; align-items: center; justify-content: space-between; padding: 6px 8px !important; color: var(--kx-ink-3) !important; }
+html body .rk-chat-group > header strong { color: var(--kx-ink-3) !important; font-size: 12px !important; font-weight: 600 !important; letter-spacing: 0 !important; text-transform: none !important; }
+html body .rk-chat-group > header svg { display: none; }
+html body .rk-chat-group > p { padding: 8px; color: var(--kx-ink-3) !important; font-size: 13px !important; }
+html body .rk-chat-foundation [class*="sidebarConversationRow"] { position: relative; display: flex !important; align-items: center; margin: 0 0 1px !important; padding: 0 !important; border: 0 !important; border-radius: var(--kx-radius-sm) !important; background: none !important; box-shadow: none !important; }
+html body .rk-chat-foundation [class*="sidebarConversationRow"]:hover { background: var(--kx-sunk) !important; }
+html body .rk-chat-foundation [class*="sidebarConversationRow"][data-active="true"] { background: var(--kx-surface) !important; box-shadow: inset 0 0 0 1px var(--kx-line) !important; }
+html body .rk-chat-foundation [class*="sidebarConversationOpen"] { display: grid !important; grid-template-columns: 36px minmax(0, 1fr) auto !important; align-items: center; gap: 10px !important; flex: 1; min-width: 0; padding: 9px 4px 9px 8px !important; border: 0 !important; background: none !important; color: var(--kx-ink) !important; text-align: left; box-shadow: none !important; }
+html body .rk-chat-foundation [class*="sidebarConversationOpen"] > span:not(.rk-chat-avatar) { display: grid !important; gap: 2px; width: auto !important; max-width: none !important; min-width: 0 !important; overflow: hidden; }
+html body .rk-chat-foundation [class*="sidebarConversationOpen"] strong { display: flex; align-items: center; gap: 4px; color: var(--kx-ink) !important; font-size: 13.5px !important; font-weight: 600 !important; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html body .rk-chat-foundation [class*="sidebarConversationOpen"] small { color: var(--kx-ink-3) !important; font-size: 12.5px !important; font-weight: 400 !important; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html body .rk-chat-foundation [class*="sidebarConversationOpen"] time { color: var(--kx-ink-3) !important; font-size: 11.5px !important; font-variant-numeric: tabular-nums; }
+html body .rk-chat-foundation [class*="sidebarConversationOpen"] > b { display: inline-grid !important; place-items: center; min-width: 18px !important; height: 18px !important; padding: 0 5px !important; border: 0 !important; border-radius: 9px !important; background: var(--kx-accent) !important; color: var(--kx-accent-ink) !important; font-size: 11px !important; font-weight: 700 !important; box-shadow: none !important; }
+html body .rk-chat-foundation [class*="rowPinned"] { flex: none; width: 11px; height: 11px; color: var(--kx-ink-3) !important; }
+html body .rk-chat-foundation [class*="sidebarActionsToggle"] { display: grid !important; place-items: center; flex: none; width: 26px !important; height: 30px !important; margin-right: 4px; border: 0 !important; border-radius: 6px !important; background: none !important; color: var(--kx-ink-3) !important; opacity: 0; box-shadow: none !important; }
+html body .rk-chat-foundation [class*="sidebarConversationRow"]:is(:hover, :focus-within) [class*="sidebarActionsToggle"], html body .rk-chat-foundation [class*="sidebarActionsToggle"][aria-expanded="true"] { opacity: 1; }
+html body .rk-chat-foundation [class*="sidebarActionsToggle"]:hover { background: var(--kx-line) !important; color: var(--kx-ink) !important; }
+html body .rk-chat-foundation [class*="sidebarActionsMenu"], html body .rk-chat-message-menu, html body .rk-chat-mention-menu, html body .rk-chat-emoji-picker { padding: 6px !important; border: 1px solid var(--kx-line) !important; border-radius: var(--kx-radius) !important; background: var(--kx-surface) !important; box-shadow: var(--kx-shadow) !important; backdrop-filter: none !important; }
+html body .rk-chat-foundation [class*="sidebarActionsMenu"] button, html body .rk-chat-message-menu button, html body .rk-chat-mention-menu button { display: flex !important; align-items: center; gap: 9px; width: 100%; min-height: 34px; padding: 0 10px !important; border: 0 !important; border-radius: 6px !important; background: none !important; color: var(--kx-ink) !important; font-size: 13.5px !important; font-weight: 500 !important; text-align: left; box-shadow: none !important; }
+html body .rk-chat-foundation [class*="sidebarActionsMenu"] button:hover, html body .rk-chat-message-menu button:hover, html body .rk-chat-mention-menu button:hover { background: var(--kx-sunk) !important; }
+html body .rk-chat-foundation [class*="sidebarActionsMenu"] button[data-danger], html body .rk-chat-message-menu button[data-danger] { color: var(--kx-bad) !important; }
+html body .rk-chat-ceo-link { display: flex !important; align-items: center; gap: 10px; width: 100%; padding: 9px 8px !important; border: 0 !important; border-radius: var(--kx-radius-sm) !important; background: none !important; color: var(--kx-ink) !important; text-align: left; box-shadow: none !important; }
+html body .rk-chat-ceo-link:hover, html body .rk-chat-ceo-link[data-active="true"] { background: var(--kx-sunk) !important; }
+html body .rk-chat-ceo-link > svg { flex: none; width: 36px; height: 36px; padding: 9px; box-sizing: border-box; border-radius: 50%; background: var(--kx-accent-soft); color: var(--kx-warn) !important; }
+html body .rk-chat-ceo-link span { display: grid; gap: 2px; min-width: 0; }
+html body .rk-chat-ceo-link strong { color: var(--kx-ink) !important; font-size: 13.5px !important; font-weight: 600 !important; }
+html body .rk-chat-ceo-link small { color: var(--kx-ink-3) !important; font-size: 12.5px !important; }
+
+/* ---------- Avatar ---------- */
+html body .rk-chat-avatar { position: relative; display: grid !important; place-items: center; flex: none; width: 36px !important; height: 36px !important; border: 0 !important; border-radius: 50% !important; background: var(--kx-sunk) !important; background-image: none !important; color: var(--kx-ink-2) !important; box-shadow: none !important; overflow: visible !important; }
+html body .rk-chat-avatar > i { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50% !important; background: #dfe5ee !important; background-image: none !important; color: #23324a !important; font-size: 12px !important; font-style: normal !important; font-weight: 650 !important; letter-spacing: 0 !important; box-shadow: none !important; }
+html body .rk-chat-avatar[data-project-space="true"] > i { border-radius: 9px !important; background: #e3ecdf !important; color: #2b4a2e !important; }
+html body .rk-chat-avatar[data-project-space="true"] { border-radius: 9px !important; }
+html body .rk-chat-avatar img { width: 100%; height: 100%; border-radius: inherit !important; object-fit: cover; }
+html body .rk-chat-avatar > b { position: absolute; right: -1px; bottom: -1px; width: 10px !important; height: 10px !important; border: 2px solid var(--kx-surface) !important; border-radius: 50% !important; background: var(--kx-ok) !important; box-shadow: none !important; }
+html[data-rk-theme="dark"] body .rk-chat-avatar > i { background: #223248 !important; color: #d5deea !important; }
+html[data-rk-theme="dark"] body .rk-chat-avatar[data-project-space="true"] > i { background: #1e3527 !important; color: #c6e3cb !important; }
+
+/* ---------- Percakapan ---------- */
+html body .rk-chat-main { display: flex !important; flex-direction: column; min-width: 0; min-height: 0; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: var(--kx-surface) !important; background-image: none !important; color: var(--kx-ink) !important; }
+html body .rk-chat-conversation-head { display: flex !important; align-items: center; gap: 12px !important; flex: none; min-height: 60px; padding: 10px 20px !important; border: 0 !important; border-bottom: 1px solid var(--kx-line) !important; border-radius: 0 !important; background: var(--kx-surface) !important; background-image: none !important; box-shadow: none !important; }
+html body .rk-chat-conversation-head > div { display: grid; gap: 1px; flex: 1; min-width: 0; }
+html body .rk-chat-conversation-head h1 { display: flex; align-items: center; gap: 6px; margin: 0 !important; color: var(--kx-ink) !important; font-size: 15.5px !important; font-weight: 650 !important; letter-spacing: -.005em !important; line-height: 1.3 !important; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html body .rk-chat-conversation-head > div > span { display: inline-flex; align-items: center; gap: 5px; color: var(--kx-ink-3) !important; font-size: 12.5px !important; font-weight: 400 !important; }
+html body .rk-chat-conversation-head > nav { display: flex !important; align-items: center; gap: 4px !important; flex: none; }
+html body .rk-chat-conversation-head > nav button { display: inline-flex !important; align-items: center; justify-content: center; gap: 6px; min-width: 34px; height: 34px !important; padding: 0 9px !important; border: 1px solid transparent !important; border-radius: var(--kx-radius-sm) !important; background: none !important; background-image: none !important; color: var(--kx-ink-2) !important; box-shadow: none !important; font-size: 13px !important; font-weight: 550 !important; }
+html body .rk-chat-conversation-head > nav button:hover { background: var(--kx-sunk) !important; color: var(--kx-ink) !important; }
+html body .rk-chat-conversation-head > nav button svg { width: 16px; height: 16px; }
+html body .rk-chat-conversation-head > nav .rk-chat-meet-button { border-color: var(--kx-line-strong) !important; color: var(--kx-ink) !important; padding: 0 12px !important; }
+html body .rk-chat-meeting-badge { padding: 2px 8px !important; border: 0 !important; border-radius: 10px !important; background: var(--kx-ok-soft) !important; color: var(--kx-ok) !important; font-size: 12px !important; font-weight: 600 !important; }
+html body .rk-chat-mobile-back { display: none !important; }
+html body .rk-chat-timeline { flex: 1; min-height: 0; padding: 16px 20px 8px !important; background: var(--kx-surface) !important; background-image: none !important; overflow-y: auto; }
+html body .rk-chat-day { display: flex !important; align-items: center; gap: 12px; margin: 14px 0 10px !important; }
+html body .rk-chat-day::before, html body .rk-chat-day::after { content: "" !important; flex: 1; height: 1px; background: var(--kx-line) !important; position: static !important; }
+html body .rk-chat-day time { position: static !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: none !important; color: var(--kx-ink-3) !important; font-size: 12px !important; font-weight: 550 !important; box-shadow: none !important; }
+html body .rk-chat-message { position: relative; display: grid !important; grid-template-columns: 36px minmax(0, 1fr) !important; gap: 12px !important; margin: 0 -10px !important; padding: 8px 10px !important; border: 0 !important; border-radius: var(--kx-radius-sm) !important; background: none !important; background-image: none !important; box-shadow: none !important; }
+html body .rk-chat-message:hover { background: var(--kx-bg) !important; }
+html body .rk-chat-message[data-pinned="true"] { background: var(--kx-accent-soft) !important; box-shadow: inset 2px 0 0 var(--kx-accent) !important; }
+html body .rk-chat-message > div { min-width: 0; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: none !important; background-image: none !important; box-shadow: none !important; }
+html body .rk-chat-message > div > header { display: flex !important; align-items: baseline; gap: 8px; margin: 0 0 2px !important; }
+html body .rk-chat-profile-trigger { padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; cursor: pointer; }
+html body .rk-chat-sender { padding: 0 !important; border: 0 !important; background: none !important; color: var(--kx-ink) !important; font-size: 13.5px !important; font-weight: 650 !important; cursor: pointer; }
+html body .rk-chat-sender:hover { text-decoration: underline; }
+html body .rk-chat-message > div > header time, html body .rk-chat-message > div > header small { color: var(--kx-ink-3) !important; font-size: 11.5px !important; font-weight: 400 !important; }
+html body .rk-chat-message > div > header > button:not(.rk-chat-sender) { display: grid !important; place-items: center; margin-left: auto; width: 26px; height: 24px; padding: 0 !important; border: 0 !important; border-radius: 6px !important; background: none !important; color: var(--kx-ink-3) !important; opacity: 0; box-shadow: none !important; }
+html body .rk-chat-message:is(:hover, :focus-within) > div > header > button:not(.rk-chat-sender) { opacity: 1; }
+html body .rk-chat-message > div > header > button:not(.rk-chat-sender):hover { background: var(--kx-line) !important; color: var(--kx-ink) !important; }
+html body .rk-chat-message > div > p { margin: 0 !important; color: var(--kx-ink) !important; font-size: 14px !important; line-height: 1.55 !important; white-space: pre-wrap; overflow-wrap: anywhere; }
+html body .rk-chat-mention-highlight { padding: 0 3px !important; border-radius: 4px !important; background: color-mix(in srgb, var(--kx-link) 12%, transparent) !important; color: var(--kx-link) !important; font-weight: 600 !important; }
+html body .rk-chat-text-link { color: var(--kx-link) !important; text-decoration: underline; }
+html body .rk-chat-message > div > footer { display: flex !important; align-items: center; flex-wrap: wrap; gap: 6px !important; margin-top: 6px !important; }
+html body .rk-chat-message > div > footer button { display: inline-flex !important; align-items: center; gap: 5px; min-height: 24px !important; padding: 0 8px !important; border: 1px solid var(--kx-line) !important; border-radius: 12px !important; background: var(--kx-surface) !important; background-image: none !important; color: var(--kx-ink-2) !important; box-shadow: none !important; font-size: 12px !important; font-weight: 500 !important; }
+html body .rk-chat-message > div > footer button:hover:not(:disabled) { border-color: var(--kx-ink-3) !important; color: var(--kx-ink) !important; }
+html body .rk-chat-message > div > footer button[data-active="true"] { border-color: var(--kx-link) !important; background: color-mix(in srgb, var(--kx-link) 9%, var(--kx-surface)) !important; color: var(--kx-link) !important; }
+html body .rk-chat-delivery { margin-left: auto; color: var(--kx-ink-3) !important; font-size: 11.5px !important; }
+html body .rk-chat-attachment { display: block !important; max-width: 420px; margin: 8px 0 0 !important; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; }
+html body .rk-chat-file { display: flex !important; align-items: center; gap: 10px; max-width: 420px; margin-top: 8px !important; padding: 10px 12px !important; border: 1px solid var(--kx-line) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-surface) !important; color: var(--kx-ink) !important; box-shadow: none !important; text-align: left; }
+html body .rk-chat-file:hover { border-color: var(--kx-ink-3) !important; }
+html body :is(.rk-chat-attachment, .rk-chat-file) strong { color: var(--kx-ink) !important; font-size: 13.5px !important; font-weight: 550 !important; }
+html body :is(.rk-chat-attachment, .rk-chat-file) small { color: var(--kx-ink-3) !important; font-size: 12px !important; }
+html body .rk-chat-empty, html body .rk-chat-landing, html body .rk-chat-loading { display: grid !important; justify-items: center; align-content: center; gap: 8px; height: 100%; padding: 40px 24px !important; border: 0 !important; background: none !important; color: var(--kx-ink-2) !important; text-align: center; box-shadow: none !important; }
+html body :is(.rk-chat-empty, .rk-chat-landing) > svg, html body .rk-chat-landing > span { display: grid; place-items: center; width: 44px !important; height: 44px !important; border-radius: 50% !important; background: var(--kx-sunk) !important; background-image: none !important; color: var(--kx-ink-3) !important; box-shadow: none !important; }
+html body .rk-chat-empty > svg { padding: 12px; box-sizing: border-box; }
+html body .rk-chat-landing small, html body .rk-chat-landing em { display: none !important; }
+html body :is(.rk-chat-landing, .rk-chat-loading) h1, html body .rk-chat-empty strong { margin: 6px 0 0 !important; color: var(--kx-ink) !important; font-size: 18px !important; font-weight: 650 !important; letter-spacing: -.01em !important; line-height: 1.3 !important; }
+html body :is(.rk-chat-landing, .rk-chat-empty, .rk-chat-loading) p { max-width: 42ch; margin: 0 !important; color: var(--kx-ink-2) !important; font-size: 14px !important; line-height: 1.5 !important; }
+html body .rk-chat-landing button { display: inline-flex !important; align-items: center; gap: 7px; min-height: 36px; margin-top: 10px; padding: 0 14px !important; border: 1px solid var(--kx-accent) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-accent) !important; background-image: none !important; color: var(--kx-accent-ink) !important; box-shadow: none !important; font-size: 13.5px !important; font-weight: 600 !important; }
+html body .rk-chat-alert { margin: 0 20px 8px !important; padding: 9px 12px !important; border: 1px solid color-mix(in srgb, var(--kx-bad) 35%, transparent) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-bad-soft) !important; color: var(--kx-bad) !important; font-size: 13px !important; }
+html body .rk-chat-alert[data-success] { border-color: color-mix(in srgb, var(--kx-ok) 35%, transparent) !important; background: var(--kx-ok-soft) !important; color: var(--kx-ok) !important; }
+html body .rk-chat-typing { margin: 0 !important; padding: 0 20px 4px !important; color: var(--kx-ink-3) !important; font-size: 12.5px !important; }
+
+/* ---------- Kotak tulis ---------- */
+html body .rk-chat-compose-wrap { position: relative; flex: none; padding: 8px 20px 16px !important; border: 0 !important; background: var(--kx-surface) !important; background-image: none !important; }
+html body .rk-chat-composer, html body .rk-chat-inline-composer { display: flex !important; align-items: flex-end; gap: 6px !important; padding: 6px !important; border: 1px solid var(--kx-line-strong) !important; border-radius: var(--kx-radius) !important; background: var(--kx-surface) !important; background-image: none !important; box-shadow: none !important; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer):focus-within { border-color: var(--kx-link) !important; box-shadow: 0 0 0 3px color-mix(in srgb, var(--kx-link) 14%, transparent) !important; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer) :is(textarea, input:not([type="file"])) { flex: 1; min-width: 0; min-height: 36px !important; padding: 8px 6px !important; border: 0 !important; outline: 0 !important; background: none !important; color: var(--kx-ink) !important; font-size: 14px !important; line-height: 1.45 !important; resize: none; box-shadow: none !important; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer) :is(textarea, input)::placeholder { color: var(--kx-ink-3) !important; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer) button { display: grid !important; place-items: center; flex: none; width: 36px !important; height: 36px !important; padding: 0 !important; border: 0 !important; border-radius: var(--kx-radius-sm) !important; background: none !important; background-image: none !important; color: var(--kx-ink-2) !important; box-shadow: none !important; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer) button:hover:not(:disabled) { background: var(--kx-sunk) !important; color: var(--kx-ink) !important; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer) button svg { width: 17px; height: 17px; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer) button[type="submit"] { background: var(--kx-accent) !important; color: var(--kx-accent-ink) !important; }
+html body :is(.rk-chat-composer, .rk-chat-inline-composer) button[type="submit"]:disabled { background: var(--kx-sunk) !important; color: var(--kx-ink-3) !important; opacity: 1 !important; }
+html body .rk-chat-upload-queue { display: grid; gap: 6px; margin-bottom: 8px; }
+html body .rk-chat-mention-menu { position: absolute; left: 20px; bottom: calc(100% - 4px); z-index: 5; min-width: 260px; max-height: 260px; overflow: auto; }
+
+/* ---------- Balasan dalam utas ---------- */
+html body .rk-chat-inline-thread { margin: 2px 0 10px 48px !important; padding: 10px 12px !important; border: 0 !important; border-left: 2px solid var(--kx-line-strong) !important; border-radius: 0 var(--kx-radius-sm) var(--kx-radius-sm) 0 !important; background: var(--kx-bg) !important; background-image: none !important; box-shadow: none !important; }
+html body .rk-chat-thread-message { display: grid !important; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; padding: 6px 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; }
+html body .rk-chat-thread-message .rk-chat-avatar { width: 28px !important; height: 28px !important; }
+html body .rk-chat-thread-message .rk-chat-avatar > i { font-size: 10.5px !important; }
+html body .rk-chat-thread-message p { margin: 0 !important; color: var(--kx-ink) !important; font-size: 13.5px !important; line-height: 1.5 !important; }
+html body .rk-chat-inline-empty { color: var(--kx-ink-3) !important; font-size: 13px !important; }
+
+/* ---------- Panel terkait ---------- */
+html body .rk-chat-detail { display: none; flex-direction: column; gap: 12px !important; min-height: 0; padding: 16px !important; border: 0 !important; border-left: 1px solid var(--kx-line) !important; border-radius: 0 !important; background: var(--kx-bg) !important; background-image: none !important; color: var(--kx-ink) !important; overflow-y: auto; }
+html body .rk-chat-shell[data-detail="true"] .rk-chat-detail { display: flex !important; }
+html body .rk-chat-detail > header { display: flex !important; align-items: center; justify-content: space-between; padding: 0 !important; border: 0 !important; background: none !important; }
+html body .rk-chat-detail > header strong { color: var(--kx-ink) !important; font-size: 15px !important; font-weight: 650 !important; }
+html body .rk-chat-detail > header button { display: grid; place-items: center; width: 30px; height: 30px; padding: 0 !important; border: 0 !important; border-radius: var(--kx-radius-sm) !important; background: none !important; color: var(--kx-ink-2) !important; box-shadow: none !important; }
+html body .rk-chat-detail > header button:hover { background: var(--kx-sunk) !important; }
+html body .rk-chat-related-tabs { display: flex !important; gap: 2px !important; padding: 3px !important; border: 0 !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-sunk) !important; }
+html body .rk-chat-related-tabs button { flex: 1; min-height: 28px; padding: 0 8px !important; border: 0 !important; border-radius: 5px !important; background: none !important; color: var(--kx-ink-2) !important; box-shadow: none !important; font-size: 12.5px !important; font-weight: 550 !important; }
+html body .rk-chat-related-tabs button[data-active="true"] { background: var(--kx-surface) !important; color: var(--kx-ink) !important; box-shadow: 0 1px 2px rgba(22, 32, 46, .12) !important; }
+html body .rk-chat-sync { min-height: 34px; padding: 0 12px !important; border: 1px solid var(--kx-line-strong) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-surface) !important; color: var(--kx-ink) !important; box-shadow: none !important; font-size: 13px !important; font-weight: 550 !important; }
+html body .rk-chat-sync:hover:not(:disabled) { border-color: var(--kx-ink-3) !important; }
+html body .rk-chat-detail > article, html body .rk-chat-meeting-card { display: flex !important; align-items: flex-start; gap: 10px !important; padding: 12px !important; border: 1px solid var(--kx-line) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-surface) !important; background-image: none !important; box-shadow: none !important; }
+html body .rk-chat-detail > article > span { display: grid; place-items: center; flex: none; width: 30px !important; height: 30px !important; border-radius: 7px !important; background: var(--kx-sunk) !important; background-image: none !important; color: var(--kx-ink-2) !important; box-shadow: none !important; }
+html body .rk-chat-detail > article > div { display: grid; gap: 2px; min-width: 0; }
+html body .rk-chat-detail > article small { color: var(--kx-ink-3) !important; font-size: 11.5px !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: capitalize !important; }
+html body .rk-chat-detail > article strong { color: var(--kx-ink) !important; font-size: 13.5px !important; font-weight: 600 !important; line-height: 1.35 !important; }
+html body .rk-chat-detail > article p { margin: 0 !important; color: var(--kx-ink-2) !important; font-size: 12.5px !important; }
+html body .rk-chat-detail > article :is(a, button) { padding: 0 !important; border: 0 !important; background: none !important; color: var(--kx-link) !important; box-shadow: none !important; font-size: 12.5px !important; font-weight: 550 !important; text-align: left; }
+html body .rk-chat-detail-empty { display: grid; justify-items: center; gap: 6px; padding: 20px 12px !important; border: 1px dashed var(--kx-line-strong) !important; border-radius: var(--kx-radius-sm) !important; background: none !important; color: var(--kx-ink-3) !important; text-align: center; }
+html body .rk-chat-detail-empty p { margin: 0 !important; color: var(--kx-ink-3) !important; font-size: 13px !important; }
+html body .rk-chat-detail > section { padding: 0 !important; border: 0 !important; background: none !important; }
+html body .rk-chat-detail > section > strong { display: block; margin-bottom: 8px; color: var(--kx-ink) !important; font-size: 13px !important; font-weight: 650 !important; }
+html body .rk-chat-detail > section > div { display: grid !important; grid-template-columns: 1fr !important; gap: 2px !important; }
+html body .rk-chat-member-dot { display: flex !important; flex-direction: row !important; align-items: center; gap: 10px !important; width: 100%; padding: 6px !important; border-radius: var(--kx-radius-sm) !important; text-align: left; }
+html body .rk-chat-member-dot:hover { background: var(--kx-sunk) !important; }
+html body .rk-chat-member-dot .rk-chat-avatar { width: 28px !important; height: 28px !important; }
+html body .rk-chat-member-dot .rk-chat-avatar > i { font-size: 10.5px !important; }
+html body .rk-chat-member-dot small { flex: 1; width: auto !important; max-width: none !important; color: var(--kx-ink) !important; font-size: 13px !important; font-weight: 500 !important; text-align: left !important; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---------- Dialog ---------- */
+html body .rk-chat-modal { background: rgba(16, 22, 32, .45) !important; backdrop-filter: none !important; }
+html body .rk-chat-modal > :is(form, div, section) { border: 1px solid var(--kx-line) !important; border-radius: 12px !important; background: var(--kx-surface) !important; background-image: none !important; color: var(--kx-ink) !important; box-shadow: var(--kx-shadow) !important; font-family: var(--kx-font); }
+html body .rk-chat-modal header small { display: none !important; }
+html body .rk-chat-modal :is(h2, h3) { color: var(--kx-ink) !important; font-size: 17px !important; font-weight: 650 !important; letter-spacing: -.01em !important; }
+html body .rk-chat-modal :is(label, legend) { color: var(--kx-ink) !important; font-size: 13px !important; font-weight: 550 !important; }
+html body .rk-chat-modal :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) { min-height: 36px; padding: 7px 10px !important; border: 1px solid var(--kx-line-strong) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-surface) !important; color: var(--kx-ink) !important; box-shadow: none !important; font-size: 13.5px !important; }
+html body .rk-chat-modal button[type="submit"] { min-height: 36px; padding: 0 14px !important; border: 1px solid var(--kx-accent) !important; border-radius: var(--kx-radius-sm) !important; background: var(--kx-accent) !important; background-image: none !important; color: var(--kx-accent-ink) !important; box-shadow: none !important; font-size: 13.5px !important; font-weight: 600 !important; }
+html body .rk-chat-modal-error { color: var(--kx-bad) !important; font-size: 13px !important; }
+
+/* ---------- Layar kecil ---------- */
+@media (max-width: 1180px) {
+  html body .rk-chat-shell[data-detail="true"] { grid-template-columns: 280px minmax(0, 1fr) !important; }
+  html body .rk-chat-shell[data-detail="true"] .rk-chat-detail { position: fixed; top: var(--kx-nav-h); right: 0; bottom: 0; z-index: 40; width: min(340px, 92vw); box-shadow: var(--kx-shadow); }
+  html body .rk-chat-shell { grid-template-columns: 280px minmax(0, 1fr) !important; }
+}
+@media (max-width: 860px) {
+  html body .rk-chat-foundation { height: calc(100dvh - var(--kx-nav-h) - 58px - env(safe-area-inset-bottom)); }
+  html body .rk-chat-shell, html body .rk-chat-shell[data-detail="true"] { grid-template-columns: minmax(0, 1fr) !important; }
+  html body .rk-chat-shell[data-sidebar="true"] .rk-chat-main { display: none !important; }
+  html body .rk-chat-shell[data-sidebar="false"] .rk-chat-sidebar { display: none !important; }
+  html body .rk-chat-sidebar { border-right: 0 !important; }
+  html body .rk-chat-mobile-back { display: grid !important; place-items: center; flex: none; width: 34px; height: 34px; padding: 0 !important; border: 0 !important; border-radius: var(--kx-radius-sm) !important; background: none !important; color: var(--kx-ink) !important; box-shadow: none !important; }
+  html body .rk-chat-conversation-head { padding: 8px 12px !important; }
+  html body .rk-chat-conversation-head > nav .rk-chat-meet-button { font-size: 0 !important; padding: 0 9px !important; gap: 0; }
+  html body .rk-chat-timeline { padding: 12px 14px 6px !important; }
+  html body .rk-chat-compose-wrap { padding: 6px 12px 10px !important; }
+  html body .rk-chat-foundation [class*="sidebarActionsToggle"] { opacity: 1; }
+  html body .rk-chat-message > div > header > button:not(.rk-chat-sender) { opacity: 1; }
+}
+
+
+/* Key visual Ruang Kawan: daftar percakapan kembali navy dengan aksen kuning.
+   Token diganti khusus di dalam sidebar, jadi aturan di atas otomatis mengikuti. */
+html:not([data-rk-theme="dark"]) body .rk-chat-sidebar {
+  --kx-ink: #f4f8ff; --kx-ink-2: #c9d7e8; --kx-ink-3: #93a7c0; --kx-line: rgba(255, 255, 255, .12); --kx-line-strong: rgba(255, 255, 255, .24);
+  --kx-surface: rgba(255, 255, 255, .08); --kx-sunk: rgba(255, 255, 255, .12); --kx-link: #ffd84d; --kx-accent-soft: rgba(255, 216, 77, .2);
+  background: linear-gradient(180deg, #102b4e, #163d66) !important; border-right: 0 !important; color: #f4f8ff !important;
+}
+html body .rk-chat-shortcuts button[data-active="true"] { border-color: var(--kx-accent) !important; background: var(--kx-accent) !important; color: #102b4e !important; }
+html body .rk-chat-new { border-radius: 12px !important; font-weight: 750 !important; box-shadow: 0 8px 18px rgba(255, 216, 77, .28); }
+@media (prefers-reduced-motion: no-preference) {
+  html body .rk-chat-message { animation: kx-rise .32s var(--kx-ease, ease-out) backwards; }
+  html body .rk-chat-sidebar :is(button, a), html body .rk-chat-foundation :is(button) { transition: background-color .16s, border-color .16s, color .16s, transform .16s; }
+  html body .rk-chat-new:active, html body .rk-chat-foundation form button:active { transform: scale(.96); }
+}

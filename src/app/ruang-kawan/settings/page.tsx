@@ -20,7 +20,6 @@ const destinations = [
   { label: 'Project', path: '/ruang-kawan/projects/', any: ['projects.view'] },
   { label: 'KPI', path: '/ruang-kawan/kpi/', any: ['kpi.view_self'] },
   { label: 'Finance', path: '/ruang-kawan/finance/', any: ['finance.view'] },
-  { label: 'Finance Pilot', path: '/ruang-kawan/finance-pilot/', any: ['finance_next.view'] },
 ];
 
 function applyTheme(theme: Theme) {

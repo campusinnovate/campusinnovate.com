@@ -13,14 +13,10 @@ verify_jwt = false
 [functions.prospect-harvest]
 verify_jwt = false
 
-[functions.whatsapp-webhook]
-# Meta GET challenge / POST HMAC verification happens in the handler.
-verify_jwt = false
-
-[functions.whatsapp-send]
-# Handler validates getUser(), active membership and existing Pipeline permissions.
-verify_jwt = false
-
 [functions.canva-preview-resolver]
 # Only authenticated Marketing users may resolve saved Canva shortlinks.
 verify_jwt = true
+
+[functions.kawan-ai-mcp]
+# Autentikasi memakai kunci akses pribadi Kawan AI yang diperiksa di database.
+verify_jwt = false

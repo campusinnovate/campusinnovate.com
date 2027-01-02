@@ -32,8 +32,9 @@ export default function RuangKawanNotificationProvider() {
       const key = notice.id ?? `${notice.title}:${notice.message}`;
       if (Date.now() - (seen.current.get(key) ?? 0) < 15000) return;
       seen.current.set(key, Date.now());
-      window.dispatchEvent(new CustomEvent('ruang-kawan-desktop-notification', {
-        detail: { title: notice.title, body: notice.message ?? '' },
+      // Notifikasi sistem hanya untuk kabar dari server (punya id), bukan untuk pesan validasi di layar.
+      if (notice.id) window.dispatchEvent(new CustomEvent('ruang-kawan-desktop-notification', {
+        detail: { title: notice.title, body: notice.message ?? '', url: notice.url ? workspaceUrl(notice.url) : null },
       }));
       if (seen.current.size > 300) seen.current.delete(seen.current.keys().next().value!);
       setItems(current => [...current, { ...notice, id: notice.id ?? crypto.randomUUID() }].slice(-4));
@@ -71,7 +72,7 @@ export default function RuangKawanNotificationProvider() {
     };
     void connect();
     const { data: auth } = supabase.auth.onAuthStateChange(event => { if (event === 'SIGNED_IN') setTimeout(() => { if (active) void connect(); }, 0); if (event === 'SIGNED_OUT') { setItems([]); if (channel) void supabase.removeChannel(channel); } });
-    const timer = setInterval(() => { if (document.visibilityState === 'visible') void refresh(); }, 30000);
+    const timer = setInterval(() => { if (document.visibilityState === 'visible' || window.ruangKawanDesktop) void refresh(); }, 30000);
     window.addEventListener('kawan-toast', receive); window.addEventListener('offline', offline); window.addEventListener('online', online); window.addEventListener('focus', refresh); document.addEventListener('invalid', invalid, true);
     // Surface existing inline validation and status messages across workspace pages.
     const observer = new MutationObserver(records => {

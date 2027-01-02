@@ -14,7 +14,8 @@ export default function RuangKawanPage() {
     <main className="ruang-kawan-foundation">
       <section className="ruang-kawan-auth-card" aria-labelledby="ruang-kawan-title">
         <div className="rk-intro">
-          <span className="ruang-kawan-mark"><FiLock /></span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="kx-login-logo" src="/assets/brand/ruang-kawan.svg" alt="" width={56} height={56} />
           <small>Area internal Campus Innovate</small>
           <h1 id="ruang-kawan-title">Ruang Kawan</h1>
           <p>Satu ruang kerja untuk tim bertumbuh, berkolaborasi, dan menjalankan sistem Campus Innovate.</p>

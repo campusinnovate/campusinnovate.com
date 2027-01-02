@@ -6,7 +6,7 @@ import { createClient } from '@/lib/supabase/client';
 
 function landingPath(user: { user_metadata?: Record<string, unknown> } | null | undefined) {
   const candidate = (user?.user_metadata?.rk_workspace_settings as { home_path?: unknown } | undefined)?.home_path;
-  const allowed = ['/ruang-kawan/dashboard/','/ruang-kawan/chat/','/ruang-kawan/activity/','/ruang-kawan/marketing/','/ruang-kawan/projects/','/ruang-kawan/kpi/','/ruang-kawan/finance/','/ruang-kawan/finance-pilot/'];
+  const allowed = ['/ruang-kawan/dashboard/','/ruang-kawan/chat/','/ruang-kawan/activity/','/ruang-kawan/marketing/','/ruang-kawan/projects/','/ruang-kawan/kpi/','/ruang-kawan/finance/'];
   return typeof candidate === 'string' && allowed.includes(candidate) ? candidate : '/ruang-kawan/dashboard/';
 }
 

@@ -8,7 +8,7 @@ const nextConfig = {
     trailingSlash: true,
   } : isDesktopBuild ? { output: 'standalone' } : {}),
   images: {
-    unoptimized: isGitHubPages,
+    unoptimized: isGitHubPages || isDesktopBuild,
     remotePatterns: [
       {
         protocol: 'https',

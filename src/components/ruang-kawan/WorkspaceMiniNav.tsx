@@ -3,47 +3,180 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { FiActivity,FiBarChart2,FiBell,FiBookOpen,FiBriefcase,FiChevronDown,FiDollarSign,FiFileText,FiGrid,FiLogOut,FiMessageCircle,FiMoreHorizontal,FiSettings,FiTarget,FiTrendingUp,FiUser } from 'react-icons/fi';
+import { FiActivity, FiBarChart2, FiBell, FiBookOpen, FiBriefcase, FiChevronDown, FiDollarSign, FiFileText, FiGrid, FiLogOut, FiMessageSquare, FiMoreHorizontal, FiPackage, FiPenTool, FiSettings, FiShield, FiTarget, FiTrendingUp, FiUser, FiZap } from 'react-icons/fi';
 import { createClient } from '@/lib/supabase/client';
 
-type Access={membership_status:string;permissions:string[];full_name?:string|null;position_name?:string|null};
-const items=[
- {label:'Dashboard',href:'/ruang-kawan/dashboard/',icon:FiGrid,any:[]},
- {label:'My Activity',href:'/ruang-kawan/activity/',icon:FiActivity,any:['activity.view_self']},
- {label:'Marketing',href:'/ruang-kawan/marketing/',icon:FiTrendingUp,any:['marketing.view','content_plan.view','pipeline.view','ticketing.view']},
- {label:'Project',href:'/ruang-kawan/projects/',icon:FiBriefcase,any:['projects.view']},
- {label:'KPI',href:'/ruang-kawan/kpi/',icon:FiBarChart2,any:['kpi.view_self']},
- {label:'Business Strategy',href:'/ruang-kawan/business-strategy/',icon:FiTarget,any:[],founders:['CEO','CTO','COO']},
- {label:'Digital Office',href:'/ruang-kawan/digital-office/',icon:FiFileText,any:[]},
- {label:'Documents',href:'/ruang-kawan/documents/',icon:FiBookOpen,any:['documents.view']},
- {label:'Reports',href:'/ruang-kawan/reports/',icon:FiFileText,any:['reports.view_self']},
- {label:'Finance',href:'/ruang-kawan/finance/',icon:FiDollarSign,any:['finance.view']},
- {label:'Finance Pilot',href:'/ruang-kawan/finance-pilot/',icon:FiDollarSign,any:['finance_next.view']},
- {label:'Ruang Kawan Finance',href:'/ruang-kawan/keuangan/',icon:FiDollarSign,any:[]},
-];
+type Access = { membership_status: string; permissions: string[]; full_name?: string | null; position_name?: string | null };
+type Theme = 'light' | 'dark' | 'system';
+type Item = { label: string; short?: string; hint?: string; href: string; icon: typeof FiGrid; any: string[]; founders?: string[]; group: 'primary' | 'more' };
 
-export default function WorkspaceMiniNav(){
- const pathname=usePathname();const[access,setAccess]=useState<Access|null>(null);const[email,setEmail]=useState('');const[financeRole,setFinanceRole]=useState<string|null>(null);const[financeSteps,setFinanceSteps]=useState(0);const[hidden,setHidden]=useState(false);const[profileOpen,setProfileOpen]=useState(false);const[moreOpen,setMoreOpen]=useState(false);const[inboxUnread,setInboxUnread]=useState(0);const[chatUnread,setChatUnread]=useState(0);const[notificationUnread,setNotificationUnread]=useState(0);const lastScroll=useRef(0);const navRef=useRef<HTMLElement>(null);
- useEffect(()=>{let active=true;const validTheme=(value:unknown):value is 'light'|'dark'|'system'=>value==='light'||value==='dark'||value==='system';const media=window.matchMedia('(prefers-color-scheme: dark)');let themePreference: 'light'|'dark'|'system'=validTheme(window.localStorage.getItem('rk_theme_preference'))?window.localStorage.getItem('rk_theme_preference') as 'light'|'dark'|'system':'system';const applyTheme=()=>{document.documentElement.dataset.rkTheme=themePreference==='dark'||(themePreference==='system'&&media.matches)?'dark':'light'};applyTheme();const onThemeChange=()=>{if(themePreference==='system')applyTheme()};const onSettings=(event:Event)=>{const value=(event as CustomEvent<{theme?:'light'|'dark'|'system'}>).detail?.theme;if(validTheme(value)){themePreference=value;window.localStorage.setItem('rk_theme_preference',value);applyTheme()}};media.addEventListener('change',onThemeChange);window.addEventListener('kawan-settings-updated',onSettings);async function load(){const supabase=createClient();const{data:{session}}=await supabase.auth.getSession();if(!session)return;const remoteTheme=(session.user.user_metadata?.rk_workspace_settings as {theme?:'light'|'dark'|'system'}|undefined)?.theme;if(validTheme(remoteTheme)){themePreference=remoteTheme;window.localStorage.setItem('rk_theme_preference',remoteTheme)}applyTheme();const[{data},chat,identity]=await Promise.all([supabase.rpc('get_my_access'),supabase.rpc('chat_workspace'),supabase.schema('finance_pilot_dev').rpc('fin_whoami')]);const value=(Array.isArray(data)?data[0]:data)as Access|null;const financeValue=(Array.isArray(identity.data)?identity.data[0]:identity.data) as {role?:string|null}|null;if(active&&value?.membership_status==='active'){setAccess(value);setEmail(session.user.email??'');if(!identity.error)setFinanceRole(financeValue?.role??null);if(!chat.error)setChatUnread(Number((chat.data as {unread_total?:number}|null)?.unread_total??0))}}void load();return()=>{active=false;media.removeEventListener('change',onThemeChange);window.removeEventListener('kawan-settings-updated',onSettings)}},[]);
- useEffect(()=>{const update=(event:Event)=>setChatUnread(Number((event as CustomEvent<{count?:number}>).detail?.count??0));window.addEventListener('kawan-chat-unread',update);return()=>window.removeEventListener('kawan-chat-unread',update)},[]);
- useEffect(()=>{const update=(event:Event)=>setNotificationUnread(Number((event as CustomEvent<{count?:number}>).detail?.count??0));window.addEventListener('kawan-notification-unread',update);return()=>window.removeEventListener('kawan-notification-unread',update)},[]);
- useEffect(()=>{if(!financeRole)return;let active=true;const supabase=createClient().schema('finance_pilot_dev');const refresh=async()=>{const r=await supabase.rpc('fin_my_next_steps');if(active&&!r.error)setFinanceSteps(Array.isArray(r.data)?r.data.length:Number((r.data as {count?:number}|null)?.count??0))};void refresh();const timer=window.setInterval(()=>{if(document.visibilityState==='visible')void refresh()},60000);return()=>{active=false;window.clearInterval(timer)}},[financeRole]);
- useEffect(()=>{if(!access)return;const supabase=createClient();const refresh=async()=>{const result=await supabase.rpc('chat_workspace');if(!result.error)setChatUnread(Number((result.data as {unread_total?:number}|null)?.unread_total??0))};const channel=supabase.channel('rk-nav-chat-unread').on('postgres_changes',{event:'INSERT',schema:'public',table:'chat_messages'},()=>void refresh()).subscribe();return()=>{void supabase.removeChannel(channel)}},[access]);
- useEffect(()=>{if(!access?.permissions.includes('pipeline.view'))return;let active=true;const refresh=async()=>{const r=await createClient().rpc('whatsapp_unread_total');if(active&&!r.error)setInboxUnread(Number(r.data??0))};void refresh();const timer=window.setInterval(()=>{if(document.visibilityState==='visible')void refresh()},10000);window.addEventListener('kawan-inbox-refresh',refresh);return()=>{active=false;window.clearInterval(timer);window.removeEventListener('kawan-inbox-refresh',refresh)}},[access]);
- useEffect(()=>{function onScroll(){const next=window.scrollY;if(window.innerWidth>760)setHidden(next>lastScroll.current&&next>110);lastScroll.current=next}function onMove(event:MouseEvent){if(event.clientY<18)setHidden(false)}function onKey(event:KeyboardEvent){if(event.key==='Escape'){setProfileOpen(false);setMoreOpen(false)}}function onClick(event:MouseEvent){if(navRef.current&&!navRef.current.contains(event.target as Node)){setProfileOpen(false);setMoreOpen(false)}}window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('mousemove',onMove);window.addEventListener('keydown',onKey);document.addEventListener('mousedown',onClick);return()=>{window.removeEventListener('scroll',onScroll);window.removeEventListener('mousemove',onMove);window.removeEventListener('keydown',onKey);document.removeEventListener('mousedown',onClick)}},[]);
- const visible=useMemo(()=>items.filter(item=>(item.label==='Ruang Kawan Finance'?financeRole!==null:(item.any.length===0||item.any.some(permission=>access?.permissions?.includes(permission))))&&(!('founders' in item)||item.founders?.includes(access?.position_name??'')===true)),[access,financeRole]);
- if(!access||pathname==='/ruang-kawan'||pathname.startsWith('/ruang-kawan/callback'))return null;
- const activeFor=(href:string)=>href==='/ruang-kawan/dashboard/'?pathname.startsWith('/ruang-kawan/dashboard'):href==='/ruang-kawan/marketing/'?['/ruang-kawan/marketing','/ruang-kawan/content-plan','/ruang-kawan/pipeline','/ruang-kawan/prospects','/ruang-kawan/prospect-inbox','/ruang-kawan/tickets','/ruang-kawan/ticketing'].some(route=>pathname.startsWith(route)):pathname.startsWith(href.slice(0,-1));
- async function signOut(){await createClient().auth.signOut();window.location.replace('/ruang-kawan/')}
- const primary=visible.filter(item=>['Dashboard','My Activity','Marketing','Project','KPI','Business Strategy'].includes(item.label));const secondary=visible.filter(item=>['Digital Office','Documents','Reports','Finance','Finance Pilot','Ruang Kawan Finance'].includes(item.label));const mobile=primary.filter(item=>['Dashboard','My Activity','Marketing','Business Strategy'].includes(item.label));
- return <><nav ref={navRef} className="rk-mini-nav" data-hidden={hidden} aria-label="Navigasi utama Ruang Kawan"><div className="rk-mini-nav-inner">
-  <div className="rk-nav-modules">{primary.map(item=>{const Icon=item.icon;return <Link key={item.href} href={item.href} data-active={activeFor(item.href)}><Icon/><span>{item.label}</span></Link>})}<div className="rk-more-wrap"><button className="rk-nav-more" data-active={secondary.some(item=>activeFor(item.href))||pathname.startsWith('/ruang-kawan/admin')||pathname.startsWith('/ruang-kawan/settings')} aria-expanded={moreOpen} onClick={()=>{setMoreOpen(value=>!value);setProfileOpen(false)}}><FiMoreHorizontal/><span>Lainnya</span></button>{moreOpen?<div className="rk-more-dropdown">{secondary.map(item=>{const Icon=item.icon;return <Link key={item.href} href={item.href} data-active={activeFor(item.href)} onClick={()=>setMoreOpen(false)}><Icon/><span><strong>{item.label}</strong><small>{item.label==='Digital Office'?'Tanda tangan & kredensial QR':item.label==='Documents'?'Pusat dokumen kerja':item.label==='Reports'?'Laporan dan analisis':item.label==='Finance Pilot'?'Pilot double entry dan kontrol periode':item.label==='Ruang Kawan Finance'?'Pembukuan dan kontrol keuangan berbasis jurnal':'Kontrol keuangan'}</small></span></Link>})}<Link href="/ruang-kawan/settings/" data-active={pathname.startsWith('/ruang-kawan/settings')} onClick={()=>setMoreOpen(false)}><FiSettings/><span><strong>Pengaturan</strong><small>Tampilan, notifikasi, dan preferensi</small></span></Link>{access.permissions.includes('access.manage')?<Link href="/ruang-kawan/admin/" data-active={pathname.startsWith('/ruang-kawan/admin')} onClick={()=>setMoreOpen(false)}><FiSettings/><span><strong>Admin</strong><small>Anggota dan hak akses</small></span></Link>:null}</div>:null}</div></div>
-  <div className="rk-nav-account">
-   {access.permissions.includes('pipeline.view')?<Link className="rk-nav-notification" href="/ruang-kawan/inbox/" data-active={pathname.startsWith('/ruang-kawan/inbox')} aria-label={`Kawan Inbox, ${inboxUnread} pesan belum dibaca`} title="Communication · Kawan Inbox"><FiMessageCircle/><span style={{fontSize:11}}>WA</span>{inboxUnread?<b>{inboxUnread>9?'9+':inboxUnread}</b>:null}</Link>:null}
-   <Link className="rk-nav-notification rk-nav-chat-link" href="/ruang-kawan/chat/" data-active={pathname.startsWith('/ruang-kawan/chat')} aria-label={`Kawan Chat${chatUnread?`, ${chatUnread} belum dibaca`:''}`}><FiMessageCircle/>{chatUnread?<b>{chatUnread>9?'9+':chatUnread}</b>:null}</Link>
-   {financeRole?<Link className="rk-nav-notification" href="/ruang-kawan/keuangan/" aria-label={`Langkah berikutnya finance${financeSteps?`, ${financeSteps} langkah`:''}`} title="Langkah berikutnya finance"><FiBell/>{financeSteps?<b>{financeSteps>9?'9+':financeSteps}</b>:null}</Link>:null}
-   {access.permissions.includes('notifications.view_self')?<Link className="rk-nav-notification" href="/ruang-kawan/notifications/" data-active={pathname.startsWith('/ruang-kawan/notifications')} aria-label={`Notifikasi${notificationUnread?`, ${notificationUnread} belum dibaca`:''}`}><FiBell/>{notificationUnread?<b>{notificationUnread>9?'9+':notificationUnread}</b>:null}</Link>:null}
-   <div><button className="rk-nav-profile" aria-expanded={profileOpen} onClick={()=>{setProfileOpen(value=>!value);setMoreOpen(false)}}><span><FiUser/></span><b>{access.full_name?.split(' ')[0]||'Profil'}</b><FiChevronDown/></button>{profileOpen?<div className="rk-profile-dropdown"><header><strong>{access.full_name||email}</strong><small>{access.position_name||email}</small></header><Link href="/ruang-kawan/profile/" onClick={()=>setProfileOpen(false)}><FiUser/> Profil & akun</Link><button onClick={()=>void signOut()}><FiLogOut/> Keluar</button></div>:null}</div>
-  </div>
- </div></nav>{access.permissions.includes('pipeline.view')?<Link className="rk-mobile-notification" style={{right:66}} href="/ruang-kawan/inbox/" aria-label={`Kawan Inbox, ${inboxUnread} belum dibaca`}><span style={{fontSize:12,fontWeight:800}}>WA</span>{inboxUnread?<b>{inboxUnread>9?'9+':inboxUnread}</b>:null}</Link>:null}{access.permissions.includes('notifications.view_self')?<Link className="rk-mobile-notification" href="/ruang-kawan/notifications/" data-active={pathname.startsWith('/ruang-kawan/notifications')} aria-label={`Notifikasi${notificationUnread?`, ${notificationUnread} belum dibaca`:''}`}><FiBell/>{notificationUnread?<b>{notificationUnread>9?'9+':notificationUnread}</b>:null}</Link>:null}<nav className="rk-mobile-nav" aria-label="Navigasi mobile Ruang Kawan">{mobile.map(item=>{const Icon=item.icon;return <Link key={item.href} href={item.href} data-active={activeFor(item.href)}><Icon/><span>{item.label==='My Activity'?'Activity':item.label}</span></Link>})}<Link href="/ruang-kawan/chat/" data-active={pathname.startsWith('/ruang-kawan/chat')}><FiMessageCircle/><span>Chat</span>{chatUnread?<b>{chatUnread>9?'9+':chatUnread}</b>:null}</Link><Link href="/ruang-kawan/profile/" data-active={pathname.startsWith('/ruang-kawan/profile')}><FiUser/><span>Profil</span></Link></nav></>
+const items: Item[] = [
+  { label: 'Dashboard', href: '/ruang-kawan/dashboard/', icon: FiGrid, any: [], group: 'primary' },
+  { label: 'My Activity', short: 'Activity', href: '/ruang-kawan/activity/', icon: FiActivity, any: ['activity.view_self'], group: 'primary' },
+  { label: 'Marketing', href: '/ruang-kawan/marketing/', icon: FiTrendingUp, any: ['marketing.view', 'content_plan.view', 'pipeline.view', 'ticketing.view'], group: 'primary' },
+  { label: 'Project', href: '/ruang-kawan/projects/', icon: FiBriefcase, any: ['projects.view'], group: 'primary' },
+  { label: 'KPI', href: '/ruang-kawan/kpi/', icon: FiBarChart2, any: ['kpi.view_self'], group: 'primary' },
+  { label: 'Digital Office', short: 'Office', href: '/ruang-kawan/digital-office/', icon: FiPenTool, any: [], group: 'primary' },
+  { label: 'Business Strategy', hint: 'Arah dan rencana bisnis', href: '/ruang-kawan/business-strategy/', icon: FiTarget, any: [], founders: ['CEO', 'CTO', 'COO'], group: 'more' },
+  { label: 'Inventory', hint: 'Barang event dan peminjaman', href: '/ruang-kawan/inventory/', icon: FiPackage, any: [], group: 'more' },
+  { label: 'Documents', hint: 'Pusat dokumen kerja', href: '/ruang-kawan/documents/', icon: FiBookOpen, any: ['documents.view'], group: 'more' },
+  { label: 'Reports', hint: 'Laporan dan analisis', href: '/ruang-kawan/reports/', icon: FiFileText, any: ['reports.view_self'], group: 'more' },
+  { label: 'Finance', hint: 'Transaksi, piutang, dan budget', href: '/ruang-kawan/finance/', icon: FiDollarSign, any: ['finance.view'], group: 'more' },
+  { label: 'Ruang Kawan Finance', hint: 'Pembukuan berbasis jurnal', href: '/ruang-kawan/keuangan/', icon: FiDollarSign, any: [], group: 'more' },
+];
+const marketingRoutes = ['/ruang-kawan/marketing', '/ruang-kawan/content-plan', '/ruang-kawan/pipeline', '/ruang-kawan/prospects', '/ruang-kawan/prospect-inbox', '/ruang-kawan/tickets', '/ruang-kawan/ticketing'];
+const validTheme = (value: unknown): value is Theme => value === 'light' || value === 'dark' || value === 'system';
+const badge = (count: number) => (count > 9 ? '9+' : String(count));
+
+export default function WorkspaceMiniNav() {
+  const pathname = usePathname();
+  const [access, setAccess] = useState<Access | null>(null);
+  const [email, setEmail] = useState('');
+  const [financeRole, setFinanceRole] = useState<string | null>(null);
+  const [financeSteps, setFinanceSteps] = useState(0);
+  const [open, setOpen] = useState<'more' | 'profile' | null>(null);
+  const [chatUnread, setChatUnread] = useState(0);
+  const [notificationUnread, setNotificationUnread] = useState(0);
+  const navRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    let active = true;
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    const stored = window.localStorage.getItem('rk_theme_preference');
+    let preference: Theme = validTheme(stored) ? stored : 'system';
+    const apply = () => { document.documentElement.dataset.rkTheme = preference === 'dark' || (preference === 'system' && media.matches) ? 'dark' : 'light'; };
+    apply();
+    const onSystem = () => { if (preference === 'system') apply(); };
+    const onSettings = (event: Event) => {
+      const value = (event as CustomEvent<{ theme?: Theme }>).detail?.theme;
+      if (validTheme(value)) { preference = value; window.localStorage.setItem('rk_theme_preference', value); apply(); }
+    };
+    media.addEventListener('change', onSystem);
+    window.addEventListener('kawan-settings-updated', onSettings);
+    void (async () => {
+      const supabase = createClient();
+      const { data: { session } } = await supabase.auth.getSession();
+      if (!session) return;
+      const remote = (session.user.user_metadata?.rk_workspace_settings as { theme?: Theme } | undefined)?.theme;
+      if (validTheme(remote)) { preference = remote; window.localStorage.setItem('rk_theme_preference', remote); }
+      apply();
+      const [{ data }, chat, identity] = await Promise.all([supabase.rpc('get_my_access'), supabase.rpc('chat_workspace'), supabase.schema('finance_pilot_dev').rpc('fin_whoami')]);
+      const value = (Array.isArray(data) ? data[0] : data) as Access | null;
+      const finance = (Array.isArray(identity.data) ? identity.data[0] : identity.data) as { role?: string | null } | null;
+      if (!active || value?.membership_status !== 'active') return;
+      setAccess(value);
+      setEmail(session.user.email ?? '');
+      if (!identity.error) setFinanceRole(finance?.role ?? null);
+      if (!chat.error) setChatUnread(Number((chat.data as { unread_total?: number } | null)?.unread_total ?? 0));
+    })();
+    return () => { active = false; media.removeEventListener('change', onSystem); window.removeEventListener('kawan-settings-updated', onSettings); };
+  }, []);
+
+  useEffect(() => {
+    const chat = (event: Event) => setChatUnread(Number((event as CustomEvent<{ count?: number }>).detail?.count ?? 0));
+    const notification = (event: Event) => setNotificationUnread(Number((event as CustomEvent<{ count?: number }>).detail?.count ?? 0));
+    window.addEventListener('kawan-chat-unread', chat);
+    window.addEventListener('kawan-notification-unread', notification);
+    return () => { window.removeEventListener('kawan-chat-unread', chat); window.removeEventListener('kawan-notification-unread', notification); };
+  }, []);
+
+  useEffect(() => {
+    if (!financeRole) return;
+    let active = true;
+    const supabase = createClient().schema('finance_pilot_dev');
+    const refresh = async () => {
+      const result = await supabase.rpc('fin_my_next_steps');
+      if (active && !result.error) setFinanceSteps(Array.isArray(result.data) ? result.data.length : Number((result.data as { count?: number } | null)?.count ?? 0));
+    };
+    void refresh();
+    const timer = window.setInterval(() => { if (document.visibilityState === 'visible') void refresh(); }, 60000);
+    return () => { active = false; window.clearInterval(timer); };
+  }, [financeRole]);
+
+  useEffect(() => {
+    if (!access) return;
+    const supabase = createClient();
+    const refresh = async () => {
+      const result = await supabase.rpc('chat_workspace');
+      if (!result.error) setChatUnread(Number((result.data as { unread_total?: number } | null)?.unread_total ?? 0));
+    };
+    const channel = supabase.channel('rk-nav-chat-unread').on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'chat_messages' }, () => void refresh()).subscribe();
+    return () => { void supabase.removeChannel(channel); };
+  }, [access]);
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => { if (event.key === 'Escape') setOpen(null); };
+    const onClick = (event: MouseEvent) => { const target = event.target as Element; if (navRef.current && !navRef.current.contains(target) && !target.closest?.('.kx-sheet,.kx-tabbar')) setOpen(null); };
+    window.addEventListener('keydown', onKey);
+    document.addEventListener('mousedown', onClick);
+    return () => { window.removeEventListener('keydown', onKey); document.removeEventListener('mousedown', onClick); };
+  }, []);
+  useEffect(() => { setOpen(null); }, [pathname]);
+
+  const visible = useMemo(() => items.filter((item) => {
+    if (item.label === 'Ruang Kawan Finance') return financeRole !== null;
+    const permitted = item.any.length === 0 || item.any.some((permission) => access?.permissions?.includes(permission));
+    return permitted && (!item.founders || item.founders.includes(access?.position_name ?? ''));
+  }), [access, financeRole]);
+
+  if (!access || pathname === '/ruang-kawan' || pathname.startsWith('/ruang-kawan/callback')) return null;
+
+  const activeFor = (href: string) => href === '/ruang-kawan/marketing/' ? marketingRoutes.some((route) => pathname.startsWith(route)) : pathname.startsWith(href.slice(0, -1));
+  const primary = visible.filter((item) => item.group === 'primary');
+  const more = visible.filter((item) => item.group === 'more');
+  const moreActive = more.some((item) => activeFor(item.href)) || pathname.startsWith('/ruang-kawan/admin') || pathname.startsWith('/ruang-kawan/settings');
+  const mobile = primary.filter((item) => ['Dashboard', 'My Activity', 'Marketing', 'Digital Office'].includes(item.label));
+  const canNotify = access.permissions.includes('notifications.view_self');
+  const firstName = access.full_name?.split(' ')[0] || 'Profil';
+  const initials = (access.full_name || email).split(' ').filter(Boolean).slice(0, 2).map((part) => part[0]).join('').toUpperCase();
+  async function signOut() { await createClient().auth.signOut(); window.location.replace('/ruang-kawan/'); }
+  const openAi = () => window.dispatchEvent(new CustomEvent('kawan-ai-open'));
+
+  return <>
+    <nav ref={navRef} className="kx-nav" aria-label="Navigasi utama Ruang Kawan">
+      <div className="kx-nav-in">
+        <Link className="kx-nav-brand" href="/ruang-kawan/dashboard/" aria-label="Ruang Kawan, ke Dashboard">{/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/assets/brand/ruang-kawan.svg" alt="" width={26} height={26} />Ruang Kawan</Link>
+        <div className="kx-nav-links">
+          {primary.map((item) => <Link key={item.href} href={item.href} data-active={activeFor(item.href)}>{item.label}</Link>)}
+          <div className="kx-nav-pop">
+            <button type="button" data-active={moreActive} aria-expanded={open === 'more'} onClick={() => setOpen(open === 'more' ? null : 'more')}>Lainnya <FiChevronDown aria-hidden="true" />{financeSteps ? <b aria-label={`${financeSteps} langkah finance`}>{badge(financeSteps)}</b> : null}</button>
+            {open === 'more' ? <div className="kx-nav-menu" data-wide="true">
+              {more.map((item) => { const Icon = item.icon; return <Link key={item.href} href={item.href} data-active={activeFor(item.href)}><Icon aria-hidden="true" /><span><strong>{item.label}</strong><small>{item.hint}</small></span>{item.label === 'Ruang Kawan Finance' && financeSteps ? <b>{badge(financeSteps)}</b> : null}</Link>; })}
+              {more.length ? <hr /> : null}
+              <Link href="/ruang-kawan/settings/" data-active={pathname.startsWith('/ruang-kawan/settings')}><FiSettings aria-hidden="true" /><span><strong>Pengaturan</strong><small>Tampilan dan notifikasi</small></span></Link>
+              {access.permissions.includes('access.manage') ? <Link href="/ruang-kawan/admin/" data-active={pathname.startsWith('/ruang-kawan/admin')}><FiShield aria-hidden="true" /><span><strong>Admin</strong><small>Anggota dan hak akses</small></span></Link> : null}
+            </div> : null}
+          </div>
+        </div>
+        <div className="kx-nav-side">
+          <button type="button" className="kx-nav-ai" onClick={openAi}><FiZap aria-hidden="true" />Kawan AI</button>
+          <Link className="kx-nav-icon" href="/ruang-kawan/chat/" data-active={pathname.startsWith('/ruang-kawan/chat')} aria-label={`Kawan Chat${chatUnread ? `, ${chatUnread} belum dibaca` : ''}`} title="Kawan Chat"><FiMessageSquare aria-hidden="true" />{chatUnread ? <b>{badge(chatUnread)}</b> : null}</Link>
+          {canNotify ? <Link className="kx-nav-icon" href="/ruang-kawan/notifications/" data-active={pathname.startsWith('/ruang-kawan/notifications')} aria-label={`Notifikasi${notificationUnread ? `, ${notificationUnread} belum dibaca` : ''}`} title="Notifikasi"><FiBell aria-hidden="true" />{notificationUnread ? <b>{badge(notificationUnread)}</b> : null}</Link> : null}
+          <div className="kx-nav-pop">
+            <button type="button" className="kx-nav-me" aria-expanded={open === 'profile'} onClick={() => setOpen(open === 'profile' ? null : 'profile')}><span aria-hidden="true">{initials || <FiUser />}</span><em>{firstName}</em><FiChevronDown aria-hidden="true" /></button>
+            {open === 'profile' ? <div className="kx-nav-menu" data-align="end">
+              <header><strong>{access.full_name || email}</strong><small>{access.position_name || email}</small></header>
+              <Link href="/ruang-kawan/profile/"><FiUser aria-hidden="true" /><span><strong>Profil & akun</strong></span></Link>
+              <Link href="/ruang-kawan/settings/"><FiSettings aria-hidden="true" /><span><strong>Pengaturan</strong></span></Link>
+              <hr />
+              <button type="button" onClick={() => void signOut()}><FiLogOut aria-hidden="true" /><span><strong>Keluar</strong></span></button>
+            </div> : null}
+          </div>
+        </div>
+      </div>
+    </nav>
+    <nav className="kx-tabbar" aria-label="Navigasi mobile Ruang Kawan">
+      {mobile.map((item) => { const Icon = item.icon; return <Link key={item.href} href={item.href} data-active={activeFor(item.href)}><Icon aria-hidden="true" /><span>{item.short ?? item.label}</span></Link>; })}
+      <Link href="/ruang-kawan/chat/" data-active={pathname.startsWith('/ruang-kawan/chat')}><FiMessageSquare aria-hidden="true" /><span>Chat</span>{chatUnread ? <b>{badge(chatUnread)}</b> : null}</Link>
+      <button type="button" data-active={open === 'more'} aria-expanded={open === 'more'} onClick={() => setOpen(open === 'more' ? null : 'more')}><FiMoreHorizontal aria-hidden="true" /><span>Lainnya</span></button>
+    </nav>
+    {open === 'more' ? <div className="kx-sheet" role="dialog" aria-label="Menu lainnya">
+      {[...primary.filter((item) => !mobile.includes(item)), ...more].map((item) => { const Icon = item.icon; return <Link key={item.href} href={item.href} data-active={activeFor(item.href)} onClick={() => setOpen(null)}><Icon aria-hidden="true" />{item.label}</Link>; })}
+      {canNotify ? <Link href="/ruang-kawan/notifications/" onClick={() => setOpen(null)}><FiBell aria-hidden="true" />Notifikasi{notificationUnread ? <b>{badge(notificationUnread)}</b> : null}</Link> : null}
+      <a href="#kawan-ai" onClick={(event) => { event.preventDefault(); setOpen(null); openAi(); }}><FiZap aria-hidden="true" />Kawan AI</a>
+      <Link href="/ruang-kawan/profile/" onClick={() => setOpen(null)}><FiUser aria-hidden="true" />Profil</Link>
+      <Link href="/ruang-kawan/settings/" onClick={() => setOpen(null)}><FiSettings aria-hidden="true" />Pengaturan</Link>
+    </div> : null}
+  </>;
 }
